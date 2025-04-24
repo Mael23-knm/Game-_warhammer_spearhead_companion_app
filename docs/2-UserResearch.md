@@ -76,20 +76,35 @@ graph LR
 
 ## User Kriterien
 
-- Zeit eine Franktion zu wählen (10 min, 20 min)
-- hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
-- Alter
-- Erfahrung im Spiel (0-10)
-- Motiviert
-- Alter (<30, <50, <70)
-- einfaches selbsterklärendes UI
+  • Zeit eine Franktion zu wählen (10 min, 20 min)
+  • hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
+  • Alter
+  • Erfahrung im Spiel (0-10)
+  • Motivation
+  • Alter (<30, <50, <70)
+  • Wünsche für leichtigkeit im spiel?
+  • Interesse an einer App
 
 ## Hypothese
-Ein einfaches und selbsterklärendes Programm hilft dem User 
-schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersicht über sie zu erlangen.
+Ein einfaches und selbsterklärendes Programm hilft dem User schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersicht über sie zu erlangen.
+Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokumente zugreifen, da das spiel bereits kompliziert ist, sollte es helfen, komplikation zu verringern.
 
 ## Szenario
 
 | Actor         | Motivator     | Intention     | Action        | Resolution    |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Max Mustermann  | Will Warhammer spielen  | Muss einfach und effektiv eine Fraktion wählen  | Max sucht bspw online nach einer Fraktion und deren Details  | Max wählt eine Fraktion  |
+
+## Fragen
+"Wie oft spielst du? Wie gut bist du in den regeln drinne?"
+"Was sind deine persönlichen Wünsche bzw. Anforderungen für solch eine app?"
+"Was wäre für dich ein absolutes no-go für so eine App?"
+"Ist es dir wichtig die regeln deines gegners zu kennen? Wie kompetetiv bist du im Spiel?"
+"Was genau wäre dir persönlich an einer App für dieses Spiel wichtig?"
+"Wir komplex findest du das grundspiel? Glaubst du eine App würde deine komplikationen erleichtern?"
+"Was denkst du von der Idee die App mit anderen linken zu können, damit beide zugriff auf die informationen haben?"
+"Wie viele notizen bzw leseaufwand machst du dir normalerweise vor einem Spiel?"
+"Würde dieser Aufwand verringert werden wenn es eine App geben sollte?"
+
+
+
