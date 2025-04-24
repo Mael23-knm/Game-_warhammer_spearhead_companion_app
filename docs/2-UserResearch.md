@@ -87,3 +87,8 @@ graph LR
 ## Hypothese
 Ein einfaches und selbsterklärendes Programm hilft dem User 
 schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersicht über sie zu erlangen.
+
+## Szenario
+
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
