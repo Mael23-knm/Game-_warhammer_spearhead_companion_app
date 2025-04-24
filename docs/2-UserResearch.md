@@ -92,4 +92,4 @@ schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersi
 
 | Actor         | Motivator     | Intention     | Action        | Resolution    |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Max Mustermann  | Will Warhammer spielen  | Muss einfach und effektiv eine Fraktion wählen  | Max sucht bspw online nach einer Fraktion und deren Details  | Max wählt eine Fraktion  |
