@@ -76,13 +76,13 @@ graph LR
 
 ## User Kriterien
 
--Zeit eine Franktion zu wählen (10 min, 20 min)
--hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
--Alter
--Erfahrung im Spiel (0-10)
--Motiviert
--Alter (<30, <50, <70)
--einfaches selbsterklärendes UI
+- Zeit eine Franktion zu wählen (10 min, 20 min)
+- hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
+- Alter
+- Erfahrung im Spiel (0-10)
+- Motiviert
+- Alter (<30, <50, <70)
+- einfaches selbsterklärendes UI
 
 ## Hypothese
 Ein einfaches und selbsterklärendes Programm hilft dem User 
