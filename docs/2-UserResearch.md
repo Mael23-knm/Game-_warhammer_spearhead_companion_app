@@ -97,13 +97,21 @@ Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokument
 
 ## Fragen
 "Wie oft spielst du? Wie gut bist du in den regeln drinne?"
+
 "Was sind deine persönlichen Wünsche bzw. Anforderungen für solch eine app?"
+
 "Was wäre für dich ein absolutes no-go für so eine App?"
+
 "Ist es dir wichtig die regeln deines gegners zu kennen? Wie kompetetiv bist du im Spiel?"
+
 "Was genau wäre dir persönlich an einer App für dieses Spiel wichtig?"
+
 "Wir komplex findest du das grundspiel? Glaubst du eine App würde deine komplikationen erleichtern?"
+
 "Was denkst du von der Idee die App mit anderen linken zu können, damit beide zugriff auf die informationen haben?"
+
 "Wie viele notizen bzw leseaufwand machst du dir normalerweise vor einem Spiel?"
+
 "Würde dieser Aufwand verringert werden wenn es eine App geben sollte?"
 
 
