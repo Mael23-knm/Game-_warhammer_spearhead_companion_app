@@ -74,7 +74,7 @@ graph LR
 	- :video_camera:
 	- :fontawesome-solid-user:
 
-###User Kriterien
+## User Kriterien
 
 -Zeit eine Franktion zu wählen (10 min, 20 min)
 -hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
@@ -84,6 +84,6 @@ graph LR
 -Alter (<30, <50, <70)
 -einfaches selbsterklärendes UI
 
-###Hypothese
+## Hypothese
 Ein einfaches und selbsterklärendes Programm hilft dem User 
 schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersicht über sie zu erlangen.
