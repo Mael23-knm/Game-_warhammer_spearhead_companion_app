@@ -90,7 +90,6 @@ schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersi
 
 ## Szenario
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Actor         | Motivator     | Intention     | Action        | Resolution    |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
