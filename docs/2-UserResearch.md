@@ -90,5 +90,7 @@ schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersi
 
 ## Szenario
 
+| First Header  | Second Header |
+| ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
