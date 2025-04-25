@@ -26,5 +26,6 @@
         "*.dart": "${capture}.g.dart, ${capture}.freezed.dart"
     },
     "explorer.fileNesting.enabled": true,
-    "explorer.fileNesting.expand": false
+    "explorer.fileNesting.expand": false,
+    "idf.pythonInstallPath": "G:\\Programs\\ESP-IDF-VSCode\\tools\\tools\\idf-python\\3.11.2\\python.exe"
 }
