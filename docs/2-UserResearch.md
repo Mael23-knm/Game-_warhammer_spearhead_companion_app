@@ -77,13 +77,21 @@ graph LR
 ## User Kriterien
 
   • Zeit eine Franktion zu wählen (10 min, 20 min)
+
   • hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
+
   • Alter
+
   • Erfahrung im Spiel (0-10)
+
   • Motivation
+
   • Alter (<30, <50, <70)
+
   • Wünsche für leichtigkeit im spiel?
+
   • Interesse an einer App
+
 
 ## Hypothese
 Ein einfaches und selbsterklärendes Programm hilft dem User schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersicht über sie zu erlangen.
@@ -115,4 +123,16 @@ Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokument
 "Würde dieser Aufwand verringert werden wenn es eine App geben sollte?"
 
 
+## Anforderungen
 
+"Die App soll dem Nutzer eine schnelle Übersicht über die Fraktionen ermöglichen"
+
+"Die App soll für den Nutzer selbserklärend sein. / Die App soll minimalistisch sein, damit sie für den Nutzer intuitiv bedienbar ist."
+
+"Die App soll dem Nutzer einen schnellen Überblick über Fähigkeiten usw. geben."
+
+"Die App soll die Eigenschaften und eine visuelle Repräsentation der einzelnen Einheiten einer Fraktion anzeigen können."
+
+"Die App sollte vom Nutzer mit anderen Apps verbunden werden können, um ein gemeinsames Spiel verwalten und anzeigen zu können."
+
+"Die App sollte dem Nutzer ermöglichen, die Gesundheit seiner Einheiten zu überwachen (+ / - Button)"
