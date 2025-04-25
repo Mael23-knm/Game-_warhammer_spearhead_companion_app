@@ -74,6 +74,10 @@ graph LR
 	- :video_camera:
 	- :fontawesome-solid-user:
 
+## Problembeschreibung
+Aktuell gibt es nur unübersichtliche Companion-Apps, welche dem Nutzer nur über sehr umständliche Untermenüs Informationen bereitstellen.
+Zusätzlich ist Warhammer ein komplexes Spiel, bei welchem Informationen von entscheidendem Nutzen sind.
+
 ## User Kriterien
 
   • Zeit eine Franktion zu wählen (10 min, 20 min)
