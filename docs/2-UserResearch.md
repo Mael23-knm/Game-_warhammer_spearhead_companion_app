@@ -99,6 +99,7 @@ Zusätzlich ist Warhammer ein komplexes Spiel, bei welchem Informationen von ent
 
 ## Hypothese
 //TODO zu generisch und zu detailliert --> verkürzen und nicht zu abstrakt
+
 Ein einfaches und selbsterklärendes Programm hilft dem User schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersicht über sie zu erlangen.
 Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokumente zugreifen, da das spiel bereits kompliziert ist, sollte es helfen, komplikation zu verringern.
 
@@ -110,12 +111,17 @@ Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokument
 
 ## Intro Fragenkatalog
 - Vielen Dank für die Teilnahme
+
 - Dauer 10 mins
+
 - Hinweise auf Datenschutz / Speicherung der Infos (anonymisiert)
+
 
 ## Fragen
 // TODO Mehr fragen aus dem Szenario herleiten z.B. falls schon eine App genutzt was gefällt / gefällt nicht? 
+
 // TODO Fragen aus User Kriterien stellen. Alter? / kompetetiv? / Erfahrung?
+
 // TODO Fragen umschreiben damit ergebnisoffener (nicht nur ja nein)
 
 "Wie oft spielst du? Wie gut bist du in den regeln drinne?"
