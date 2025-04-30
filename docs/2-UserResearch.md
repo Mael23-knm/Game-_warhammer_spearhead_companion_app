@@ -98,6 +98,7 @@ Zusätzlich ist Warhammer ein komplexes Spiel, bei welchem Informationen von ent
 
 
 ## Hypothese
+//TODO zu generisch und zu detailliert --> verkürzen und nicht zu abstrakt
 Ein einfaches und selbsterklärendes Programm hilft dem User schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersicht über sie zu erlangen.
 Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokumente zugreifen, da das spiel bereits kompliziert ist, sollte es helfen, komplikation zu verringern.
 
@@ -107,7 +108,16 @@ Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokument
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Max Mustermann  | Will Warhammer spielen  | Muss einfach und effektiv eine Fraktion wählen  | Max sucht bspw online nach einer Fraktion und deren Details  | Max wählt eine Fraktion  |
 
+## Intro Fragenkatalog
+- Vielen Dank für die Teilnahme
+- Dauer 10 mins
+- Hinweise auf Datenschutz / Speicherung der Infos (anonymisiert)
+
 ## Fragen
+// TODO Mehr fragen aus dem Szenario herleiten z.B. falls schon eine App genutzt was gefällt / gefällt nicht? 
+// TODO Fragen aus User Kriterien stellen. Alter? / kompetetiv? / Erfahrung?
+// TODO Fragen umschreiben damit ergebnisoffener (nicht nur ja nein)
+
 "Wie oft spielst du? Wie gut bist du in den regeln drinne?"
 
 "Was sind deine persönlichen Wünsche bzw. Anforderungen für solch eine app?"
@@ -125,6 +135,10 @@ Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokument
 "Wie viele notizen bzw leseaufwand machst du dir normalerweise vor einem Spiel?"
 
 "Würde dieser Aufwand verringert werden wenn es eine App geben sollte?"
+
+"Was wäre die wichtigste Funktion in einer App wie dieser?"
+
+"Du hast 2 Wünsche frei. Welche features wünscht du dir?"
 
 
 ## Anforderungen
