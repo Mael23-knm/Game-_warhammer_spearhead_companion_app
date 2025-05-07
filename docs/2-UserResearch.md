@@ -118,35 +118,31 @@ Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokument
 
 
 ## Fragen
-// TODO Mehr fragen aus dem Szenario herleiten z.B. falls schon eine App genutzt was gefällt / gefällt nicht? 
 
-// TODO Fragen aus User Kriterien stellen. Alter? / kompetetiv? / Erfahrung? -check
+"Wie heißt du?"
 
-// TODO Fragen umschreiben damit ergebnisoffener (nicht nur ja nein)
+"Wie alt bist du?"
 
-"Wie oft spielst du? Wie gut bist du in den regeln drinne?"
+"Wie oft spielst du? Wie komplex findest du das Grundspiel?"
 
-"Was sind deine persönlichen Wünsche bzw. Anforderungen für solch eine App?"
+"Wie kompetitiv bist du im Spiel? --Folgefrage (falls kompetitiv)--> "Wie viele Notizen bzw. Leseaufwand machst du dir normalerweise vor einem Spiel?" --Folgefrage--> "Würde dieser Aufwand verringert werden, wenn es eine App geben sollte?" 
 
-"Was wäre für dich ein absolutes No-Go für so eine App?"
+"Ist es dir wichtig, die Regeln deines Gegners zu kennen?" --Folgefrage (falls wichtig)--> "Wie schnell / detailliert möchtest du darauf zugreifen können?"
 
-"Ist es dir wichtig, die regeln deines Gegners zu kennen?"
+"Welche Art der Informationsbeschaffung nutzt du normalerweise für Informationen über Fraktionen usw.? (Online, App, Buch, etc.)" --Folgefrage--> "Welche?"
 
-"Wie kompetitiv bist du im Spiel? Wie alt bist du?
+"Hast du schon mal eine App dafür genutzt?" --Folgefrage (falls ja)--> "Was ist dir gut / schlecht in Erinnerung geblieben?"
 
 "Was genau wäre dir persönlich an einer App für dieses Spiel wichtig?"
-
-"Wir komplex findest du das Grundspiel? Glaubst du, eine App würde deine Komplikationen erleichtern?"
-
-"Was denkst du von der Idee die App mit anderen linken zu können, damit beide Zugriff auf die Informationen haben?"
-
-"Wie viele Notizen bzw. Leseaufwand machst du dir normalerweise vor einem Spiel?"
-
-"Würde dieser Aufwand verringert werden, wenn es eine App geben sollte?" 
 
 "Was wäre die wichtigste Funktion in einer App wie dieser?"
 
 "Du hast 2 Wünsche frei. Welche Features wünschst du dir?"
+
+"Was wäre für dich ein absolutes No-Go für so eine App?"
+
+"Wenn man zwei oder mehr Apps vernetzen könnte, was für Features wären dir bei einer solchen Vernetzung wichtig?"
+
 
 
 ## Anforderungen
