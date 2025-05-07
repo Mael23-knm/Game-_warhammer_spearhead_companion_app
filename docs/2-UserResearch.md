@@ -84,8 +84,6 @@ Zusätzlich ist Warhammer ein komplexes Spiel, bei welchem Informationen von ent
 
   • hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
 
-  • Alter
-
   • Erfahrung im Spiel (0-10)
 
   • Motivation
