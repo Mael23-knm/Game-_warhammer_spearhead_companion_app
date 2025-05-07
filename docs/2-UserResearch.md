@@ -119,6 +119,10 @@ Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokument
 
 ## Fragen
 
+Bedanken für Interview.
+
+"Ist es in Ordnung für Sie, wenn wir Ihre Informationen speichern, bis das Projekt abgeschlossen ist?"
+
 "Wie heißt du?"
 
 "Wie alt bist du?"
