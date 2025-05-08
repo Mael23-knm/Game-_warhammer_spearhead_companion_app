@@ -74,9 +74,21 @@ graph LR
 	- :video_camera:
 	- :fontawesome-solid-user:
 
+
+
+
 ## Problembeschreibung
 Aktuell gibt es nur unübersichtliche Companion-Apps, welche dem Nutzer nur über sehr umständliche Untermenüs Informationen bereitstellen.
 Zusätzlich ist Warhammer ein komplexes Spiel, bei welchem Informationen von entscheidendem Nutzen sind.
+
+## Stakeholders
+Die Spieler sind ganz klare Stakeholders, da es sich bei ihnen um die Hauptnutzergruppe handelt. Sowie Hersteller des Produktes, weil sie eine
+Interesse daran haben, dass möglichst viele Menschen das Spiel übersichtlich spielen können. Die Veranstalter des Kurses und wir als Entwicklungsteam selbst
+haben auch eine Interesse am Erfolg des Projektes.
+
+## Zielgruppe
+Die Spieler des Spiels Warhammer Spearhead und solche die es noch werden wollen sind unsere Hauptzielgruppe, da sie Informationen über 
+das Spiel einfach bekommen wollen.
 
 ## User Kriterien
 
@@ -96,12 +108,8 @@ Zusätzlich ist Warhammer ein komplexes Spiel, bei welchem Informationen von ent
 
 
 ## Hypothese
-//TODO zu generisch und zu detailliert --> verkürzen und nicht zu abstrakt
 
-Vorschlag: Eine App würde Warhammer Spielern es erleichtern einen Überblick über jede Fraktion zu bekommen
-
-Ein einfaches und selbsterklärendes Programm hilft dem User schneller und effektiver seine Fraktion in Warhammer zu wählen und eine Übersicht über sie zu erlangen.
-Mit einem Programm kann der User ebenfalls übersichtlich auf all seine dokumente zugreifen, da das spiel bereits kompliziert ist, sollte es helfen, komplikation zu verringern.
+Eine App würde es Warhammer Spielern erleichtern einen Überblick über jede Fraktion, Einheiten, Spezialfertigkeiten usw. zu bekommen.
 
 ## Szenario
 
@@ -162,3 +170,9 @@ Bedanken für Interview.
 "Die App sollte vom Nutzer mit anderen Apps verbunden werden können, um ein gemeinsames Spiel verwalten und anzeigen zu können."
 
 "Die App sollte dem Nutzer ermöglichen, die Gesundheit seiner Einheiten zu überwachen (+ / - Button)"
+
+## Zusätzliche User-Research Methoden 
+Die Feldstudie würde sich eignen, da es viele Turniere und ähnliche Veranstaltungen gibt, bei denen das natürliche Verhalten der Spieler
+beobachtet werden kann. Dadurch können Informationen über das Verhalten während des Spiels als auch der Vorbereitung gesammelt werden.
+
+Die Fokusgruppe wäre eine nützliche Möglichkeit um Einblicke in das Verhalten und Meinung des Users im Bezug auf die App zu bekommen. 
