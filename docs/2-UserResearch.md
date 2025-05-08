@@ -78,17 +78,18 @@ graph LR
 
 
 ## Problembeschreibung
+
 Aktuell gibt es nur unübersichtliche Companion-Apps, welche dem Nutzer nur über sehr umständliche Untermenüs Informationen bereitstellen.
 Zusätzlich ist Warhammer ein komplexes Spiel, bei welchem Informationen von entscheidendem Nutzen sind.
 
-## Stakeholders
-Die Spieler sind ganz klare Stakeholders, da es sich bei ihnen um die Hauptnutzergruppe handelt. Sowie Hersteller des Produktes, weil sie eine
-Interesse daran haben, dass möglichst viele Menschen das Spiel übersichtlich spielen können. Die Veranstalter des Kurses und wir als Entwicklungsteam selbst
-haben auch eine Interesse am Erfolg des Projektes.
+## Stakeholder
+
+Die Spieler sind ganz klare Stakeholders, da es sich bei ihnen um die Hauptnutzergruppe handelt. Ebenfalls Stakeholder sind die Hersteller des Produktes, weil diese ein Interesse daran haben, dass möglichst viele Menschen das Spiel übersichtlich spielen können. Die Veranstalter des Kurses und wir als Entwicklungsteam selbst haben ebenfalls ein Interesse am Erfolg des Projektes.
 
 ## Zielgruppe
+
 Die Spieler des Spiels Warhammer Spearhead und solche die es noch werden wollen sind unsere Hauptzielgruppe, da sie Informationen über 
-das Spiel einfach bekommen wollen.
+das Spiel möglichst einfach beziehen möchten.
 
 ## User Kriterien
 
@@ -109,7 +110,7 @@ das Spiel einfach bekommen wollen.
 
 ## Hypothese
 
-Eine App würde es Warhammer Spielern erleichtern einen Überblick über jede Fraktion, Einheiten, Spezialfertigkeiten usw. zu bekommen.
+Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede Fraktion, Einheiten, Spezialfertigkeiten usw. zu bekommen.
 
 ## Szenario
 
@@ -118,18 +119,16 @@ Eine App würde es Warhammer Spielern erleichtern einen Überblick über jede Fr
 | Max Mustermann  | Will Warhammer spielen  | Muss einfach und effektiv eine Fraktion wählen  | Max sucht bspw online nach einer Fraktion und deren Details  | Max wählt eine Fraktion  |
 
 ## Intro Fragenkatalog
+
 - Vielen Dank für die Teilnahme
 
 - Dauer 10 mins
 
 - Hinweise auf Datenschutz / Speicherung der Infos (anonymisiert)
 
+"Ist es in Ordnung für Sie, wenn wir Ihre Informationen speichern, bis das Projekt abgeschlossen ist?"
 
 ## Fragen
-
-Bedanken für Interview.
-
-"Ist es in Ordnung für Sie, wenn wir Ihre Informationen speichern, bis das Projekt abgeschlossen ist?"
 
 "Wie heißt du?"
 
@@ -172,7 +171,8 @@ Bedanken für Interview.
 "Die App sollte dem Nutzer ermöglichen, die Gesundheit seiner Einheiten zu überwachen (+ / - Button)"
 
 ## Zusätzliche User-Research Methoden 
+
 Die Feldstudie würde sich eignen, da es viele Turniere und ähnliche Veranstaltungen gibt, bei denen das natürliche Verhalten der Spieler
 beobachtet werden kann. Dadurch können Informationen über das Verhalten während des Spiels als auch der Vorbereitung gesammelt werden.
 
-Die Fokusgruppe wäre eine nützliche Möglichkeit um Einblicke in das Verhalten und Meinung des Users im Bezug auf die App zu bekommen. 
+Die Fokusgruppe wäre ebenfalls eine nützliche Möglichkeit, um Einblicke in das Verhalten und Meinung des Users im Bezug auf die App zu bekommen. 
