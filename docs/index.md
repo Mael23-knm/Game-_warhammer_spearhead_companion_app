@@ -2,14 +2,18 @@
 
 # Project Documentation
 
-!!! task "ToDo"
-    update links (use the links of your gitlab pages)
 
-- Write your vision statement here.
-- link to [app]()
+## Project vision    
+For players interested in Warhammer Spearhead,
+Who want a fast, accessible way to understand and manage rules and unit abilities,
+The Warhammer Spearhead Companion is a management app
+That offers a clear, streamlined experience for browsing, referencing, and organizing your Spearhead armies.
+Unlike the official Warhammer app,
+Our product prioritizes usability, clarity, and speed—removing clutter and confusion to let you focus on playing, not searching.
 
-<div class="mobile-frame">
-<iframe src="" seamless></iframe>
-</div>
 
-## enjoy :)
+## Link to [app](https://hci-mi5y-boardgameorganizer-920232.h-da.io/app/)
+
+
+
+
