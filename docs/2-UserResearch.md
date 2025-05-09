@@ -43,6 +43,10 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 
 ## Intro Fragenkatalog
 
+- Erwähnung Team
+
+- Erklärung des Plans
+
 - Vielen Dank für die Teilnahme
 
 - Dauer 10 mins
@@ -53,17 +57,33 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 
 ## Fragen
 
+### Allgemeines
 "Wie heißt du?"
 
 "Wie alt bist du?"
 
-"Wie oft spielst du? Wie komplex findest du das Grundspiel?"
+"In welchem Bereich bist du beruflich tätig?" (IT, Logistik ...)
 
-"Wie kompetitiv bist du im Spiel? --Folgefrage (falls kompetitiv)--> "Wie viele Notizen bzw. Leseaufwand machst du dir normalerweise vor einem Spiel?" --Folgefrage--> "Würde dieser Aufwand verringert werden, wenn es eine App geben sollte?" 
+"Wie oft spielst du?" (Täglich, Mehrmals pro Woche, Wöchentlich, Monatlich, Seltener)
 
-"Ist es dir wichtig, die Regeln deines Gegners zu kennen?" --Folgefrage (falls wichtig)--> "Wie schnell / detailliert möchtest du darauf zugreifen können?"
+"Wie komplex findest du das Grundspiel?" (trivial, einfach, mittel, schwer, sehr schwer)
 
-"Welche Art der Informationsbeschaffung nutzt du normalerweise für Informationen über Fraktionen usw.? (Online, App, Buch, etc.)" --Folgefrage--> "Welche?"
+
+### Wie spielt man?
+"Wie kompetitiv bist du im Spiel?" (Skala 0 (nicht) - 10 (sehr)) --Folgefrage (falls kompetitiv)--> "Wie viele Notizen bzw. Leseaufwand machst du dir normalerweise vor einem Spiel?" --Folgefrage--> "Würde dieser Aufwand verringert werden, wenn es eine App geben sollte?" 
+
+"Ist es dir wichtig, die Regeln deines Gegners zu kennen?" (Ja, unbedingt, Nur grob, Nein, nicht relevant) --Folgefrage (falls ja oder grob)--> "Wie schnell / detailliert möchtest du darauf zugreifen können?" (Sofort verfügbar, Innerhalb von 1–2 Klicks, Egal, wie lange es dauert)
+
+"Wenn du an einem Tag planst zu spielen. Was für Schritte unternimmst du zur Vorbereitung?" (offene Frage)
+
+"Wofür benötigst du in deiner Vorbereitung am meisten Zeit?" (offene Frage, Einordnung in Kategorien später)
+(Regelrecherche, Fraktionsverständnis, Gegneranalyse, Technische Vorbereitung (z. B.Spielfeld aufbauen))
+
+"Was nervt dich in Bezug auf das Lernen der Regeln und Vorbereitung am meisten?" (offene Frage, ggf. Einordnung in Kategorien später)
+
+
+### App
+"Welche Art der Informationsbeschaffung nutzt du normalerweise für Informationen über Fraktionen usw.? (Online, App, Buch, etc.)" --Folgefrage--> "Welche genau?" (Offene Frage)
 
 "Hast du schon mal eine App dafür genutzt?" --Folgefrage (falls ja)--> "Was ist dir gut / schlecht in Erinnerung geblieben?"
 
@@ -77,6 +97,15 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 
 "Wenn man zwei oder mehr Apps vernetzen könnte, was für Features wären dir bei einer solchen Vernetzung wichtig?"
 
+### Ende des Interviews
+
+"Als letzte Frage noch: Hast du noch irgendwelche Anmerkungen, Wünsche oder Fragen die für dich wichtig sind?"
+
+"Bist du zufrieden mit dem Interview?" (1-10)
+
+"Dürfen wir dich ggf. für eine Folgeinterview kontaktieren?" (Ja / Nein + E-Mail optional)
+
+"Vielen Dank für deine Teilnahme und noch viel Spaß beim Spielen."
 
 
 ## Anforderungen
