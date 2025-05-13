@@ -19,15 +19,15 @@ Tertiary Color: #00669C Interaction ![#00669C](https://placehold.co/15x15/00669C
 
 Primary Colors:
 
-#1E2A45 Background ![#1E2A45](https://placehold.co/15x15/1E2A45/1E2A45.png)
+Background #1E2A45 ![#1E2A45](https://placehold.co/15x15/1E2A45/1E2A45.png)
 
-#D4AF37 Accent colors for icons etc. ![#D4AF37](https://placehold.co/15x15/D4AF37/D4AF37.png)
+Accent colors for icons etc. #D4AF37  ![#D4AF37](https://placehold.co/15x15/D4AF37/D4AF37.png)
 
 Secondary Colors:
 
-#CCCCCC Text ![#CCCCCC](https://placehold.co/15x15/CCCCCC/CCCCCC.png)
+Text #CCCCCC ![#CCCCCC](https://placehold.co/15x15/CCCCCC/CCCCCC.png)
 
-#4C6FFF Interaction (e.g. Hover) ![#4C6FFF](https://placehold.co/15x15/4C6FFF/4C6FFF.png)
+Interaction (e.g. Hover) #4C6FFF ![#4C6FFF](https://placehold.co/15x15/4C6FFF/4C6FFF.png)
 
 ### Proposed Font Combination
 
