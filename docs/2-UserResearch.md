@@ -128,3 +128,84 @@ Die Feldstudie würde sich eignen, da es viele Turniere und ähnliche Veranstalt
 beobachtet werden kann. Dadurch können Informationen über das Verhalten während des Spiels als auch der Vorbereitung gesammelt werden.
 
 Die Fokusgruppe wäre ebenfalls eine nützliche Möglichkeit, um Einblicke in das Verhalten und Meinung des Users im Bezug auf die App zu bekommen. 
+
+
+## Personae
+
+### Persona 1: Jonas
+
+- Name: Jonas  
+- Alter: 36 Jahre  
+- Beruf: IT-Projektassistenz  
+- Spielhäufigkeit: Alle zwei Wochen + seltenere Events  
+- Wettbewerbsorientierung: 4/10  
+- Komplexitätsempfinden: Mittel bis komplex  
+
+#### Motivation & Verhalten  
+- Legt Wert auf eine solide Vorbereitung vor dem Spiel (ca. 30 Minuten)  
+- Nutzt mehrere Quellen parallel (Regelbuch, Warscrolls, Reddit, Google)  
+- Stellt gezielte Regel-Fragen wie „Darf ich nach dem Fernkampf chargen?“  
+
+#### Aktuelle Tools & Probleme  
+- Keine Nutzung der offiziellen App – "zu unübersichtlich"  
+- Hauptprobleme:  
+  - Regelrecherche bei Synergien  
+  - Verständnis von Sonderregeln  
+
+#### App-Wünsche  
+- Schnelle Regelantworten  
+- Taktik-Tipps zu Spielzügen  
+- Visuell übersichtliches UI, ohne Tabellen-Feeling  
+- Offline-Inhalte und innovative Ideen wie Figurenscanner  
+
+
+
+### Persona 2: Bernd
+
+- Name: Bernd  
+- Alter: 58 Jahre  
+- Beruf: Lagerdisponent  
+- Spielhäufigkeit: Monatlich  
+- Wettbewerbsorientierung: 3–4/10  
+- Komplexitätsempfinden: Einfach bis mittel  
+
+#### Motivation & Verhalten  
+- Setzt auf Struktur: Fraktionswahl → Kartenwahl → Packen  
+- Fokus auf funktionale Klarheit statt Design  
+- Spielvorbereitung ca. 30 Minuten  
+
+#### Aktuelle Tools & Probleme  
+- Nutzt viele Apps anderer Systeme (Bushido, Infinity)  
+- Genervt von:  
+  - Verteilten Infos in GW-Apps  
+  - Schlechter Navigation und Auffindbarkeit  
+
+#### App-Wünsche  
+- Fähigkeitserklärungen per Tap  
+- Einheiten alphabetisch sortiert  
+- Fähigkeiten-Tracking (z. B. "Once per Game")  
+
+
+
+### Persona 3: Lukas
+
+- Name: Lukas  
+- Alter: 40 Jahre  
+- Beruf: Technischer Produktmanager  
+- Spielhäufigkeit: 1–2x/Monat  
+- Wettbewerbsorientierung: 5/10  
+- Komplexitätsempfinden: Hoch, aber machbar mit Tools  
+
+#### Motivation & Verhalten  
+- Sucht nach klarer Übersicht bei Regeln und Einheiten  
+- Offen für digitale Helfer, wenn sie intuitiv und schnell sind  
+
+#### Aktuelle Tools & Probleme  
+- Greift oft auf Foren und Screenshots zurück  
+- Kombiniert Print und Digital  
+- Bisher keine App, die „alles kann“  
+
+#### App-Wünsche  
+- Intelligente Suche bei Regeln und Fähigkeiten  
+- Figuren-Scanning mit Kamera für Schnellinfos  
+- Matchübersicht und QR-Code-Vernetzung mit Gegnern  
