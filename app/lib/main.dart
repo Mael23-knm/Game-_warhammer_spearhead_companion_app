@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_hci_demo/l10n/generated/app_localizations.dart';
+import 'package:warhammer_spearhead_companion_app/l10n/generated/app_localizations.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'routing/router.dart';
@@ -28,7 +28,7 @@ class MainApp extends StatelessWidget {
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       themeMode: ThemeMode.system,
-      title: 'Flutter Demo',
+      title: 'Warhammer Spearhead Companion App',
       routerConfig: router, 
       debugShowCheckedModeBanner: false,
     );

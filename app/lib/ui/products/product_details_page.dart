@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_hci_demo/utils/localization.dart';
+import 'package:warhammer_spearhead_companion_app/utils/localization.dart';
 
 class ProductDetailsPage extends StatelessWidget {
   final int id;

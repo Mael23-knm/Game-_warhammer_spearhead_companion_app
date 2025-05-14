@@ -1,6 +1,6 @@
 {
-    "name": "flutter_hci_demo",
-    "short_name": "flutter_hci_demo",
+    "name": "warhammer_spearhead_companion_app",
+    "short_name": "warhammer_spearhead_companion_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
