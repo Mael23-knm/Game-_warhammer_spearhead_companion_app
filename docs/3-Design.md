@@ -5,6 +5,18 @@
 This is the proposed Paper Prototype 1
 ![Paper Prototype 1 by Johannes](assets/images/paperprototype1.jpg)
 
+Feedback:
+- search button in wiki is overlooked easily => search bar instead?
+- longpress function in faction selection unclear for user => instead longclick --> popup menu from bottom with link to wiki or context menu?
+- Maybe info icon near the faction headline instead of longpress
+
+This is the proposed Paper Prototype 2
+![Paper Prototype 2 by Max](assets/images/paperprototype2.jpg)
+
+Feedback:
+- Presentation of units (in detail the layout in which they are presented)
+- missing main menu or tutorial
+
 ## Fonts and Colors
 
 ### Proposed Color Scheme 1 (Split Complementary)
