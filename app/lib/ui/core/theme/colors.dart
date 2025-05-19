@@ -5,37 +5,24 @@
 import 'package:flutter/material.dart';
 
 abstract final class AppColors {
-  static const black1 = Color(0xFF101010);
-  static const white1 = Color(0xFFFFF7FA);
-  static const grey1 = Color(0xFFF2F2F2);
-  static const grey2 = Color(0xFF4D4D4D);
-  static const grey3 = Color(0xFFA4A4A4);
-  static const whiteTransparent =
-      Color(0x4DFFFFFF); // Figma rgba(255, 255, 255, 0.3)
-  static const blackTransparent = Color(0x4D000000);
-  static const red1 = Color(0xFFE74C3C);
+  static const bgColor1 = Color(0xFFE8E9F3);
+  static const textColor1 = Color(0xFF230007);
+  static const highlightTextColor1 = Color(0xFFD2BF55);
+  static const highlightBorderColor1 = Color(0xFFD2BF55);
+  static const highlightBgColor1 = Color(0xFF0D00A4);
+  static const highlightBorderColor2 = Color(0xFF0D00A4);
+  static const appBgColor1 = Color(0xFF95969D);
 
-  static const lightColorScheme = ColorScheme(
-    brightness: Brightness.light,
-    primary: AppColors.black1,
-    onPrimary: AppColors.white1,
-    secondary: AppColors.black1,
-    onSecondary: AppColors.white1,
-    surface: Colors.white,
-    onSurface: AppColors.black1,
-    error: Colors.white,
-    onError: Colors.red,
-  );
 
   static const darkColorScheme = ColorScheme(
     brightness: Brightness.dark,
-    primary: AppColors.white1,
-    onPrimary: AppColors.black1,
-    secondary: AppColors.white1,
-    onSecondary: AppColors.black1,
-    surface: AppColors.black1,
-    onSurface: Colors.white,
+    primary: AppColors.bgColor1,
+    onPrimary: AppColors.textColor1,
+    secondary: AppColors.highlightBgColor1,
+    onSecondary: AppColors.highlightTextColor1,
+    surface: AppColors.appBgColor1,
+    onSurface: AppColors.textColor1,
     error: Colors.black,
-    onError: AppColors.red1,
+    onError: Colors.red,
   );
 }

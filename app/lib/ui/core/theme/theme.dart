@@ -31,37 +31,29 @@ abstract final class AppTheme {
     bodySmall: TextStyle(
       fontSize: 14,
       fontWeight: FontWeight.w400,
-      color: AppColors.grey3,
+      color: AppColors.textColor1,
     ),
     labelSmall: TextStyle(
       fontSize: 10,
       fontWeight: FontWeight.w500,
-      color: AppColors.grey3,
+      color: AppColors.textColor1,
     ),
     labelLarge: TextStyle(
       fontSize: 18,
       fontWeight: FontWeight.w400,
-      color: AppColors.grey3,
+      color: AppColors.textColor1,
     ),
   );
 
   static const _inputDecorationTheme = InputDecorationTheme(
     hintStyle: TextStyle(
       // grey3 works for both light and dark themes
-      color: AppColors.grey3,
+      color: AppColors.textColor1,
       fontSize: 18.0,
       fontWeight: FontWeight.w400,
     ),
   );
 
-  static ThemeData lightTheme = ThemeData(
-    useMaterial3: true,
-    brightness: Brightness.light,
-    colorScheme: AppColors.lightColorScheme,
-    textTheme: _textTheme,
-    inputDecorationTheme: _inputDecorationTheme,
-    extensions: [],
-  );
 
   static ThemeData darkTheme = ThemeData(
     useMaterial3: true,
