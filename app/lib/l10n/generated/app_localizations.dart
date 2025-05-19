@@ -95,41 +95,23 @@ abstract class AppLocalizations {
     Locale('en')
   ];
 
-  /// No description provided for @home_title.
+  /// No description provided for @wiki_title.
   ///
   /// In en, this message translates to:
-  /// **'Counter Example'**
-  String get home_title;
+  /// **'Wiki'**
+  String get wiki_title;
 
-  /// No description provided for @home_fab_tooltip.
+  /// No description provided for @join_title.
   ///
   /// In en, this message translates to:
-  /// **'Increment'**
-  String get home_fab_tooltip;
+  /// **'Join game'**
+  String get join_title;
 
-  /// No description provided for @settings_title.
+  /// No description provided for @create_title.
   ///
   /// In en, this message translates to:
-  /// **'Settings'**
-  String get settings_title;
-
-  /// No description provided for @settings_switch_mode.
-  ///
-  /// In en, this message translates to:
-  /// **'Dark Mode'**
-  String get settings_switch_mode;
-
-  /// No description provided for @settings_text_name.
-  ///
-  /// In en, this message translates to:
-  /// **'Name'**
-  String get settings_text_name;
-
-  /// No description provided for @settings_text_name_hint_text.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter your name'**
-  String get settings_text_name_hint_text;
+  /// **'Create game'**
+  String get create_title;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

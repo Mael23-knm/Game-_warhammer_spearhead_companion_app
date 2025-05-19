@@ -9,20 +9,11 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get home_title => 'Counter Example';
+  String get wiki_title => 'Wiki';
 
   @override
-  String get home_fab_tooltip => 'Increment';
+  String get join_title => 'Join game';
 
   @override
-  String get settings_title => 'Settings';
-
-  @override
-  String get settings_switch_mode => 'Dark Mode';
-
-  @override
-  String get settings_text_name => 'Name';
-
-  @override
-  String get settings_text_name_hint_text => 'Enter your name';
+  String get create_title => 'Create game';
 }

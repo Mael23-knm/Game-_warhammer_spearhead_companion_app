@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:warhammer_spearhead_companion_app/ui/create/create_page.dart';
+import 'package:warhammer_spearhead_companion_app/ui/join/join_page.dart';
+import 'package:warhammer_spearhead_companion_app/ui/wiki/wiki_page.dart';
 import '../ui/core/ui/scaffold_with_navigation_bar.dart';
-import '../ui/home/home_page.dart';
-import '../ui/products/product_details_page.dart';
-import '../ui/products/products_page.dart';
-import '../ui/settings/settings_page.dart';
 import 'routes.dart';
 
 // based on https://github.com/flutter/packages/blob/main/packages/go_router/example/lib/stateful_shell_route.dart
 
 // root navigator key and for each entry in the bottom navigation bar a navigator key
-final _rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'home');
-final _settingsNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'settings');
-final _productsNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'products');
-final _homeNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'homeBranch');
+final _rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'root');
+final _wikiNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'wiki');
+final _joinNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'join');
+final _createNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'create');
 
 final router = GoRouter(
   navigatorKey: _rootNavigatorKey,
   debugLogDiagnostics: true,
+  initialLocation: Routes.wiki,
   routes: [
     StatefulShellRoute.indexedStack(
       builder: (context, state, navigationShell) {
@@ -30,43 +30,32 @@ final router = GoRouter(
 
 final _bottomNavBranches = [
   StatefulShellBranch(
-    navigatorKey: _homeNavigatorKey,
+    navigatorKey: _joinNavigatorKey,
     routes: [
       GoRoute(
-        path: Routes.home,
-        builder: (context, state) => const HomePage(),),
+        path: Routes.join,
+        builder: (context, state) => const JoinPage(),),
     ],),
     StatefulShellBranch(
-    navigatorKey: _productsNavigatorKey,
+    navigatorKey: _wikiNavigatorKey,
     routes: [
       GoRoute(
-        path: Routes.products,
-        builder: (context, state) => const ProductsPage(),
+        path: Routes.wiki,
+        builder: (context, state) => const WikiPage(),
         routes: [
           GoRoute(
-            path: Routes.productDetails,
-            pageBuilder: (context, state) {
-              final id = state.pathParameters['id']!;
-              // more transitions see https://github.com/flutter/packages/blob/main/packages/go_router/example/lib/transition_animations.dart
-              return CustomTransitionPage(
-                child: ProductDetailsPage(id: int.parse(id)),
-                transitionsBuilder:
-                    (_, animation, _, child) =>
-                        ScaleTransition(scale: animation, child: child),
-              );
-            }
+            path: Routes.wiki,
+            builder: (context, state) => const WikiPage(),
           ),
         ],
       ),
     ],
   ),
   StatefulShellBranch(
-    navigatorKey: _settingsNavigatorKey,
+    navigatorKey: _createNavigatorKey,
     routes: [
       GoRoute(
-        path: Routes.settings,
-        builder: (context, state) => const SettingsPage(),
-      ),
-    ],
-  ),
+        path: Routes.create,
+        builder: (context, state) => const CreatePage(),),
+    ],),
 ];

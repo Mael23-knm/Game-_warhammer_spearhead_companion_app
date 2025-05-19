@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import '../../../utils/localization.dart';
 
 class ScaffoldWithNavigationBar extends StatelessWidget {
   /// Constructs an [ScaffoldWithNavBar].
@@ -19,10 +20,10 @@ class ScaffoldWithNavigationBar extends StatelessWidget {
       body: navigationShell,
       bottomNavigationBar: NavigationBar(
         destinations: <NavigationDestination>[
-          NavigationDestination(icon: Icon(Icons.home), label: 'Home'),
-          NavigationDestination(icon: Icon(Icons.shop), label: 'Products'),
+          NavigationDestination(icon: Icon(Icons.home), label: context.loc.join_title),
+          NavigationDestination(icon: Icon(Icons.shop), label: context.loc.wiki_title),
           NavigationDestination(
-              icon: Icon(Icons.settings), label: 'Settings'),
+              icon: Icon(Icons.settings), label: context.loc.create_title),
         ],
         selectedIndex: navigationShell.currentIndex,
         onDestinationSelected: (int index) => _onDestinationSelected(context, index),

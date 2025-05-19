@@ -1,9 +1,9 @@
 {
-  "home_title": "Counter Example", 
-  "home_fab_tooltip": "Increment",
-  "settings_title": "Settings",
-  "settings_switch_mode": "Dark Mode",
-  "settings_text_name": "Name",
-  "settings_text_name_hint_text": "Enter your name"
+  "wiki_title": "Wiki", 
+
+  "join_title": "Join game",
+
+  "create_title": "Create game"
+
   
 }
