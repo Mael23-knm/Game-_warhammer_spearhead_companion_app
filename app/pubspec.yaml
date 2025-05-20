@@ -12,6 +12,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   go_router: ^14.8.1
+  google_fonts: ^6.2.1
   intl: any
   rename_app: ^1.6.3
 
@@ -25,9 +26,13 @@ flutter:
   generate: true
   uses-material-design: true
 
+  assets:
+    - logo/
+    - assets/
+
 # flutter pub run flutter_launcher_icons
 flutter_launcher_icons:
-  image_path: "lib/assets/logo/logo2_cut.png"
+  image_path: "logo/logo2_cut.png"
 
   android: "launcher_icon"
   # image_path_android: "assets/icon/icon.png"
@@ -45,15 +50,16 @@ flutter_launcher_icons:
 
   web:
     generate: true
-    image_path: "lib/assets/logo/logo2_cut.png"
+    image_path: "logo/logo2_cut.png"
     background_color: "#hexcode"
     theme_color: "#hexcode"
 
   windows:
     generate: true
-    image_path: "lib/assets/logo/logo2_cut.png"
+    image_path: "logo/logo2_cut.png"
     icon_size: 48 # min:48, max:256, default: 48
 
   macos:
     generate: true
-    image_path: "lib/assets/logo/logo2_cut.png"
+    image_path: "logo/logo2_cut.png"
+
