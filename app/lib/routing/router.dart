@@ -32,11 +32,10 @@ final _bottomNavBranches = [
   StatefulShellBranch(
     navigatorKey: _joinNavigatorKey,
     routes: [
-      GoRoute(
-        path: Routes.join,
-        builder: (context, state) => const JoinPage(),),
-    ],),
-    StatefulShellBranch(
+      GoRoute(path: Routes.join, builder: (context, state) => const JoinPage()),
+    ],
+  ),
+  StatefulShellBranch(
     navigatorKey: _wikiNavigatorKey,
     routes: [
       GoRoute(
@@ -54,8 +53,7 @@ final _bottomNavBranches = [
   StatefulShellBranch(
     navigatorKey: _createNavigatorKey,
     routes: [
-      GoRoute(
-        path: Routes.create,
-        builder: (context, state) => const CreatePage(),),
-    ],),
+      GoRoute(path: Routes.create, builder: (context, state) => CreatePage()),
+    ],
+  ),
 ];
