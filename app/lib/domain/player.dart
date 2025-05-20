@@ -1,5 +1,3 @@
-import 'dart:ffi';
-
 class Player {
   final String userName;
 
