@@ -7,15 +7,11 @@ import '../../routing/routes.dart';
 class JoinPage extends StatelessWidget {
   const JoinPage({super.key});
 
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text(context.loc.join_title),
-      ),
-      body:
-        Text("")
+      appBar: AppBar(title: Text(context.loc.join_title)),
+      body: Text("Join Game Page"),
     );
   }
 }

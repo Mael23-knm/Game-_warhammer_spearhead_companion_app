@@ -12,17 +12,8 @@ class _WikiPageState extends State<WikiPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        appBar: AppBar(
-          title: Text(context.loc.wiki_title),
-        ),
-        body: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: <Widget>[
-
-            ],
-          ),
-        ),
+      appBar: AppBar(title: Text(context.loc.wiki_title)),
+      body: Center(child: Text("Wiki Main Page")),
     );
   }
 }
