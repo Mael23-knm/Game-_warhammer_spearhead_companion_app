@@ -3,6 +3,7 @@
 // found in the LICENSE file.
 
 import 'package:flutter/material.dart';
+import 'util.dart';
 
 import 'colors.dart';
 
@@ -11,23 +12,23 @@ abstract final class AppTheme {
     headlineLarge: TextStyle(
       fontSize: 32,
       fontWeight: FontWeight.w500,
+      color: AppColors.highlightTextColor1,
+      backgroundColor: AppColors.highlightBgColor1,
     ),
     headlineSmall: TextStyle(
       fontSize: 18,
       fontWeight: FontWeight.w400,
+      color: AppColors.highlightTextColor1,
+      backgroundColor: AppColors.highlightBgColor1,
     ),
     titleMedium: TextStyle(
       fontSize: 18,
       fontWeight: FontWeight.w500,
+      color: AppColors.highlightTextColor1,
+      backgroundColor: AppColors.highlightBgColor1,
     ),
-    bodyLarge: TextStyle(
-      fontSize: 18,
-      fontWeight: FontWeight.w400,
-    ),
-    bodyMedium: TextStyle(
-      fontSize: 16,
-      fontWeight: FontWeight.w400,
-    ),
+    bodyLarge: TextStyle(fontSize: 18, fontWeight: FontWeight.w400),
+    bodyMedium: TextStyle(fontSize: 16, fontWeight: FontWeight.w400),
     bodySmall: TextStyle(
       fontSize: 14,
       fontWeight: FontWeight.w400,
@@ -53,7 +54,6 @@ abstract final class AppTheme {
       fontWeight: FontWeight.w400,
     ),
   );
-
 
   static ThemeData darkTheme = ThemeData(
     useMaterial3: true,
