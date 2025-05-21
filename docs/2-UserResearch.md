@@ -2,8 +2,21 @@
 
 ## Problembeschreibung
 
-Aktuell gibt es nur unübersichtliche Companion-Apps, welche dem Nutzer nur über sehr umständliche Untermenüs Informationen bereitstellen.
-Zusätzlich ist Warhammer ein komplexes Spiel, bei welchem Informationen von entscheidendem Nutzen sind.
+Warhammer Spearhead ist ein Tabletop-Strategiespiel, bei dem zwei oder mehr Spieler Armeen aus Miniaturen gegeneinander antreten lassen. Jede Armee (auch „Fraktion“ genannt) hat eigene Regeln, Fähigkeiten und Einheiten. Um das Spiel zu starten, müssen sich Spieler zunächst für eine Fraktion entscheiden. Diese Wahl ist nicht nur strategisch relevant, sondern auch komplex, da jede Fraktion unterschiedliche Stärken, Schwächen und Synergien mit sich bringt.
+
+Aktuell nutzen viele Spieler eine Mischung aus Büchern, PDFs, Webseiten und Apps, um sich zu informieren. Die offiziellen Companion-Apps sind oft überladen oder bieten Informationen nur über viele verschachtelte Menüs an. Das führt zu langen Vorbereitungszeiten, Frust über die Bedienung und Verzögerungen im Spielablauf besonders wenn man spontan oder unterwegs spielt.
+
+Auch während des Spiels müssen Spieler wiederholt auf Fraktionsinformationen oder Regeln zugreifen.
+
+## Ziel unserer App
+
+Unsere App soll Warhammer-Spearhead-Spielern dabei helfen:
+
+    Schnell und intuitiv eine Fraktion auszuwählen, inkl. aller relevanten Infos (Einheiten, Fähigkeiten, Sonderregeln).
+
+    Sich mit anderen Spielern zu verbinden, indem ein Spieler ein Spiel hostet (über QR-Code oder Game-ID) und andere beitreten.
+
+    Während des Spiels einfach auf Regeln, Fähigkeiten und den Zustand von Einheiten zugreifen zu können.
 
 ## Stakeholder
 
