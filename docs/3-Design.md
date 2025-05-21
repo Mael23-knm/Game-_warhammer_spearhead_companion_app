@@ -172,13 +172,3 @@ Spielvorbereitung mit Lieblingsfraktion
 
 Komplettes Spiel im vernetzten Modus durchführen
 
-##5. Testfälle:
-
-Testfall 1: Fraktionsauswahl
-Benutzer konnten erfolgreich eine Fraktion auswählen und die App zeigte korrekte, regelkonforme Einheiten an.
-
-Testfall 2: Spielphasen
-Die sieben Phasen wurden korrekt in der UI dargestellt. Der Wechsel per Button funktionierte einwandfrei und die aktuelle Phase war visuell deutlich erkennbar.
-
-#Fazit:
-Die Tests haben wertvolle Hinweise auf Usability-Probleme gegeben, insbesondere bei der Informationszugänglichkeit (Wiki, Fraktionen), Navigation und Einführungsunterstützung. Die geplanten UI-Anpassungen (Icons, Menüs, Layout-Optimierung) sollen die Nutzerführung deutlich verbessern.
