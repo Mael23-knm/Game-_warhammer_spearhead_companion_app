@@ -4,12 +4,16 @@ import 'gamephase.dart';
 class GameState {
   final String gameId;
   final Player host;
-  final Player client;
+  late Player client;
   late GamePhase currentphase;
   late int roundNr;
   late Player currentPlayer;
 
-  GameState({required this.gameId, required this.host, required this.client});
+  GameState({required this.gameId, required this.host});
+
+  setClient(Player client){
+    this.client = client;
+  }
 
   initGame(Player beginningPlayer) {
     currentphase.setCurrentPhase(Phase.startOfTurn);
