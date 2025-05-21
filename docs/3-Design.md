@@ -131,3 +131,54 @@ Erwartete Ergebnis:
 - UI zeigt deutlich, in welcher Phase sich der Spieler befindet
 
 ## Demo
+
+
+
+#Zusammenfassung der wichtigsten Erkenntnisse und Anpassungen (Reflexion auf den UI-Test):
+Beim UI-Test und durch Rückmeldungen aus der Nutzung des Paper-Prototyps ergaben sich mehrere Verbesserungspotenziale in Bezug auf Benutzerführung, visuelle Gestaltung und Funktionsverständnis:
+
+##1. Suchfunktion und Wiki-Zugriff:
+
+Der aktuelle Search Button im Wiki wurde von Testpersonen leicht übersehen.
+
+Verbesserungsvorschlag: Eine prominentere Suchleiste statt eines Buttons.
+
+Die Longpress-Funktion zur Fraktionsinfo war unklar. Stattdessen wurde vorgeschlagen, ein Kontextmenü oder ein Bottom-Sheet über einen einfachen Klick zu öffnen – z. B. mit Verlinkung zum Wiki oder einer kurzen Fraktionsinfo.
+
+Ergänzend: Ein Info-Icon neben dem Fraktionsnamen wäre intuitiver als eine versteckte Longpress-Funktion.
+
+##2. Präsentation & Navigation:
+
+Die Detailansicht der Einheiten wurde als unübersichtlich empfunden. Hier wird eine Überarbeitung des Layouts angestrebt.
+
+Ein Hauptmenü oder Tutorial fehlt derzeit und wurde mehrfach als notwendig genannt, besonders für Erstnutzer:innen.
+
+##3. Farben, Schrift & Logo:
+
+Zwei alternative Farbpaletten wurden vorgeschlagen – eine mit kräftigen Kontrasten (#36009C vs. #00669C), die andere mit dunklem Hintergrund und goldfarbenen Akzenten (#1E2A45 + #D4AF37).
+
+Als Schriften wurden Inter (für Lesbarkeit) und Cinzel (für thematische Wirkung) gewählt.
+
+Zwei Logo-Vorschläge stammen aus recraft.ai und ChatGPT (DALL·E), die noch weiter evaluiert werden.
+
+##4. Evaluierte Aufgaben (App-Tasks):
+Die folgenden Nutzungsszenarien wurden erfolgreich getestet:
+
+Fraktionsinformationen abrufen („Stormcast Eternals“)
+
+Strategische Infos zu Gegnerfraktionen finden („Skaven“)
+
+Spielvorbereitung mit Lieblingsfraktion
+
+Komplettes Spiel im vernetzten Modus durchführen
+
+##5. Testfälle:
+
+Testfall 1: Fraktionsauswahl
+Benutzer konnten erfolgreich eine Fraktion auswählen und die App zeigte korrekte, regelkonforme Einheiten an.
+
+Testfall 2: Spielphasen
+Die sieben Phasen wurden korrekt in der UI dargestellt. Der Wechsel per Button funktionierte einwandfrei und die aktuelle Phase war visuell deutlich erkennbar.
+
+#Fazit:
+Die Tests haben wertvolle Hinweise auf Usability-Probleme gegeben, insbesondere bei der Informationszugänglichkeit (Wiki, Fraktionen), Navigation und Einführungsunterstützung. Die geplanten UI-Anpassungen (Icons, Menüs, Layout-Optimierung) sollen die Nutzerführung deutlich verbessern.
