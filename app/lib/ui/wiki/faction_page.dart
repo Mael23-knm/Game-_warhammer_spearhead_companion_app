@@ -11,10 +11,16 @@ class FactionPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: Titlebar("Faction A", true, "assets/test/testfaction.jpg"),
-      body: Column(children: [
-
-          ]
-        ),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          // Faction description as simple text
+          Text(
+            "In the years before the Age of Sigmar began, the Stormcast Eternals honed their martial skills...",
+          ),
+          
+        ],
+      ),
     );
   }
 }
