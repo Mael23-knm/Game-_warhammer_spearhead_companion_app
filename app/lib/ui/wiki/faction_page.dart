@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import '../../utils/localization.dart';
 
 import '../../ui/core/ui/titlebar.dart';
+import 'battletraits_section.dart';
+import 'regimentalabilites_section.dart';
+import 'units_subpage.dart';
 
 class FactionPage extends StatelessWidget {
   const FactionPage(this.factionId, {super.key});
@@ -18,7 +21,19 @@ class FactionPage extends StatelessWidget {
           Text(
             "In the years before the Age of Sigmar began, the Stormcast Eternals honed their martial skills...",
           ),
-          
+          SizedBox(height: 12),
+
+          // Battle Traits
+          BattletraitsSection(),
+          SizedBox(height: 12),
+
+          // Regimental Abilities
+          RegimentalAbilitiesSection(),
+          SizedBox(height: 12),
+
+          // Units (repeatable)
+          UnitsSubpage(),
+          SizedBox(height: 12),
         ],
       ),
     );
