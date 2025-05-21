@@ -27,7 +27,7 @@ Die Spieler sind ganz klare Stakeholders, da es sich bei ihnen um die Hauptnutze
 Die Spieler des Spiels Warhammer Spearhead und solche die es noch werden wollen sind unsere Hauptzielgruppe, da sie Informationen über 
 das Spiel möglichst einfach beziehen möchten.
 
-Unsere Hauptzielgruppe sind Freizeitspieler und Hobby-Strategen, die regelmäßig oder gelegentlich Warhammer Spearhead spielen und dabei einfache digitale Unterstützung suchen – besonders bei der Fraktionswahl und im Spielverlauf.
+Unsere Hauptzielgruppe sind Freizeitspieler und Hobby-Strategen, die regelmäßig oder gelegentlich Warhammer Spearhead spielen und dabei einfache digitale Unterstützung suchen besonders bei der Fraktionswahl und im Spielverlauf.
 
 ## User Kriterien
 
