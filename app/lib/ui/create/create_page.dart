@@ -14,13 +14,10 @@ class CreatePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Column(
-        children: [
-          //Titlebar(context.loc.create_title, true, "logo/logo2.png"),
-          Titlebar(context.loc.create_title),
-          Text("Create Page Game"),
-        ],
-      ),
+      appBar: Titlebar(
+        context.loc.create_title,
+      ), //Titlebar(context.loc.create_title, true, "logo/logo2.png"),
+      body: Column(children: [Text("Create Page Game")]),
     );
   }
 }

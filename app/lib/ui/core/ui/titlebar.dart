@@ -7,11 +7,14 @@ import '../../../routing/routes.dart';
 
 import '../theme/util.dart';
 
-class Titlebar extends StatelessWidget {
+class Titlebar extends StatelessWidget implements PreferredSizeWidget {
   const Titlebar(this.title, [this.hasIcon = false, this.iconPath = ""]);
   final String title;
   final bool hasIcon;
   final String iconPath;
+
+  @override
+  Size get preferredSize => const Size.fromHeight(kToolbarHeight);
 
   Widget getAppbarWithoutIcon(BuildContext context) {
     TextTheme textTheme = createTextTheme(context, "Inter", "Cinzel");

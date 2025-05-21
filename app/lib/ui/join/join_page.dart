@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../utils/localization.dart';
 import '../../routing/routes.dart';
+import '../core/ui/titlebar.dart';
 
 class JoinPage extends StatelessWidget {
   const JoinPage({super.key});
@@ -10,7 +11,7 @@ class JoinPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(context.loc.join_title)),
+      appBar: Titlebar(context.loc.join_title),
       body: Text("Join Game Page"),
     );
   }

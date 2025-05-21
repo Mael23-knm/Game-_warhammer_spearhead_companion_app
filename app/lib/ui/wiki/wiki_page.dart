@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import '../../utils/localization.dart';
 
+import '../core/ui/titlebar.dart';
+
 class WikiPage extends StatefulWidget {
   const WikiPage({super.key});
 
@@ -11,10 +13,7 @@ class WikiPage extends StatefulWidget {
 class _WikiPageState extends State<WikiPage> {
   final List<Map<String, String>> factionItems = List.generate(
     20,
-    (index) => {
-      'image': 'assets/test/testfaction.jpg',
-      'label': 'Faction A',
-    },
+    (index) => {'image': 'assets/test/testfaction.jpg', 'label': 'Faction A'},
   );
 
   final List<Map<String, String>> unitItems = [
@@ -32,23 +31,7 @@ class _WikiPageState extends State<WikiPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.grey[400],
-      appBar: AppBar(
-        title: Container(
-          padding: const EdgeInsets.all(8),
-          color: Colors.blue[900],
-          child: Center(
-            child: Text(
-              context.loc.wiki_title.toUpperCase(),
-              style: const TextStyle(
-                fontWeight: FontWeight.bold,
-                fontSize: 24,
-                color: Colors.yellow,
-              ),
-            ),
-          ),
-        ),
-        toolbarHeight: 80,
-      ),
+      appBar: Titlebar(context.loc.wiki_title),
       body: ListView(
         padding: const EdgeInsets.only(top: 10, bottom: 16),
         children: [
@@ -104,26 +87,28 @@ class _WikiPageState extends State<WikiPage> {
                 mainAxisSpacing: 10,
                 crossAxisSpacing: 10,
                 childAspectRatio: 0.65,
-                children: items.map((item) {
-                  return Column(
-                    children: [
-                      Expanded(
-                        child: Image.asset(
-                          item['image']!,
-                          fit: BoxFit.contain,
-                          errorBuilder: (context, error, stackTrace) =>
-                              const Icon(Icons.broken_image),
-                        ),
-                      ),
-                      const SizedBox(height: 4),
-                      Text(
-                        item['label']!,
-                        style: const TextStyle(fontSize: 12),
-                        textAlign: TextAlign.center,
-                      ),
-                    ],
-                  );
-                }).toList(),
+                children:
+                    items.map((item) {
+                      return Column(
+                        children: [
+                          Expanded(
+                            child: Image.asset(
+                              item['image']!,
+                              fit: BoxFit.contain,
+                              errorBuilder:
+                                  (context, error, stackTrace) =>
+                                      const Icon(Icons.broken_image),
+                            ),
+                          ),
+                          const SizedBox(height: 4),
+                          Text(
+                            item['label']!,
+                            style: const TextStyle(fontSize: 12),
+                            textAlign: TextAlign.center,
+                          ),
+                        ],
+                      );
+                    }).toList(),
               ),
             ),
           ],
