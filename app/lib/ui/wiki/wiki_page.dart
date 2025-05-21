@@ -9,6 +9,25 @@ class WikiPage extends StatefulWidget {
 }
 
 class _WikiPageState extends State<WikiPage> {
+  // ✅ Die Daten gehören **hierher**
+  final List<Map<String, String>> factionItems = List.generate(
+    20,
+    (index) => {
+      'image': 'assets/test/testfaction.jpg',
+      'label': 'Faction A',
+    },
+  );
+
+  final List<Map<String, String>> unitItems = [
+    {'image': 'assets/images/unit_icon.png', 'label': 'Unit A'},
+    {'image': 'assets/images/unit_icon.png', 'label': 'Unit B'},
+  ];
+
+  final List<Map<String, String>> itemItems = [
+    {'image': 'assets/images/item_icon.png', 'label': 'Item X'},
+    {'image': 'assets/images/item_icon.png', 'label': 'Item Y'},
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -53,16 +72,15 @@ class _WikiPageState extends State<WikiPage> {
             ),
           ),
           const SizedBox(height: 16),
-          _buildExpansionTile("Factions", ["Faction 1", "Faction 2"]),
-          _buildExpansionTile("Units", ["Unit A", "Unit B"]),
-          _buildExpansionTile("Items", ["Item X", "Item Y"]),
+          _buildExpansionTile("Factions", factionItems),
+          _buildExpansionTile("Units", unitItems),
+          _buildExpansionTile("Items", itemItems),
         ],
       ),
-
     );
   }
 
-  Widget _buildExpansionTile(String title, List<String> children) {
+  Widget _buildExpansionTile(String title, List<Map<String, String>> items) {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 4),
       child: Container(
@@ -76,14 +94,39 @@ class _WikiPageState extends State<WikiPage> {
             title,
             style: const TextStyle(fontWeight: FontWeight.bold),
           ),
-          children: children
-              .map((item) => ListTile(
-                    title: Text(item),
-                    onTap: () {
-                      // Inhalt öffnen
-                    },
-                  ))
-              .toList(),
+          children: [
+            Padding(
+              padding: const EdgeInsets.all(8.0),
+              child: GridView.count(
+                physics: const NeverScrollableScrollPhysics(),
+                shrinkWrap: true,
+                crossAxisCount: 4,
+                mainAxisSpacing: 10,
+                crossAxisSpacing: 10,
+                childAspectRatio: 0.65,
+                children: items.map((item) {
+                  return Column(
+                    children: [
+                      Expanded(
+                        child: Image.asset(
+                          item['image']!,
+                          fit: BoxFit.contain,
+                          errorBuilder: (context, error, stackTrace) =>
+                              const Icon(Icons.broken_image),
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        item['label']!,
+                        style: const TextStyle(fontSize: 12),
+                        textAlign: TextAlign.center,
+                      ),
+                    ],
+                  );
+                }).toList(),
+              ),
+            ),
+          ],
         ),
       ),
     );
