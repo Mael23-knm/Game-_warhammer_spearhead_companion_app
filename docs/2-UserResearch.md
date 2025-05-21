@@ -224,3 +224,14 @@ Die Fokusgruppe wäre ebenfalls eine nützliche Möglichkeit, um Einblicke in da
 - Intelligente Suche bei Regeln und Fähigkeiten  
 - Figuren-Scanning mit Kamera für Schnellinfos  
 - Matchübersicht und QR-Code-Vernetzung mit Gegnern  
+
+
+# Nachfolgende gedanken zu den Interviews
+- Interviews liefen sehr gut, User waren mit der Materie vertraut und haben interessante vorschläge und antworten gegeben
+- wünsche für leichtigkeit, benutzerfreundlichkeit und leichtigkeit
+- User waren sehr interessiert an einer kostenfreien App, Warhammer scheint sehr auf seinem "Premium" aufzubauen
+- eine gute weitere idee wäre gewesen, noch mehr auf die einzelnen ideen der user einzugehen, aber die Interviewees waren nicht allzu technisch affin.
+
+# Hilfsmittel während des Interviews
+- Die offizielle Age of Sigmar App: https://play.google.com/store/apps/details?id=com.gamesworkshop.aos4&hl=de
+- Die Bushido Companion App : https://play.google.com/store/apps/details?id=de.molkow.bushido&hl=gsw
