@@ -43,3 +43,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+/linux/flutter/generated_plugin*
+/macos/flutter/GeneratedPluginRegistrant.cache
+/windows/flutter/generated_plugin*
