@@ -134,10 +134,10 @@ Erwartete Ergebnis:
 
 
 
-#Zusammenfassung der wichtigsten Erkenntnisse und Anpassungen (Reflexion auf den UI-Test):
+# Zusammenfassung der wichtigsten Erkenntnisse und Anpassungen (Reflexion auf den UI-Test):
 Beim UI-Test und durch Rückmeldungen aus der Nutzung des Paper-Prototyps ergaben sich mehrere Verbesserungspotenziale in Bezug auf Benutzerführung, visuelle Gestaltung und Funktionsverständnis:
 
-##1. Suchfunktion und Wiki-Zugriff:
+## 1. Suchfunktion und Wiki-Zugriff:
 
 Der aktuelle Search Button im Wiki wurde von Testpersonen leicht übersehen.
 
@@ -147,13 +147,13 @@ Die Longpress-Funktion zur Fraktionsinfo war unklar. Stattdessen wurde vorgeschl
 
 Ergänzend: Ein Info-Icon neben dem Fraktionsnamen wäre intuitiver als eine versteckte Longpress-Funktion.
 
-##2. Präsentation & Navigation:
+## 2. Präsentation & Navigation:
 
 Die Detailansicht der Einheiten wurde als unübersichtlich empfunden. Hier wird eine Überarbeitung des Layouts angestrebt.
 
 Ein Hauptmenü oder Tutorial fehlt derzeit und wurde mehrfach als notwendig genannt, besonders für Erstnutzer:innen.
 
-##3. Farben, Schrift & Logo:
+## 3. Farben, Schrift & Logo:
 
 Zwei alternative Farbpaletten wurden vorgeschlagen – eine mit kräftigen Kontrasten (#36009C vs. #00669C), die andere mit dunklem Hintergrund und goldfarbenen Akzenten (#1E2A45 + #D4AF37).
 
@@ -161,7 +161,7 @@ Als Schriften wurden Inter (für Lesbarkeit) und Cinzel (für thematische Wirkun
 
 Zwei Logo-Vorschläge stammen aus recraft.ai und ChatGPT (DALL·E), die noch weiter evaluiert werden.
 
-##4. Evaluierte Aufgaben (App-Tasks):
+## 4. Evaluierte Aufgaben (App-Tasks):
 Die folgenden Nutzungsszenarien wurden erfolgreich getestet:
 
 Fraktionsinformationen abrufen („Stormcast Eternals“)
