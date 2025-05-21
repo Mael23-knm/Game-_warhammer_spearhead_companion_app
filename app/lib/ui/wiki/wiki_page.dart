@@ -9,7 +9,6 @@ class WikiPage extends StatefulWidget {
 }
 
 class _WikiPageState extends State<WikiPage> {
-  // ✅ Die Daten gehören **hierher**
   final List<Map<String, String>> factionItems = List.generate(
     20,
     (index) => {
@@ -19,13 +18,14 @@ class _WikiPageState extends State<WikiPage> {
   );
 
   final List<Map<String, String>> unitItems = [
-    {'image': 'assets/images/unit_icon.png', 'label': 'Unit A'},
-    {'image': 'assets/images/unit_icon.png', 'label': 'Unit B'},
+    {'image': 'assets/test/testunit.jpg', 'label': 'Arkanaut Company'},
+    {'image': 'assets/test/testunit2.jpg', 'label': 'Berserkers'},
+    {'image': 'assets/test/testunit3.jpg', 'label': 'Liberators'},
   ];
 
   final List<Map<String, String>> itemItems = [
-    {'image': 'assets/images/item_icon.png', 'label': 'Item X'},
-    {'image': 'assets/images/item_icon.png', 'label': 'Item Y'},
+    {'image': 'assets/test/testitem.jpg', 'label': 'Hullbreaker Armor'},
+    {'image': 'assets/test/testitem.jpg', 'label': 'Sword of power'},
   ];
 
   @override

@@ -28,7 +28,7 @@ flutter:
 
   assets:
     - logo/
-    - assets/
+    - assets/test/
 
 # flutter pub run flutter_launcher_icons
 flutter_launcher_icons:
