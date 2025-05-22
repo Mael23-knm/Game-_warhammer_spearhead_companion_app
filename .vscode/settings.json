@@ -26,5 +26,6 @@
         "*.dart": "${capture}.g.dart, ${capture}.freezed.dart"
     },
     "explorer.fileNesting.enabled": true,
-    "explorer.fileNesting.expand": false
+    "explorer.fileNesting.expand": false,
+    "cmake.sourceDirectory": "C:/Users/nvond/Desktop/SS2025/HCI/Praktikum/HCI_Praktikum/hci-Mi5y-BoardGameOrganizer/app/linux"
 }

@@ -3,7 +3,11 @@
 
   "join_title": "Spiel beitreten",
 
-  "create_title": "Spiel erstellen"
+  "create_title": "Spiel erstellen",
 
-  
+  "game_lobby_title": "Game Lobby",
+
+  "faction_selection_title": "Faction Selection",
+
+  "who_begins_title": "Who Begins?"
 }

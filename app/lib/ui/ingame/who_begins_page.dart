@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../utils/localization.dart';
 import '../../routing/routes.dart';
+import '../core/ui/titlebar.dart';
 
 class WhoBeginsPage extends StatelessWidget {
   const WhoBeginsPage({super.key});
@@ -10,7 +11,7 @@ class WhoBeginsPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Who begins?")),
+      appBar: Titlebar(context.loc.who_begins_title),
       body: Text("Who begins Page"),
     );
   }

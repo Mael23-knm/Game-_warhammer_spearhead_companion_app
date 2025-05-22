@@ -16,4 +16,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get create_title => 'Spiel erstellen';
+
+  @override
+  String get game_lobby_title => 'Game Lobby';
+
+  @override
+  String get faction_selection_title => 'Faction Selection';
+
+  @override
+  String get who_begins_title => 'Who Begins?';
 }

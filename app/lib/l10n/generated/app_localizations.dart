@@ -112,6 +112,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Create game'**
   String get create_title;
+
+  /// No description provided for @game_lobby_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Game Lobby'**
+  String get game_lobby_title;
+
+  /// No description provided for @faction_selection_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Faction Selection'**
+  String get faction_selection_title;
+
+  /// No description provided for @who_begins_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Who Begins?'**
+  String get who_begins_title;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
