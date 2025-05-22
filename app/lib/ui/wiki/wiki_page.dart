@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:warhammer_spearhead_companion_app/routing/routes.dart';
 
 import '../../utils/localization.dart';
 
@@ -20,7 +19,10 @@ class _WikiPageState extends State<WikiPage> {
     (index) => Faction(
       index,
       'Faction $index',
-      'faction_description_$index',
+      {
+        "en": "FactionDescription Faction $index",
+        "de": "Fraktionsbeschreibung Fraktion $index",
+      },
       'assets/test/testfaction.jpg',
       [], // units
       [], // battletraits

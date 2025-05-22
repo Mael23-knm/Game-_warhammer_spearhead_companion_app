@@ -7,7 +7,7 @@ class Faction {
   final String factionName;
 
   // key to the faction description in l10n files
-  final String factionDescriptionKey;
+  final Map<String, String> factionDescriptions;
   final List<RegimentAbility> regimentabilities;
   final List<Battletrait> battletraits;
   final List<Unit> units;
@@ -16,17 +16,20 @@ class Faction {
   Faction(
     this.factionId,
     this.factionName,
-    this.factionDescriptionKey,
+    this.factionDescriptions,
     this.factionIconPath,
     this.units,
     this.battletraits,
     this.regimentabilities,
   );
 
-
   int getId() => factionId;
   String getName() => factionName;
-  String getDescriptionKey() => factionDescriptionKey;
+  String getDescription(String languageCode) {
+    String? description = factionDescriptions[languageCode];
+    return (description != null) ? description : "no description available";
+  }
+
   String getIconPath() => factionIconPath;
   List<Unit> getUnits() => units;
   List<Battletrait> getBattletraits() => battletraits;
@@ -36,7 +39,7 @@ class Faction {
     return Faction(
       json['factionId'] as int,
       json['factionName'] as String,
-      json['factionDescriptionKey'] as String,
+      Map<String, String>.from(json['factionDescriptions']),
       json['factionIconPath'] as String,
       (json['units'] as List<dynamic>)
           .map((e) => Unit.fromJson(e as Map<String, dynamic>))
@@ -50,12 +53,11 @@ class Faction {
     );
   }
 
-  // toJson
   Map<String, dynamic> toJson() {
     return {
       'factionId': factionId,
       'factionName': factionName,
-      'factionDescriptionKey': factionDescriptionKey,
+      'factionDescriptions': factionDescriptions,
       'factionIconPath': factionIconPath,
       'units': units.map((u) => u.toJson()).toList(),
       'battletraits': battletraits.map((b) => b.toJson()).toList(),

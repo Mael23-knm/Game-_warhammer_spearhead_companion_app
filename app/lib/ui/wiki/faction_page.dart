@@ -13,26 +13,27 @@ class FactionPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    Locale currentLocale = Localizations.localeOf(context);
+    String languageCode = currentLocale.languageCode; // z. B. "de", "en"
     return Scaffold(
-      appBar: Titlebar("Faction A", true, "assets/test/testfaction.jpg"),
+      appBar: Titlebar(factionObj.getName(), true, factionObj.getIconPath()),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           // Faction description as simple text
-          Text(
-            "In the years before the Age of Sigmar began, the Stormcast Eternals honed their martial skills...",
-          ),
+          Container(
+            
+            child: Text(factionObj.getDescription(languageCode))
+            ),
+
           SizedBox(height: 12),
 
-          // Battle Traits
           BattletraitsSection(),
           SizedBox(height: 12),
 
-          // Regimental Abilities
           RegimentalAbilitiesSection(),
           SizedBox(height: 12),
 
-          // Units (repeatable)
           UnitsSubpage(),
         ],
       ),
