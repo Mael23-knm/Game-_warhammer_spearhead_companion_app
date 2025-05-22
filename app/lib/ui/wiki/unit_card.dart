@@ -6,6 +6,6 @@ class UnitCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(appBar: AppBar(title: Text("Units")), body: Text(""));
+    return Column();
   }
 }

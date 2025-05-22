@@ -3,8 +3,10 @@ import 'package:go_router/go_router.dart';
 import 'package:warhammer_spearhead_companion_app/ui/create/create_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/join/join_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/wiki/wiki_page.dart';
+import 'package:warhammer_spearhead_companion_app/ui/wiki/faction_page.dart';
 import '../ui/core/ui/scaffold_with_navigation_bar.dart';
 import 'routes.dart';
+import '../domain/faction.dart';
 
 // based on https://github.com/flutter/packages/blob/main/packages/go_router/example/lib/stateful_shell_route.dart
 
@@ -43,10 +45,23 @@ final _bottomNavBranches = [
         builder: (context, state) => const WikiPage(),
         routes: [
           GoRoute(
-            path: Routes.wiki,
-            builder: (context, state) => const WikiPage(),
+            name: 'factionDetail',
+            path: Routes.factionDetail,
+            builder: (context, state) {
+              debugPrint("EXTRA = ${state.extra}");
+              final Map<String, dynamic> factionJson =
+                  state.extra as Map<String, dynamic>;
+              final Faction factionObj = Faction.fromJson(factionJson);
+              return FactionPage(factionObj);
+            },
           ),
         ],
+        //routes: [
+        //  GoRoute(
+        //    path: Routes.wiki,
+        //    builder: (context, state) => const WikiPage(),
+        //  ),
+        //],
       ),
     ],
   ),

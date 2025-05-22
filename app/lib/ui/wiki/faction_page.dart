@@ -5,10 +5,11 @@ import '../../ui/core/ui/titlebar.dart';
 import 'battletraits_section.dart';
 import 'regimentalabilites_section.dart';
 import 'units_subpage.dart';
+import '../../domain/faction.dart';
 
 class FactionPage extends StatelessWidget {
-  const FactionPage(this.factionId, {super.key});
-  final int factionId;
+  const FactionPage(this.factionObj, {super.key});
+  final Faction factionObj;
 
   @override
   Widget build(BuildContext context) {
@@ -33,7 +34,6 @@ class FactionPage extends StatelessWidget {
 
           // Units (repeatable)
           UnitsSubpage(),
-          SizedBox(height: 12),
         ],
       ),
     );

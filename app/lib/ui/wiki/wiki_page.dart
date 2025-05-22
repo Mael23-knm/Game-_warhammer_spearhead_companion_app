@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:warhammer_spearhead_companion_app/routing/routes.dart';
+
 import '../../utils/localization.dart';
 
 import '../core/ui/titlebar.dart';
+import '../../domain/faction.dart';
 
 class WikiPage extends StatefulWidget {
   const WikiPage({super.key});
@@ -11,9 +15,17 @@ class WikiPage extends StatefulWidget {
 }
 
 class _WikiPageState extends State<WikiPage> {
-  final List<Map<String, String>> factionItems = List.generate(
+  final List<Faction> factionItems = List.generate(
     20,
-    (index) => {'image': 'assets/test/testfaction.jpg', 'label': 'Faction A'},
+    (index) => Faction(
+      index,
+      'Faction $index',
+      'faction_description_$index',
+      'assets/test/testfaction.jpg',
+      [], // units
+      [], // battletraits
+      [], // regimentabilities
+    ),
   );
 
   final List<Map<String, String>> unitItems = [
@@ -55,7 +67,7 @@ class _WikiPageState extends State<WikiPage> {
             ),
           ),
           const SizedBox(height: 16),
-          _buildExpansionTile("Factions", factionItems),
+          _buildExpansionTileFaction("Factions", factionItems),
           _buildExpansionTile("Units", unitItems),
           _buildExpansionTile("Items", itemItems),
         ],
@@ -107,6 +119,71 @@ class _WikiPageState extends State<WikiPage> {
                             textAlign: TextAlign.center,
                           ),
                         ],
+                      );
+                    }).toList(),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildExpansionTileFaction(String title, List<Faction> items) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 4),
+      child: Container(
+        decoration: BoxDecoration(
+          color: Colors.grey[200],
+          border: Border.all(color: Colors.blue.shade900, width: 1.5),
+          borderRadius: BorderRadius.circular(8),
+        ),
+        child: ExpansionTile(
+          title: Text(
+            title,
+            style: const TextStyle(fontWeight: FontWeight.bold),
+          ),
+          children: [
+            Padding(
+              padding: const EdgeInsets.all(8.0),
+              child: GridView.count(
+                physics: const NeverScrollableScrollPhysics(),
+                shrinkWrap: true,
+                crossAxisCount: 4,
+                mainAxisSpacing: 10,
+                crossAxisSpacing: 10,
+                childAspectRatio: 0.65,
+                children:
+                    items.map((item) {
+                      return GestureDetector(
+                        onTap: () {
+                          GoRouter.of(context).pushNamed(
+                            'factionDetail',
+                            pathParameters: {
+                              'factionId': item.getId().toString(),
+                            },
+                            extra: item.toJson(),
+                          );
+                        },
+                        child: Column(
+                          children: [
+                            Expanded(
+                              child: Image.asset(
+                                item.getIconPath(),
+                                fit: BoxFit.contain,
+                                errorBuilder:
+                                    (context, error, stackTrace) =>
+                                        const Icon(Icons.broken_image),
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              item.getName(),
+                              style: const TextStyle(fontSize: 12),
+                              textAlign: TextAlign.center,
+                            ),
+                          ],
+                        ),
                       );
                     }).toList(),
               ),
