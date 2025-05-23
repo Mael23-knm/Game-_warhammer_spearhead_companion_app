@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:warhammer_spearhead_companion_app/domain/battletrait.dart';
+import 'package:warhammer_spearhead_companion_app/domain/regimentability.dart';
 
 import '../../utils/localization.dart';
 
@@ -112,7 +113,43 @@ class _WikiPageState extends State<WikiPage> {
           [],
         ),
       ], // battletraits
-      [], // regimentabilities
+      [
+        RegimentAbility(
+          "Once Per Battle, Reaction: You declared a Retreat ability",
+          "Strike where needed",
+          {
+            "en": """Though often outnumbered by their foes, the Stormcast 
+            Eternals are accustomed to fighting on many fronts and focusing 
+            their efforts where they will have the greatest impact.""",
+            "de": """Obwohl sie ihren Feinden zahlenmäßig oft unterlegen sind, 
+            sind die Stormcast Eternals es gewohnt, an vielen Fronten zu kämpfen 
+            und ihre Bemühungen dort zu konzentrieren, wo sie die größte Wirkung 
+            erzielen.""",
+          },
+          """Effect: No mortal damage is inflicted on that unit by that RETREAT ability. 
+              In addition, that unit can still use CHARGE abilities this turn even though it used a
+              RETREAT ability.""",
+          "",
+          "The unit using that Retreat ability.",
+        ),
+        RegimentAbility(
+          "Once Per Battle, Any Combat Phase",
+          "Blaze of Glory",
+          {
+            "en": """As these warriors are struck down, Sigmar’s holy lightning 
+            wreaks devastation around them before they are called back to the 
+            heavens to be Reforged.""",
+            "de": """Als diese Krieger niedergestreckt werden, richtet Sigmars 
+            heiliger Blitz Verwüstung um sie herum an, bevor sie zur Neuschmiede 
+            in den Himmel zurückgerufen werden.""",
+          },
+          "effect",
+          "Pick a friendly unit that is in combat.",
+          """Until the end of the phase, each time a model in that unit is slain, 
+          make a vengeance roll of D6. On a 4+, inflict 1 mortal damage on an 
+          enemy unit in combat with that unit.""",
+        ),
+      ], // regimentabilities
     ),
   );
 

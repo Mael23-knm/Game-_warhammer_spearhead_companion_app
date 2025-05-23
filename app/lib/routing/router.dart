@@ -48,7 +48,7 @@ final _bottomNavBranches = [
             name: 'factionDetail',
             path: Routes.factionDetail,
             builder: (context, state) {
-              debugPrint("EXTRA = ${state.extra}");
+              //debugPrint("EXTRA = ${state.extra}");
               final Map<String, dynamic> factionJson =
                   state.extra as Map<String, dynamic>;
               final Faction factionObj = Faction.fromJson(factionJson);

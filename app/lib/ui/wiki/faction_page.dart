@@ -3,7 +3,7 @@ import '../../utils/localization.dart';
 
 import '../../ui/core/ui/titlebar.dart';
 import 'battletraits_section.dart';
-import 'regimentalabilites_section.dart';
+import 'regimentabilites_section.dart';
 import 'units_subpage.dart';
 import '../../domain/faction.dart';
 
@@ -17,22 +17,29 @@ class FactionPage extends StatelessWidget {
     String languageCode = currentLocale.languageCode; // z. B. "de", "en"
     return Scaffold(
       appBar: Titlebar(factionObj.getName(), true, factionObj.getIconPath()),
-      body: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Faction description as simple text
-          Container(child: Text(factionObj.getDescription(languageCode))),
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.all(16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              factionObj.getDescription(languageCode),
+              style: Theme.of(context).textTheme.bodyLarge,
+            ),
+            const SizedBox(height: 12),
 
-          SizedBox(height: 12),
+            BattletraitsSection(factionObj.getBattletraits()),
 
-          BattletraitsSection(factionObj.getBattletraits()),
-          SizedBox(height: 12),
+            //BattletraitsSection(factionObj.getBattletraits()),
+            const SizedBox(height: 12),
 
-          RegimentalAbilitiesSection(factionObj.getRegimentAbilities()),
-          SizedBox(height: 12),
+            RegimentAbilitiesSection(factionObj.getRegimentAbilities()),
+            const SizedBox(height: 12),
 
-          UnitsSubpage(factionObj.getUnits()),
-        ],
+            UnitsSubpage(factionObj.getUnits()),
+          ],
+        ),
       ),
     );
   }
