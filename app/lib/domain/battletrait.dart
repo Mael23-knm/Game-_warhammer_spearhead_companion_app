@@ -6,6 +6,7 @@ class Battletrait {
   final String declare;
   final String usedBy;
   final Map<String, String> battletraitTable;
+  final List<Rune> runes;
 
   Battletrait(
     this.occurrence,
@@ -15,7 +16,13 @@ class Battletrait {
     this.declare,
     this.usedBy,
     this.battletraitTable,
+    this.runes,
   );
+
+  String getDescription(String languageCode) {
+    String? description = descriptions[languageCode];
+    return (description != null) ? description : "no description available";
+  }
 
   factory Battletrait.fromJson(Map<String, dynamic> json) {
     return Battletrait(
@@ -26,6 +33,9 @@ class Battletrait {
       json['declare'] as String,
       json['usedBy'] as String,
       Map<String, String>.from(json['battletraitTable'] ?? {}),
+      (json['runes'] as List<dynamic>? ?? [])
+          .map((runeJson) => Rune.fromJson(runeJson))
+          .toList(),
     );
   }
 
@@ -38,6 +48,35 @@ class Battletrait {
       'declare': declare,
       'usedBy': usedBy,
       'battletraitTable': battletraitTable,
+      'runes': runes.map((rune) => rune.toJson()).toList(),
+    };
+  }
+}
+
+class Rune {
+  final String name;
+  final String standardEffect;
+  final String enhancedEffect;
+
+  Rune({
+    required this.name,
+    required this.standardEffect,
+    required this.enhancedEffect,
+  });
+
+  factory Rune.fromJson(Map<String, dynamic> json) {
+    return Rune(
+      name: json['name'],
+      standardEffect: json['standardEffect'],
+      enhancedEffect: json['enhancedEffect'],
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'name': name,
+      'standardEffect': standardEffect,
+      'enhancedEffect': enhancedEffect,
     };
   }
 }

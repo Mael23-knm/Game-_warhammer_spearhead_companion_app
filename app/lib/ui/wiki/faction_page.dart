@@ -21,20 +21,17 @@ class FactionPage extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           // Faction description as simple text
-          Container(
-            
-            child: Text(factionObj.getDescription(languageCode))
-            ),
+          Container(child: Text(factionObj.getDescription(languageCode))),
 
           SizedBox(height: 12),
 
-          BattletraitsSection(),
+          BattletraitsSection(factionObj.getBattletraits()),
           SizedBox(height: 12),
 
-          RegimentalAbilitiesSection(),
+          RegimentalAbilitiesSection(factionObj.getRegimentAbilities()),
           SizedBox(height: 12),
 
-          UnitsSubpage(),
+          UnitsSubpage(factionObj.getUnits()),
         ],
       ),
     );

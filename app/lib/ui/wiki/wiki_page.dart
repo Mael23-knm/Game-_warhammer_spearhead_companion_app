@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:warhammer_spearhead_companion_app/domain/battletrait.dart';
 
 import '../../utils/localization.dart';
 
@@ -25,7 +26,92 @@ class _WikiPageState extends State<WikiPage> {
       },
       'assets/test/testfaction.jpg',
       [], // units
-      [], // battletraits
+      [
+        Battletrait(
+          "Once Per Battle Round, Start of Your Turn",
+          "Awaken the runes",
+          {
+            "en":
+                """In battle, a Fyreslayer’s ur-gold runes are awakened, filling 
+                them with the blazing power of Grimnir.""",
+            "de":
+                """Im Kampf werden die Runen eines Fyreslayers erweckt und mit 
+                der lodernden Kraft von Grimnir erfüllt.""",
+          },
+          """On a 1-5, the rune’s standard eect applies. On a 6, the rune’s 
+          enhanced eect applies as well. e eects last until the start of your next turn.""",
+          """Pick 1 of the ur-gold runes on the right, then make an activation 
+          roll of D6. Each ur- gold rune can only be activated once per battle.""",
+          "",
+          {},
+          [
+            Rune(
+              name: "Rune of Fury",
+              standardEffect:
+                  "Add 1 to hit rolls for combat attacks made by friendly units.",
+              enhancedEffect:
+                  "In addition, add 1 to the Attacks characteristic of your units’ melee weapons.",
+            ),
+            Rune(
+              name: "Rune of searing Heart",
+              standardEffect:
+                  "Add 1 to the Rend characteristic of your units’ melee weapons.",
+              enhancedEffect:
+                  "In addition, add 1 to the Damage characteristic of your units’melee weapons.",
+            ),
+            Rune(
+              name: "Rune of fiery determination",
+              standardEffect: "Your units have Ward (5+).",
+              enhancedEffect:
+                  "In addition, add 1 to save rolls for friendly units.",
+            ),
+            Rune(
+              name: "Rune of relentless Zeal",
+              standardEffect:
+                  "Add 2\" to the Move characteristic of your units.",
+              enhancedEffect:
+                  "In addition, add 2 to charge rolls for your units.",
+            ),
+          ],
+        ),
+        Battletrait(
+          "In each battle round",
+          "Tides of Death",
+          {
+            "en":
+                """The Idoneth Deepkin destroy their enemies like the relentless 
+                tides of a perilous sea, building up their attack to a crashing 
+                crescendo and then receding to leave nothing but death in their wake.""",
+            "de":
+                """Die Idoneth Deepkin vernichten ihre Feinde wie die unerbittlichen 
+                Gezeiten eines gefährlichen Meeres. Sie steigern ihren Angriff zu einem 
+                krachenden Crescendo und ziehen sich dann zurück, um nichts als Tod zu hinterlassen.""",
+          },
+          """In each battle round, all friendly units have the Tides of Death passive 
+          ability that corresponds to the current battle round number, as shown in the table below.""",
+          "",
+          "",
+          {
+            "Round": "Ability",
+            "1":
+                """LOW TIDE: The Idoneth move towards the foe, their appearance 
+                eerily refracted and distorted. Effect: Subtract 1 from hit rolls for 
+                shooting attacks that target this unit.""",
+            "2":
+                """FLOOD TIDE: The Idoneth attack suddenly, swirling around the foe 
+                and trapping the unwary. Effect: is unit can use a Run ability and still 
+                use Shoot and/or Charge abilities later in the turn.""",
+            "3":
+                """HIGH TIDE: The Idoneth smash into the foe with the speed and 
+                fury of gale-blown waves. Effect: is unit has Strike-first.""",
+            "4":
+                """EBB TIDE: The Idoneth withdraw, leaving the enemy’s dead behind 
+                like flotsam on a storm- wracked beach. Effect: is unit can use a Retreat 
+                ability and still use Shoot and/or Charge abilities later in the turn.""",
+          },
+          [],
+        ),
+      ], // battletraits
       [], // regimentabilities
     ),
   );
