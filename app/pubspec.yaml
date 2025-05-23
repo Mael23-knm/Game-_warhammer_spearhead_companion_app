@@ -15,6 +15,7 @@ dependencies:
   google_fonts: ^6.2.1
   intl: any
   rename_app: ^1.6.3
+  qr_flutter: ^4.0.0
 
 dev_dependencies:
   flutter_test:
