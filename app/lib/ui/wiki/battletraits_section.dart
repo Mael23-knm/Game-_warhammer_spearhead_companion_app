@@ -1,6 +1,6 @@
+import 'package:expandable_page_view/expandable_page_view.dart';
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/battletrait.dart';
-import 'package:warhammer_spearhead_companion_app/ui/core/ui/adaptivepageview.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/pageindicator.dart';
 
 class BattletraitsSection extends StatefulWidget {
@@ -40,13 +40,17 @@ class _BattletraitsSectionState extends State<BattletraitsSection>
             .map((battletrait) => battletrait.getPage(context))
             .toList();
 
-    return Column(
+    return 
+    Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
       children: [
-        AdaptivePageView(
+        ExpandablePageView.builder(
           onPageChanged: _handlePageChanged,
-          pages: generatedPages,
+          itemCount: generatedPages.length,
+          itemBuilder: (context, index) {
+            return generatedPages[index];
+          },
         ),
 
         PageIndicator(

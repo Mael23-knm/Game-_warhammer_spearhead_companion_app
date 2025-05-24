@@ -36,7 +36,7 @@ class RegimentAbility extends TraitBase {
   }
 
   @override
-  Container getPage(BuildContext context) {
+  Card getPage(BuildContext context) {
     Locale currentLocale = Localizations.localeOf(context);
     String languageCode = currentLocale.languageCode; // z. B. "de", "en"
     List<Widget> widgetList = [];
@@ -57,12 +57,14 @@ class RegimentAbility extends TraitBase {
     if (getEffect() != "") {
       widgetList.add(Text(getEffect()));
     }
-    return Container(
-      padding: EdgeInsets.all(5),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [Expanded(child: Column(children: widgetList))],
+    return Card(
+      child: Padding(
+        padding: EdgeInsets.all(5),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: widgetList,
+        ),
       ),
     );
   }

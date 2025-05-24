@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 
 abstract class TraitBase {
@@ -29,5 +30,5 @@ abstract class TraitBase {
 
   Map<String, dynamic> toJson();
 
-  Container getPage(BuildContext context);
+  Card getPage(BuildContext context);
 }

@@ -51,7 +51,7 @@ class Battletrait extends TraitBase {
   }
 
   @override
-  Container getPage(BuildContext context) {
+  Card getPage(BuildContext context) {
     Locale currentLocale = Localizations.localeOf(context);
     String languageCode = currentLocale.languageCode; // z. B. "de", "en"
     List<Widget> widgetList = [];
@@ -119,12 +119,14 @@ class Battletrait extends TraitBase {
         ),
       );
     }
-    return Container(
-      padding: EdgeInsets.all(5),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: widgetList,
+    return Card(
+      child: Padding(
+        padding: EdgeInsets.all(5),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: widgetList,
+        ),
       ),
     );
   }

@@ -33,16 +33,12 @@ class _WikiPageState extends State<WikiPage> {
           "Awaken the runes",
           {
             "en":
-                """In battle, a Fyreslayer’s ur-gold runes are awakened, filling 
-                them with the blazing power of Grimnir.""",
+                """In battle, a Fyreslayer’s ur-gold runes are awakened, filling them with the blazing power of Grimnir.""",
             "de":
-                """Im Kampf werden die Runen eines Fyreslayers erweckt und mit 
-                der lodernden Kraft von Grimnir erfüllt.""",
+                """Im Kampf werden die Runen eines Fyreslayers erweckt und mit der lodernden Kraft von Grimnir erfüllt.""",
           },
-          """On a 1-5, the rune’s standard eect applies. On a 6, the rune’s 
-          enhanced eect applies as well. e eects last until the start of your next turn.""",
-          """Pick 1 of the ur-gold runes on the right, then make an activation 
-          roll of D6. Each ur- gold rune can only be activated once per battle.""",
+          """On a 1-5, the rune’s standard eect applies. On a 6, the rune’s enhanced eect applies as well. e eects last until the start of your next turn.""",
+          """Pick 1 of the ur-gold runes on the right, then make an activation roll of D6. Each ur- gold rune can only be activated once per battle.""",
           "",
           {},
           [
@@ -80,35 +76,23 @@ class _WikiPageState extends State<WikiPage> {
           "Tides of Death",
           {
             "en":
-                """The Idoneth Deepkin destroy their enemies like the relentless 
-                tides of a perilous sea, building up their attack to a crashing 
-                crescendo and then receding to leave nothing but death in their wake.""",
+                """The Idoneth Deepkin destroy their enemies like the relentless tides of a perilous sea, building up their attack to a crashing crescendo and then receding to leave nothing but death in their wake.""",
             "de":
-                """Die Idoneth Deepkin vernichten ihre Feinde wie die unerbittlichen 
-                Gezeiten eines gefährlichen Meeres. Sie steigern ihren Angriff zu einem 
-                krachenden Crescendo und ziehen sich dann zurück, um nichts als Tod zu hinterlassen.""",
+                """Die Idoneth Deepkin vernichten ihre Feinde wie die unerbittlichen Gezeiten eines gefährlichen Meeres. Sie steigern ihren Angriff zu einem krachenden Crescendo und ziehen sich dann zurück, um nichts als Tod zu hinterlassen.""",
           },
-          """In each battle round, all friendly units have the Tides of Death passive 
-          ability that corresponds to the current battle round number, as shown in the table below.""",
+          """In each battle round, all friendly units have the Tides of Death passive ability that corresponds to the current battle round number, as shown in the table below.""",
           "",
           "",
           {
             "Round": "Ability",
             "1":
-                """LOW TIDE: The Idoneth move towards the foe, their appearance 
-                eerily refracted and distorted. Effect: Subtract 1 from hit rolls for 
-                shooting attacks that target this unit.""",
+                """LOW TIDE: The Idoneth move towards the foe, their appearance eerily refracted and distorted. Effect: Subtract 1 from hit rolls for shooting attacks that target this unit.""",
             "2":
-                """FLOOD TIDE: The Idoneth attack suddenly, swirling around the foe 
-                and trapping the unwary. Effect: is unit can use a Run ability and still 
-                use Shoot and/or Charge abilities later in the turn.""",
+                """FLOOD TIDE: The Idoneth attack suddenly, swirling around the foe and trapping the unwary. Effect: is unit can use a Run ability and still use Shoot and/or Charge abilities later in the turn.""",
             "3":
-                """HIGH TIDE: The Idoneth smash into the foe with the speed and 
-                fury of gale-blown waves. Effect: is unit has Strike-first.""",
+                """HIGH TIDE: The Idoneth smash into the foe with the speed and fury of gale-blown waves. Effect: is unit has Strike-first.""",
             "4":
-                """EBB TIDE: The Idoneth withdraw, leaving the enemy’s dead behind 
-                like flotsam on a storm- wracked beach. Effect: is unit can use a Retreat 
-                ability and still use Shoot and/or Charge abilities later in the turn.""",
+                """EBB TIDE: The Idoneth withdraw, leaving the enemy’s dead behind like flotsam on a storm- wracked beach. Effect: is unit can use a Retreat ability and still use Shoot and/or Charge abilities later in the turn.""",
           },
           [],
         ),
@@ -118,17 +102,12 @@ class _WikiPageState extends State<WikiPage> {
           "Once Per Battle, Reaction: You declared a Retreat ability",
           "Strike where needed",
           {
-            "en": """Though often outnumbered by their foes, the Stormcast 
-            Eternals are accustomed to fighting on many fronts and focusing 
-            their efforts where they will have the greatest impact.""",
-            "de": """Obwohl sie ihren Feinden zahlenmäßig oft unterlegen sind, 
-            sind die Stormcast Eternals es gewohnt, an vielen Fronten zu kämpfen 
-            und ihre Bemühungen dort zu konzentrieren, wo sie die größte Wirkung 
-            erzielen.""",
+            "en":
+                """Though often outnumbered by their foes, the Stormcast Eternals are accustomed to fighting on many fronts and focusing their efforts where they will have the greatest impact.""",
+            "de":
+                """Obwohl sie ihren Feinden zahlenmäßig oft unterlegen sind, sind die Stormcast Eternals es gewohnt, an vielen Fronten zu kämpfen und ihre Bemühungen dort zu konzentrieren, wo sie die größte Wirkung erzielen.""",
           },
-          """Effect: No mortal damage is inflicted on that unit by that RETREAT ability. 
-              In addition, that unit can still use CHARGE abilities this turn even though it used a
-              RETREAT ability.""",
+          """Effect: No mortal damage is inflicted on that unit by that RETREAT ability. In addition, that unit can still use CHARGE abilities this turn even though it used a RETREAT ability.""",
           "",
           "The unit using that Retreat ability.",
         ),
@@ -136,18 +115,14 @@ class _WikiPageState extends State<WikiPage> {
           "Once Per Battle, Any Combat Phase",
           "Blaze of Glory",
           {
-            "en": """As these warriors are struck down, Sigmar’s holy lightning 
-            wreaks devastation around them before they are called back to the 
-            heavens to be Reforged.""",
-            "de": """Als diese Krieger niedergestreckt werden, richtet Sigmars 
-            heiliger Blitz Verwüstung um sie herum an, bevor sie zur Neuschmiede 
-            in den Himmel zurückgerufen werden.""",
+            "en":
+                """As these warriors are struck down, Sigmar’s holy lightning wreaks devastation around them before they are called back to the heavens to be Reforged.""",
+            "de":
+                """Als diese Krieger niedergestreckt werden, richtet Sigmars heiliger Blitz Verwüstung um sie herum an, bevor sie zur Neuschmiede in den Himmel zurückgerufen werden.""",
           },
           "effect",
           "Pick a friendly unit that is in combat.",
-          """Until the end of the phase, each time a model in that unit is slain, 
-          make a vengeance roll of D6. On a 4+, inflict 1 mortal damage on an 
-          enemy unit in combat with that unit.""",
+          """Until the end of the phase, each time a model in that unit is slain, make a vengeance roll of D6. On a 4+, inflict 1 mortal damage on an enemy unit in combat with that unit.""",
         ),
       ], // regimentabilities
     ),
