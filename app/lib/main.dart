@@ -6,12 +6,22 @@ import 'routing/router.dart';
 import 'ui/core/theme/theme.dart';
 
 import 'ui/ingame/game_lobby_page.dart';
+import 'ui/ingame/who_begins_page.dart';
 import 'ui/core/ui/titlebar.dart';
 
 void main() async {
-  // is needed to set up Flutter's internal bindings (like the scheduler and platform channels) before any platform-specific or async operations are started. These bindings are crucial for Flutter to properly interact with native code, handle asynchronous operations, and manage the widget tree.
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const MainApp());
+  runApp(MaterialApp(
+    home: const WhoBeginsPage(),
+    theme: AppTheme.darkTheme, // Globale Theme-Einbindung
+    localizationsDelegates: [
+      AppLocalizations.delegate,
+      GlobalMaterialLocalizations.delegate,
+      GlobalWidgetsLocalizations.delegate,
+      GlobalCupertinoLocalizations.delegate,
+    ],
+    supportedLocales: [Locale('en'), Locale('de')],
+  ));
 }
 
 
