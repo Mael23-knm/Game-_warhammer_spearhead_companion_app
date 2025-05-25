@@ -4,6 +4,7 @@ import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unitability.dart';
 import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
 
 class Unit extends EntityBase {
   final String _imgPath;
@@ -74,7 +75,7 @@ class Unit extends EntityBase {
       'control': _control,
       'weapons': _weapons.map((w) => w.toJson()).toList(),
       'abilities': _abilities.map((a) => a.toJson()).toList(),
-      'possibleEnhancements':
+      'possibleGeneralEnhancements':
           _possibleGeneralEnhancements.map((e) => e.toJson()).toList(),
       'isGeneral': _isGeneral,
     };
@@ -108,39 +109,44 @@ class Unit extends EntityBase {
   Card getPage(BuildContext context) {
     List<Widget> widgetList = [];
     widgetList.add(
+      Center(
+        child: Text(
+          getTitle(),
+          style: Theme.of(context).textTheme.headlineMedium,
+          textAlign: TextAlign.center,
+        ),
+      ),
+    );
+    widgetList.add(
       Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           ConstrainedBox(
             constraints: BoxConstraints(
-              maxWidth: (MediaQuery.of(context).size.width - 50) * 0.5,
+              //maxWidth: (MediaQuery.of(context).size.width - 10) * 0.5,
+              maxWidth: (MediaQuery.of(context).size.width - 28) * 0.5,
             ),
             child: Column(
               //crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  getTitle(),
-                  style: Theme.of(context).textTheme.titleSmall,
-                  textAlign: TextAlign.center,
-                ),
-                Text(
-                  getDescription(),
+                ExpandableText(
+                  text: getDescription(),
                   style: Theme.of(context).textTheme.bodySmall,
-                  softWrap: true,
                   textAlign: TextAlign.center,
                 ),
+
+                getStatCard(context),
               ],
             ),
           ),
           ConstrainedBox(
             constraints: BoxConstraints(
-              maxWidth: (MediaQuery.of(context).size.width - 50) * 0.5,
+              maxWidth: (MediaQuery.of(context).size.width - 28) * 0.5,
             ),
             child: Column(
               //crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Image.asset(getImgPath(), fit: BoxFit.scaleDown),
-                getStatCard(context),
                 Text(
                   "Keywords: ${getKeywords().join(", ")}",
                   style: Theme.of(context).textTheme.bodySmall,
@@ -153,8 +159,34 @@ class Unit extends EntityBase {
         ],
       ),
     );
-    widgetList.add(CardCaroussel(getWeapons(), "Weapons"));
+    widgetList.add(
+      CardCaroussel(
+        getWeapons(),
+        "Weapons",
+        Theme.of(context).textTheme.headlineSmall,
+      ),
+    );
+    widgetList.add(
+      CardCaroussel(
+        getAbilities(),
+        "Abilities",
+        Theme.of(context).textTheme.headlineSmall,
+      ),
+    );
+    if (isGeneral() && getPossibleGeneralEnhancements().isNotEmpty) {
+      widgetList.add(
+        CardCaroussel(
+          getPossibleGeneralEnhancements(),
+          "Enhancements",
+          Theme.of(context).textTheme.headlineSmall,
+        ),
+      );
+    }
     return Card(
+      surfaceTintColor:
+          Theme.of(context).textTheme.headlineLarge?.backgroundColor ??
+          Colors.transparent,
+      elevation: 3,
       child: Padding(
         padding: const EdgeInsets.all(5),
         child: Column(
@@ -168,6 +200,7 @@ class Unit extends EntityBase {
   Card getStatCard(BuildContext context) {
     return Card(
       elevation: 0,
+      color: Colors.transparent,
 
       child: Padding(
         padding: const EdgeInsets.all(5),
@@ -178,7 +211,12 @@ class Unit extends EntityBase {
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
                 children: [
-                  WidgetSpan(child: Icon(Icons.groups)),
+                  WidgetSpan(
+                    child: Icon(
+                      Icons.groups,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                  ),
                   TextSpan(text: " "),
                   TextSpan(text: "Count: $_count"),
                 ],
@@ -188,7 +226,12 @@ class Unit extends EntityBase {
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
                 children: [
-                  WidgetSpan(child: Icon(Icons.favorite)),
+                  WidgetSpan(
+                    child: Icon(
+                      Icons.favorite,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                  ),
                   TextSpan(text: " "),
                   TextSpan(text: "Health: $_health"),
                 ],
@@ -198,7 +241,12 @@ class Unit extends EntityBase {
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
                 children: [
-                  WidgetSpan(child: Icon(Icons.directions_run)),
+                  WidgetSpan(
+                    child: Icon(
+                      Icons.directions_run,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                  ),
                   TextSpan(text: " "),
                   TextSpan(text: "Move: ${_move.toStringAsFixed(1)}\""),
                 ],
@@ -208,7 +256,12 @@ class Unit extends EntityBase {
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
                 children: [
-                  WidgetSpan(child: Icon(Icons.shield)),
+                  WidgetSpan(
+                    child: Icon(
+                      Icons.shield,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                  ),
                   TextSpan(text: " "),
                   TextSpan(text: "Save: $_save+"),
                 ],
@@ -218,7 +271,12 @@ class Unit extends EntityBase {
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
                 children: [
-                  WidgetSpan(child: Icon(Icons.flag)),
+                  WidgetSpan(
+                    child: Icon(
+                      Icons.flag,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                  ),
                   TextSpan(text: " "),
                   TextSpan(text: "Control: $_control"),
                 ],

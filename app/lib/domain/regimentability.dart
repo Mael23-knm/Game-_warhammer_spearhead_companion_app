@@ -40,6 +40,7 @@ class RegimentAbility extends TraitBase {
     };
   }
 
+  @override
   Card getPage(BuildContext context) {
     List<Widget> widgetList = [];
     if (getOccurrence() != "") {
@@ -49,18 +50,22 @@ class RegimentAbility extends TraitBase {
     }
     widgetList.add(Text("${getTitle().toUpperCase()}: ${getDescription()}"));
     if (getUsedBy() != "") {
-      widgetList.add(Text(getUsedBy()));
+      widgetList.add(Text("Used by: ${getUsedBy()}"));
     }
     if (getDeclare() != "") {
-      widgetList.add(Text(getDeclare()));
+      widgetList.add(Text("Declare: ${getDeclare()}"));
     }
     if (getEffect() != "") {
-      widgetList.add(Text(getEffect()));
+      widgetList.add(Text("Effect: ${getEffect()}"));
     }
     if (getKeywords().isNotEmpty) {
       widgetList.add(Text("Keywords: ${getKeywords().join(', ')}"));
     }
     return Card(
+      surfaceTintColor:
+          Theme.of(context).textTheme.headlineLarge?.backgroundColor ??
+          Colors.transparent,
+      elevation: 3,
       child: Padding(
         padding: EdgeInsets.all(5),
         child: Column(

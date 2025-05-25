@@ -25,7 +25,7 @@ class _WikiPageState extends State<WikiPage> {
     (index) => Faction(
       index.toString(),
       'Faction $index',
-      "FactionDescription Faction $index",
+      "A Bitterbark Copse is a gathering of Sylvaneth that channels the spirit-song of Alarielle’s warlike Summer Aspect to purge the enemies of natural law. they are led by a Branchwych, a vengeful creature of bark and briar that cleaves through foes with their scythe. Fiercely protective of both their forest and their kin, each Branchwych wields verdant magic that allows them to weave sundered Sylvaneth barkflesh back together or add a thorned edge to their enchanted weapons. Alongside them stride the wood-sinewed warriors of the Copse. Kurnoth Hunters fire with devastating accuracy from the back lines. They are uniquely in tune with the vibrations of the realmroots, allowing them to draw upon Alarielle’s might wherever they might be. Defending them are the Tree-Revenants, fey beings imbued with the memories of their fallen ancestors, who have ever sought to protect natural places of power. With centuries of experience to draw on, they are martial experts, able to switch between attacking and defending with natural fluidity. Each Copse is also accompanied by a Treelord, an ancient arboreal giant. Each one has lived for untold years, growing ever taller, wiser and more fearsome in battle.",
       [],
       'assets/test/testfaction.jpg',
       [

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
 import '../../utils/localization.dart';
 
 import '../../ui/core/ui/titlebar.dart';
@@ -14,18 +15,26 @@ class FactionPage extends StatelessWidget {
     return Scaffold(
       appBar: Titlebar(factionObj.getTitle(), true, factionObj.getIconPath()),
       body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16.0),
+        //padding: const EdgeInsets.all(16.0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(
-              factionObj.getDescription(),
-              style: Theme.of(context).textTheme.bodyLarge,
+            Padding(
+              padding: const EdgeInsets.all(8.0),
+              child: ExpandableText(
+                text: factionObj.getDescription(),
+                style: Theme.of(context).textTheme.bodyMedium,
+              ),
             ),
+
             const SizedBox(height: 12),
 
-            CardCaroussel(factionObj.getBattletraits(), "Battle Traits"),
+            CardCaroussel(
+              factionObj.getBattletraits(),
+              "Battle Traits",
+              Theme.of(context).textTheme.headlineLarge,
+            ),
 
             //BattletraitsSection(factionObj.getBattletraits()),
             const SizedBox(height: 12),
@@ -33,10 +42,15 @@ class FactionPage extends StatelessWidget {
             CardCaroussel(
               factionObj.getRegimentAbilities(),
               "Regiment Abilities",
+              Theme.of(context).textTheme.headlineLarge,
             ),
             const SizedBox(height: 12),
 
-            CardCaroussel(factionObj.getUnits(), "Units"),
+            CardCaroussel(
+              factionObj.getUnits(),
+              "Units",
+              Theme.of(context).textTheme.headlineLarge,
+            ),
           ],
         ),
       ),

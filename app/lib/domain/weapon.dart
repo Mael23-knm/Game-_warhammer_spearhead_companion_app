@@ -65,33 +65,94 @@ class Weapon extends EntityBase {
 
   @override
   Card getPage(BuildContext context) {
-    List<Widget> widgetList = [];
-    widgetList.addAll([
-      if (_type == "ranged")
-        Text("Range: $_range", textAlign: TextAlign.center),
-      Text("Attacks: $_attacks", textAlign: TextAlign.center),
-      Text("Hit: $_hit", textAlign: TextAlign.center),
-      Text("Wound: $_wound", textAlign: TextAlign.center),
-      (_rend == 0)
-          ? Text("Rend: -", textAlign: TextAlign.center)
-          : Text("Rend: $_rend", textAlign: TextAlign.center),
-      Text("Damage: $_damage", textAlign: TextAlign.center),
-      if (_ability.isNotEmpty)
-        Text("Ability: $_ability", textAlign: TextAlign.center),
-    ]);
     return Card(
+      surfaceTintColor:
+          Theme.of(context).textTheme.headlineLarge?.color ??
+          Colors.transparent,
+      elevation: 3,
       child: Column(
+        //mainAxisAlignment: MainAxisAlignment.center,
+        //crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Text(getTitle(), style: Theme.of(context).textTheme.titleSmall),
-          GridView.count(
-            crossAxisCount: 2,
-            padding: EdgeInsets.all(5.0),
-            shrinkWrap: true,
-            physics: NeverScrollableScrollPhysics(),
-            children: widgetList,
+          Table(
+            columnWidths: const <int, TableColumnWidth>{
+              0: IntrinsicColumnWidth(),
+              1: IntrinsicColumnWidth(),
+            },
+            defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+            children: [
+              getTableRow(Icons.gavel, "Type", _type, context),
+              getTableRow(
+                Icons.straighten,
+                "Range",
+                (_type == 'melee') ? '-' : '$_range"',
+                context,
+              ),
+              getTableRow(
+                Icons.flash_on,
+                "Attacks",
+                _attacks.toString(),
+                context,
+              ),
+              getTableRow(Icons.gps_fixed, "Hit", '$_hit+', context),
+              getTableRow(Icons.healing, "Wound", '$_wound+', context),
+              getTableRow(
+                Icons.filter_none,
+                "Rend",
+                (_rend == 0) ? '-' : '$_rend',
+                context,
+              ),
+              getTableRow(Icons.bolt, "Damage", _damage, context),
+              getTableRow(
+                Icons.auto_awesome,
+                "Ability",
+                _ability.isEmpty ? '-' : _ability,
+                context,
+              ),
+            ],
           ),
         ],
       ),
+    );
+  }
+
+  TableRow getTableRow(
+    IconData iconData,
+    String propertyName,
+    String propertyValue,
+    BuildContext context,
+  ) {
+    Icon icon = Icon(
+      iconData,
+      size: 16.0,
+      color: Theme.of(context).colorScheme.onPrimary,
+    );
+
+    return TableRow(
+      children: [
+        Container(
+          padding: const EdgeInsets.fromLTRB(10, 0, 10, 0),
+          child: RichText(
+            text: TextSpan(
+              style: Theme.of(context).textTheme.bodySmall,
+              children: [
+                WidgetSpan(child: FittedBox(fit: BoxFit.fill, child: icon)),
+                TextSpan(text: "   "),
+                TextSpan(text: "$propertyName:"),
+              ],
+            ),
+          ),
+        ),
+
+        Container(
+          padding: const EdgeInsets.all(5.0),
+          child: Text(
+            propertyValue,
+            style: Theme.of(context).textTheme.bodySmall,
+          ),
+        ),
+      ],
     );
   }
 }

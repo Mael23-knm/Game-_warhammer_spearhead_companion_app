@@ -65,13 +65,13 @@ class Battletrait extends TraitBase {
     }
     widgetList.add(Text("${getTitle().toUpperCase()}: ${getDescription()}"));
     if (getUsedBy() != "") {
-      widgetList.add(Text(getUsedBy()));
+      widgetList.add(Text("Used by: ${getUsedBy()}"));
     }
     if (getDeclare() != "") {
-      widgetList.add(Text(getDeclare()));
+      widgetList.add(Text("Declare: ${getDeclare()}"));
     }
     if (getEffect() != "") {
-      widgetList.add(Text(getEffect()));
+      widgetList.add(Text("Effect: ${getEffect()}"));
     }
     if (getBattletraitTable().isNotEmpty) {
       widgetList.add(
@@ -108,7 +108,7 @@ class Battletrait extends TraitBase {
                       children: [
                         Text(
                           rune.name,
-                          style: Theme.of(context).textTheme.titleMedium,
+                          style: Theme.of(context).textTheme.titleSmall,
                         ),
                         Text("Standard: ${rune.standardEffect}"),
                         Text("Enhanced: ${rune.enhancedEffect}"),
@@ -124,6 +124,10 @@ class Battletrait extends TraitBase {
       widgetList.add(Text("Keywords: ${getKeywords().join(', ')}"));
     }
     return Card(
+      surfaceTintColor:
+          Theme.of(context).textTheme.headlineLarge?.backgroundColor ??
+          Colors.transparent,
+      elevation: 3,
       child: Padding(
         padding: EdgeInsets.all(5),
         child: Column(

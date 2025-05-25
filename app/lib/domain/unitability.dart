@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/trait_base.dart';
 
 class UnitAbility extends TraitBase {
@@ -37,5 +38,42 @@ class UnitAbility extends TraitBase {
       'usedBy': getUsedBy(),
       'keywords': getKeywords(),
     };
+  }
+
+  @override
+  Card getPage(BuildContext context) {
+    List<Widget> widgetList = [];
+    if (getOccurrence() != "") {
+      widgetList.add(
+        Text(getOccurrence(), style: Theme.of(context).textTheme.titleSmall),
+      );
+    }
+    widgetList.add(Text("${getTitle().toUpperCase()}: ${getDescription()}"));
+    if (getUsedBy() != "") {
+      widgetList.add(Text("Used by: ${getUsedBy()}"));
+    }
+    if (getDeclare() != "") {
+      widgetList.add(Text("Declare: ${getDeclare()}"));
+    }
+    if (getEffect() != "") {
+      widgetList.add(Text("Effect: ${getEffect()}"));
+    }
+    if (getKeywords().isNotEmpty) {
+      widgetList.add(Text("Keywords: ${getKeywords().join(', ')}"));
+    }
+    return Card(
+      surfaceTintColor:
+          Theme.of(context).textTheme.headlineLarge?.color ??
+          Colors.transparent,
+      elevation: 3,
+      child: Padding(
+        padding: EdgeInsets.all(5),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: widgetList,
+        ),
+      ),
+    );
   }
 }
