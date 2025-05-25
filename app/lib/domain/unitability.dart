@@ -2,7 +2,7 @@ import 'package:warhammer_spearhead_companion_app/domain/trait_base.dart';
 
 class UnitAbility extends TraitBase {
   UnitAbility(
-    super.id,
+    super.key,
     super.occurrence,
     super.title,
     super.description,
@@ -14,7 +14,7 @@ class UnitAbility extends TraitBase {
 
   factory UnitAbility.fromJson(Map<String, dynamic> json) {
     return UnitAbility(
-      json['id'] as int? ?? 0,
+      json['key'] as String,
       json['occurrence'] as String,
       json['title'] as String,
       json['description'] as String,
@@ -28,7 +28,7 @@ class UnitAbility extends TraitBase {
   @override
   Map<String, dynamic> toJson() {
     return {
-      'id': getId(),
+      'key': getKey(),
       'occurrence': getOccurrence(),
       'title': getTitle(),
       'description': getDescription(),

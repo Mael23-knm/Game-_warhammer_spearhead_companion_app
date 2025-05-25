@@ -19,7 +19,7 @@ class _WikiPageState extends State<WikiPage> {
   final List<Faction> factionItems = List.generate(
     20,
     (index) => Faction(
-      index,
+      index.toString(),
       'Faction $index',
       "FactionDescription Faction $index",
       [],
@@ -27,7 +27,7 @@ class _WikiPageState extends State<WikiPage> {
       [],
       [
         Battletrait(
-          0,
+          "awaken_the_runes",
           "Once Per Battle Round, Start of Your Turn",
           "Awaken the runes",
           """In battle, a Fyreslayer’s ur-gold runes are awakened, filling them with the blazing power of Grimnir.""",
@@ -67,7 +67,7 @@ class _WikiPageState extends State<WikiPage> {
           [],
         ),
         Battletrait(
-          1,
+          "tides_of_death",
           "In each battle round",
           "Tides of Death",
           """The Idoneth Deepkin destroy their enemies like the relentless tides of a perilous sea, building up their attack to a crashing crescendo and then receding to leave nothing but death in their wake.""",
@@ -91,7 +91,7 @@ class _WikiPageState extends State<WikiPage> {
       ], // battletraits
       [
         RegimentAbility(
-          0,
+          "strike_where_needed",
           "Once Per Battle, Reaction: You declared a Retreat ability",
           "Strike where needed",
           """Though often outnumbered by their foes, the Stormcast Eternals are accustomed to fighting on many fronts and focusing their efforts where they will have the greatest impact.""",
@@ -101,7 +101,7 @@ class _WikiPageState extends State<WikiPage> {
           [],
         ),
         RegimentAbility(
-          1,
+          "blaze_of_glory",
           "Once Per Battle, Any Combat Phase",
           "Blaze of Glory",
           """As these warriors are struck down, Sigmar’s holy lightning wreaks devastation around them before they are called back to the heavens to be Reforged.""",
@@ -246,9 +246,7 @@ class _WikiPageState extends State<WikiPage> {
                         onTap: () {
                           GoRouter.of(context).pushNamed(
                             'factionDetail',
-                            pathParameters: {
-                              'factionId': item.getId().toString(),
-                            },
+                            pathParameters: {'factionKey': item.getKey()},
                             extra: item.toJson(),
                           );
                         },

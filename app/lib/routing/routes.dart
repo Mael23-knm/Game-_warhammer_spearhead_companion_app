@@ -5,8 +5,8 @@ abstract class Routes {
   static const String join = '/join';
   static const String create = '/create';
   static const String wiki = '/wiki';
-  static const String factionDetail = '/faction/:factionId';
-  static String factionDetailPath(int factionId) => '/faction/$factionId';
+  static const String factionDetail = '/faction/:factionKey';
+  static String factionDetailPath(String factionKey) => '/faction/$factionKey';
 
   static const String gameLobby = '/:gameState';
   static String gameLobbyPath(GameState gameState) => '/gamelobby/$gameState';

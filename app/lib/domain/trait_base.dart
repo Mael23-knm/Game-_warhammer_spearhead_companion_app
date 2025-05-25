@@ -7,7 +7,7 @@ abstract class TraitBase extends EntityBase {
   final String _usedBy;
 
   TraitBase(
-    super.id,
+    super.key,
     this._occurrence,
     super._title,
     super._description,

@@ -3,7 +3,7 @@ import 'package:warhammer_spearhead_companion_app/domain/trait_base.dart';
 
 class RegimentAbility extends TraitBase {
   RegimentAbility(
-    super.id,
+    super.key,
     super.occurrence,
     super.title,
     super.description,
@@ -15,7 +15,7 @@ class RegimentAbility extends TraitBase {
 
   factory RegimentAbility.fromJson(Map<String, dynamic> json) {
     return RegimentAbility(
-      json['id'] as int? ?? 0,
+      json['key'] as String,
       json['occurrence'] as String,
       json['title'] as String,
       json['description'] as String,
@@ -29,6 +29,7 @@ class RegimentAbility extends TraitBase {
   @override
   Map<String, dynamic> toJson() {
     return {
+      'key': getKey(),
       'occurrence': getOccurrence(),
       'title': getTitle(),
       'description': getDescription(),

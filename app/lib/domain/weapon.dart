@@ -27,7 +27,7 @@ class Weapon extends EntityBase {
 
   factory Weapon.fromJson(Map<String, dynamic> json) {
     return Weapon(
-      json['id'] as int? ?? 0,
+      json['id'] as String,
       json['title'] as String,
       json['description'] as String? ?? '',
       List<String>.from(json['keywords'] ?? []),

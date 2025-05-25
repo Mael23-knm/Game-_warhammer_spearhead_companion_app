@@ -17,7 +17,7 @@ class Unit extends EntityBase {
   final bool _isGeneral;
 
   Unit(
-    super._id,
+    super.key,
     this._imgPath,
     super.title,
     super.description,
@@ -35,7 +35,7 @@ class Unit extends EntityBase {
 
   factory Unit.fromJson(Map<String, dynamic> json) {
     return Unit(
-      json['id'] as int? ?? 0,
+      json['key'] as String,
       json['imgPath'] as String? ?? '',
       json['title'] as String,
       json['description'] as String,
@@ -61,7 +61,7 @@ class Unit extends EntityBase {
   @override
   Map<String, dynamic> toJson() {
     return {
-      'id': getId(),
+      'key': getKey(),
       'imgPath': _imgPath,
       'title': getTitle(),
       'description': getDescription(),

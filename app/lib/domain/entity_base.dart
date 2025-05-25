@@ -1,12 +1,12 @@
 abstract class EntityBase {
-  final int _id;
+  final String _key;
   final String _title;
   final String _description;
   final List<String> _keywords;
 
-  EntityBase(this._id, this._title, this._description, this._keywords);
+  EntityBase(this._key, this._title, this._description, this._keywords);
 
-  int getId() => _id;
+  String getKey() => _key;
   String getTitle() => _title;
   String getDescription() => _description;
 

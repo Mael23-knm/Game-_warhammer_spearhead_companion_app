@@ -6,7 +6,7 @@ class Battletrait extends TraitBase {
   final List<Rune> _runes;
 
   Battletrait(
-    super.id,
+    super.key,
     super.occurrence,
     super.title,
     super.description,
@@ -24,7 +24,7 @@ class Battletrait extends TraitBase {
 
   factory Battletrait.fromJson(Map<String, dynamic> json) {
     return Battletrait(
-      json['id'] as int? ?? 0,
+      json['key'] as String,
       json['occurrence'] as String,
       json['title'] as String,
       json['description'] as String,
@@ -42,7 +42,7 @@ class Battletrait extends TraitBase {
   @override
   Map<String, dynamic> toJson() {
     return {
-      'id': getId(),
+      'key': getKey(),
       'occurrence': getOccurrence(),
       'title': getTitle(),
       'description': getDescription(),

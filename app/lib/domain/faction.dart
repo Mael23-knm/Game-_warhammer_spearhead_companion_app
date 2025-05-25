@@ -11,7 +11,7 @@ class Faction extends EntityBase {
   final String _factionIconPath;
 
   Faction(
-    super.id,
+    super.key,
     super.title,
     super.description,
     super.keywords,
@@ -28,7 +28,7 @@ class Faction extends EntityBase {
 
   factory Faction.fromJson(Map<String, dynamic> json) {
     return Faction(
-      json['id'] as int,
+      json['key'] as String,
       json['title'] as String,
       json['description'] as String,
       List<String>.from(json['keywords'] ?? []),
@@ -48,7 +48,7 @@ class Faction extends EntityBase {
   @override
   Map<String, dynamic> toJson() {
     return {
-      'id': getId(),
+      'key': getKey(),
       'title': getTitle(),
       'description': getDescription(),
       'factionIconPath': _factionIconPath,
