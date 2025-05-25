@@ -13,10 +13,8 @@ class FactionPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Locale currentLocale = Localizations.localeOf(context);
-    String languageCode = currentLocale.languageCode; // z. B. "de", "en"
     return Scaffold(
-      appBar: Titlebar(factionObj.getName(), true, factionObj.getIconPath()),
+      appBar: Titlebar(factionObj.getTitle(), true, factionObj.getIconPath()),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
         child: Column(
@@ -24,7 +22,7 @@ class FactionPage extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(
-              factionObj.getDescription(languageCode),
+              factionObj.getDescription(),
               style: Theme.of(context).textTheme.bodyLarge,
             ),
             const SizedBox(height: 12),

@@ -1,9 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
-import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
-
-import '../../../utils/localization.dart';
-import '../../../routing/routes.dart';
 
 import '../theme/util.dart';
 

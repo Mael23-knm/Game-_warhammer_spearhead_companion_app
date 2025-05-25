@@ -1,45 +1,37 @@
+import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
+
 import 'regimentability.dart';
 import 'unit.dart';
 import 'battletrait.dart';
 
-class Faction {
-  final int factionId;
-  final String factionName;
-
-  // key to the faction description in l10n files
-  final Map<String, String> factionDescriptions;
-  final List<RegimentAbility> regimentabilities;
-  final List<Battletrait> battletraits;
-  final List<Unit> units;
-  final String factionIconPath;
+class Faction extends EntityBase {
+  final List<RegimentAbility> _regimentabilities;
+  final List<Battletrait> _battletraits;
+  final List<Unit> _units;
+  final String _factionIconPath;
 
   Faction(
-    this.factionId,
-    this.factionName,
-    this.factionDescriptions,
-    this.factionIconPath,
-    this.units,
-    this.battletraits,
-    this.regimentabilities,
+    super.id,
+    super.title,
+    super.description,
+    super.keywords,
+    this._factionIconPath,
+    this._units,
+    this._battletraits,
+    this._regimentabilities,
   );
 
-  int getId() => factionId;
-  String getName() => factionName;
-  String getDescription(String languageCode) {
-    String? description = factionDescriptions[languageCode];
-    return (description != null) ? description : "no description available";
-  }
-
-  String getIconPath() => factionIconPath;
-  List<Unit> getUnits() => units;
-  List<Battletrait> getBattletraits() => battletraits;
-  List<RegimentAbility> getRegimentAbilities() => regimentabilities;
+  String getIconPath() => _factionIconPath;
+  List<Unit> getUnits() => _units;
+  List<Battletrait> getBattletraits() => _battletraits;
+  List<RegimentAbility> getRegimentAbilities() => _regimentabilities;
 
   factory Faction.fromJson(Map<String, dynamic> json) {
     return Faction(
-      json['factionId'] as int,
-      json['factionName'] as String,
-      Map<String, String>.from(json['factionDescriptions']),
+      json['id'] as int,
+      json['title'] as String,
+      json['description'] as String,
+      List<String>.from(json['keywords'] ?? []),
       json['factionIconPath'] as String,
       (json['units'] as List<dynamic>)
           .map((e) => Unit.fromJson(e as Map<String, dynamic>))
@@ -53,15 +45,16 @@ class Faction {
     );
   }
 
+  @override
   Map<String, dynamic> toJson() {
     return {
-      'factionId': factionId,
-      'factionName': factionName,
-      'factionDescriptions': factionDescriptions,
-      'factionIconPath': factionIconPath,
-      'units': units.map((u) => u.toJson()).toList(),
-      'battletraits': battletraits.map((b) => b.toJson()).toList(),
-      'regimentabilities': regimentabilities.map((r) => r.toJson()).toList(),
+      'id': getId(),
+      'title': getTitle(),
+      'description': getDescription(),
+      'factionIconPath': _factionIconPath,
+      'units': _units.map((u) => u.toJson()).toList(),
+      'battletraits': _battletraits.map((b) => b.toJson()).toList(),
+      'regimentabilities': _regimentabilities.map((r) => r.toJson()).toList(),
     };
   }
 }

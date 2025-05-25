@@ -1,25 +1,28 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:warhammer_spearhead_companion_app/domain/trait_base.dart';
 
 class RegimentAbility extends TraitBase {
   RegimentAbility(
+    super.id,
     super.occurrence,
     super.title,
-    super.descriptions,
+    super.description,
     super.effect,
     super.declare,
     super.usedBy,
+    super.keywords,
   );
 
   factory RegimentAbility.fromJson(Map<String, dynamic> json) {
     return RegimentAbility(
+      json['id'] as int? ?? 0,
       json['occurrence'] as String,
       json['title'] as String,
-      Map<String, String>.from(json['descriptions'] ?? {}),
+      json['description'] as String,
       json['effect'] as String,
       json['declare'] as String,
       json['usedBy'] as String,
+      List<String>.from(json['keywords'] ?? []),
     );
   }
 
@@ -28,26 +31,22 @@ class RegimentAbility extends TraitBase {
     return {
       'occurrence': getOccurrence(),
       'title': getTitle(),
-      'descriptions': getDescriptions(),
+      'description': getDescription(),
       'effect': getEffect(),
       'declare': getDeclare(),
       'usedBy': getUsedBy(),
+      'keywords': getKeywords(),
     };
   }
 
-  @override
   Card getPage(BuildContext context) {
-    Locale currentLocale = Localizations.localeOf(context);
-    String languageCode = currentLocale.languageCode; // z. B. "de", "en"
     List<Widget> widgetList = [];
     if (getOccurrence() != "") {
       widgetList.add(
         Text(getOccurrence(), style: Theme.of(context).textTheme.titleSmall),
       );
     }
-    widgetList.add(
-      Text("${getTitle().toUpperCase()}: ${getDescription(languageCode)}"),
-    );
+    widgetList.add(Text("${getTitle().toUpperCase()}: ${getDescription()}"));
     if (getUsedBy() != "") {
       widgetList.add(Text(getUsedBy()));
     }
@@ -56,6 +55,9 @@ class RegimentAbility extends TraitBase {
     }
     if (getEffect() != "") {
       widgetList.add(Text(getEffect()));
+    }
+    if (getKeywords().isNotEmpty) {
+      widgetList.add(Text("Keywords: ${getKeywords().join(', ')}"));
     }
     return Card(
       child: Padding(
