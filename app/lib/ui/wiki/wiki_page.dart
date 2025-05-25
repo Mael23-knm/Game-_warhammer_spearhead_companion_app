@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:warhammer_spearhead_companion_app/domain/battletrait.dart';
+import 'package:warhammer_spearhead_companion_app/domain/enhancement.dart';
 import 'package:warhammer_spearhead_companion_app/domain/regimentability.dart';
+import 'package:warhammer_spearhead_companion_app/domain/unit.dart';
+import 'package:warhammer_spearhead_companion_app/domain/unitability.dart';
+import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
 
 import '../../utils/localization.dart';
 
@@ -24,7 +28,147 @@ class _WikiPageState extends State<WikiPage> {
       "FactionDescription Faction $index",
       [],
       'assets/test/testfaction.jpg',
-      [],
+      [
+        Unit(
+          "branchwych",
+          "assets/test/testunit.jpg",
+          "Branchwych",
+          """Warrior matriarchs and guardians of the Sylvaneth’s legacy, Branchwyches lead their kin to battle with blasts of sorcery and hissing swings of their scythes, even as their bittergrub familiars lash and bite their adversaries. ese same weapons are used when the ghting is done to harvest the life essence and memories from the Sylvaneth’s fallen. It is the duty of the Branchwyches to revive their kin with the verdurous harmonies of Ghyran and, if they fall, to plant their lamentiri amidst the soulpod groves to allow Alarielle’s future children to inherit the feelings and experiences within them.""",
+          ["Hero", "Wizard", "Infantry"],
+          1,
+          5,
+          6,
+          5,
+          2,
+          [
+            Weapon(
+              "greenwood_scythe",
+              "Greenwood Scythe and Bittergrub",
+              "",
+              [],
+              "melee",
+              0,
+              3,
+              3,
+              4,
+              1,
+              "D3",
+              "",
+            ),
+          ],
+          [
+            UnitAbility(
+              "verdurous_harmony",
+              "Your Hero Phase",
+              "Verdurous Harmony",
+              "The wizard plucks reviving motes of magic from the air and uses them to renew the broken forms of fallen warriors.",
+              "On a 7+, you can return 1 slain model to the target unit. If you picked a Tree-Revenants unit, you can return D3 slain models instead of 1.",
+              "Pick a visible friendly unit wholly within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+          ],
+          [
+            Enhancement(
+              "regrowth",
+              "Your Hero Phase",
+              "Regrowth",
+              "Your general channels an invigorating bloom of magic.",
+              "On a 5+, Heal (D6) the target.",
+              "Pick a visible friendly unit wholly within 18\" of your general to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+            Enhancement(
+              "regrowth",
+              "Your Hero Phase",
+              "Regrowth",
+              "Your general channels an invigorating bloom of magic.",
+              "On a 5+, Heal (D6) the target.",
+              "Pick a visible friendly unit wholly within 18\" of your general to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+            Enhancement(
+              "regrowth",
+              "Your Hero Phase",
+              "Regrowth",
+              "Your general channels an invigorating bloom of magic.",
+              "On a 5+, Heal (D6) the target.",
+              "Pick a visible friendly unit wholly within 18\" of your general to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+            Enhancement(
+              "regrowth",
+              "Your Hero Phase",
+              "Regrowth",
+              "Your general channels an invigorating bloom of magic.",
+              "On a 5+, Heal (D6) the target.",
+              "Pick a visible friendly unit wholly within 18\" of your general to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+          ],
+          true,
+        ),
+        Unit(
+          "kurnoth_hunters",
+          "assets/test/testunit.jpg",
+          "Kurnoth Hunters",
+          """Champions amongst the forest kindred, each Kurnoth Hunter is skilled in the use of a variety of enchanted weapons, among them a greatbow the size of an artillery piece. The first of these ferocious warriors was planted after Alarielle came into her summer aspect, imbuing her chosen envoys with the tenacity and strength required for war. they are particularly in tune with the realmroots, allowing them to sense the Everqueen’s will and convey orders to their kin. During battle, Kurnoth Hunters armed with bows will dig their roots into the ground and fire into the enemy’s lines tirelessly, weathering any oncoming storm.""",
+          ["Infantry"],
+          3,
+          5,
+          5,
+          4,
+          2,
+          [
+            Weapon(
+              "kurnoth_greatbow",
+              "Kurnoth Greatbow",
+              "",
+              [],
+              "ranged",
+              18,
+              2,
+              3,
+              3,
+              1,
+              "2",
+              "",
+            ),
+            Weapon(
+              "vicious_claws",
+              "Vicious Claws",
+              "",
+              [],
+              "melee",
+              0,
+              3,
+              3,
+              3,
+              0, // Rend = "-" ist das gleiche wie 0?
+              "1",
+              "",
+            ),
+          ],
+          [
+            UnitAbility(
+              "envoys_of_the_everqueen",
+              "Passive",
+              "Envoys of the Everqueen",
+              "Kurnoth Hunters can channel a fraction of their goddess’s divine power through those sites that resonate with the realmroots.",
+              "While this unit is contesting an objective, friendly units contesting that objective have WARD (6+).",
+              "",
+              "",
+              [],
+            ),
+          ],
+          [],
+          false,
+        ),
+      ],
       [
         Battletrait(
           "awaken_the_runes",

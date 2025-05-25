@@ -1,3 +1,5 @@
+import 'package:flutter/material.dart';
+
 abstract class EntityBase {
   final String _key;
   final String _title;
@@ -16,5 +18,9 @@ abstract class EntityBase {
 
   factory EntityBase.fromJson(Map<String, dynamic> json) {
     throw UnimplementedError("EntityBase.fromJson is not implemented");
+  }
+
+  Card getPage(BuildContext context) {
+    throw UnimplementedError("getPage is not implemented");
   }
 }

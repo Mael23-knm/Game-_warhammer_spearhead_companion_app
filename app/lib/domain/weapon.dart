@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 
 class Weapon extends EntityBase {
@@ -7,11 +8,11 @@ class Weapon extends EntityBase {
   final int _hit;
   final int _wound;
   final int _rend;
-  final int _damage;
+  final String _damage;
   final String _ability;
 
   Weapon(
-    super.id,
+    super.key,
     super.title,
     super.description,
     super.keywords,
@@ -27,7 +28,7 @@ class Weapon extends EntityBase {
 
   factory Weapon.fromJson(Map<String, dynamic> json) {
     return Weapon(
-      json['id'] as String,
+      json['key'] as String,
       json['title'] as String,
       json['description'] as String? ?? '',
       List<String>.from(json['keywords'] ?? []),
@@ -37,7 +38,7 @@ class Weapon extends EntityBase {
       json['hit'] as int? ?? 0,
       json['wound'] as int? ?? 0,
       json['rend'] as int? ?? 0,
-      json['damage'] as int? ?? 0,
+      json['damage'] as String,
       json['ability'] as String? ?? '',
     );
   }
@@ -45,6 +46,7 @@ class Weapon extends EntityBase {
   @override
   Map<String, dynamic> toJson() {
     return {
+      'key': getKey(),
       'title': getTitle(),
       'description': getDescription(),
       'keywords': getKeywords(),
@@ -60,4 +62,36 @@ class Weapon extends EntityBase {
   }
 
   bool get isMelee => _type.toLowerCase() == 'melee';
+
+  @override
+  Card getPage(BuildContext context) {
+    List<Widget> widgetList = [];
+    widgetList.addAll([
+      if (_type == "ranged")
+        Text("Range: $_range", textAlign: TextAlign.center),
+      Text("Attacks: $_attacks", textAlign: TextAlign.center),
+      Text("Hit: $_hit", textAlign: TextAlign.center),
+      Text("Wound: $_wound", textAlign: TextAlign.center),
+      (_rend == 0)
+          ? Text("Rend: -", textAlign: TextAlign.center)
+          : Text("Rend: $_rend", textAlign: TextAlign.center),
+      Text("Damage: $_damage", textAlign: TextAlign.center),
+      if (_ability.isNotEmpty)
+        Text("Ability: $_ability", textAlign: TextAlign.center),
+    ]);
+    return Card(
+      child: Column(
+        children: [
+          Text(getTitle(), style: Theme.of(context).textTheme.titleSmall),
+          GridView.count(
+            crossAxisCount: 2,
+            padding: EdgeInsets.all(5.0),
+            shrinkWrap: true,
+            physics: NeverScrollableScrollPhysics(),
+            children: widgetList,
+          ),
+        ],
+      ),
+    );
+  }
 }

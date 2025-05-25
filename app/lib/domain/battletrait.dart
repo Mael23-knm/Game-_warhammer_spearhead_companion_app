@@ -55,6 +55,7 @@ class Battletrait extends TraitBase {
     };
   }
 
+  @override
   Card getPage(BuildContext context) {
     List<Widget> widgetList = [];
     if (getOccurrence() != "") {

@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
 import '../../utils/localization.dart';
 
 import '../../ui/core/ui/titlebar.dart';
-import 'battletraits_section.dart';
-import 'regimentabilites_section.dart';
-import 'units_subpage.dart';
 import '../../domain/faction.dart';
 
 class FactionPage extends StatelessWidget {
@@ -27,15 +25,18 @@ class FactionPage extends StatelessWidget {
             ),
             const SizedBox(height: 12),
 
-            BattletraitsSection(factionObj.getBattletraits()),
+            CardCaroussel(factionObj.getBattletraits(), "Battle Traits"),
 
             //BattletraitsSection(factionObj.getBattletraits()),
             const SizedBox(height: 12),
 
-            RegimentAbilitiesSection(factionObj.getRegimentAbilities()),
+            CardCaroussel(
+              factionObj.getRegimentAbilities(),
+              "Regiment Abilities",
+            ),
             const SizedBox(height: 12),
 
-            UnitsSubpage(factionObj.getUnits()),
+            CardCaroussel(factionObj.getUnits(), "Units"),
           ],
         ),
       ),

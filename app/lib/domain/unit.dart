@@ -3,6 +3,7 @@ import 'package:warhammer_spearhead_companion_app/domain/enhancement.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unitability.dart';
 import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
 
 class Unit extends EntityBase {
   final String _imgPath;
@@ -103,7 +104,129 @@ class Unit extends EntityBase {
     _move = move;
   }
 
+  @override
   Card getPage(BuildContext context) {
-    return Card();
+    List<Widget> widgetList = [];
+    widgetList.add(
+      Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          ConstrainedBox(
+            constraints: BoxConstraints(
+              maxWidth: (MediaQuery.of(context).size.width - 50) * 0.5,
+            ),
+            child: Column(
+              //crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  getTitle(),
+                  style: Theme.of(context).textTheme.titleSmall,
+                  textAlign: TextAlign.center,
+                ),
+                Text(
+                  getDescription(),
+                  style: Theme.of(context).textTheme.bodySmall,
+                  softWrap: true,
+                  textAlign: TextAlign.center,
+                ),
+              ],
+            ),
+          ),
+          ConstrainedBox(
+            constraints: BoxConstraints(
+              maxWidth: (MediaQuery.of(context).size.width - 50) * 0.5,
+            ),
+            child: Column(
+              //crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Image.asset(getImgPath(), fit: BoxFit.scaleDown),
+                getStatCard(context),
+                Text(
+                  "Keywords: ${getKeywords().join(", ")}",
+                  style: Theme.of(context).textTheme.bodySmall,
+                  softWrap: true,
+                  textAlign: TextAlign.center,
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+    widgetList.add(CardCaroussel(getWeapons(), "Weapons"));
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(5),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: widgetList,
+        ),
+      ),
+    );
+  }
+
+  Card getStatCard(BuildContext context) {
+    return Card(
+      elevation: 0,
+
+      child: Padding(
+        padding: const EdgeInsets.all(5),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            RichText(
+              text: TextSpan(
+                style: Theme.of(context).textTheme.bodySmall,
+                children: [
+                  WidgetSpan(child: Icon(Icons.groups)),
+                  TextSpan(text: " "),
+                  TextSpan(text: "Count: $_count"),
+                ],
+              ),
+            ),
+            RichText(
+              text: TextSpan(
+                style: Theme.of(context).textTheme.bodySmall,
+                children: [
+                  WidgetSpan(child: Icon(Icons.favorite)),
+                  TextSpan(text: " "),
+                  TextSpan(text: "Health: $_health"),
+                ],
+              ),
+            ),
+            RichText(
+              text: TextSpan(
+                style: Theme.of(context).textTheme.bodySmall,
+                children: [
+                  WidgetSpan(child: Icon(Icons.directions_run)),
+                  TextSpan(text: " "),
+                  TextSpan(text: "Move: ${_move.toStringAsFixed(1)}\""),
+                ],
+              ),
+            ),
+            RichText(
+              text: TextSpan(
+                style: Theme.of(context).textTheme.bodySmall,
+                children: [
+                  WidgetSpan(child: Icon(Icons.shield)),
+                  TextSpan(text: " "),
+                  TextSpan(text: "Save: $_save+"),
+                ],
+              ),
+            ),
+            RichText(
+              text: TextSpan(
+                style: Theme.of(context).textTheme.bodySmall,
+                children: [
+                  WidgetSpan(child: Icon(Icons.flag)),
+                  TextSpan(text: " "),
+                  TextSpan(text: "Control: $_control"),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }

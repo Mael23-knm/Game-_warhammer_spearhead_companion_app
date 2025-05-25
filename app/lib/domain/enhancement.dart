@@ -5,7 +5,7 @@ class Enhancement extends TraitBase {
     super.key,
     super.occurrence,
     super.title,
-    super.descriptions,
+    super.description,
     super.effect,
     super.declare,
     super.usedBy,

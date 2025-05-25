@@ -1,18 +1,18 @@
 import 'package:expandable_page_view/expandable_page_view.dart';
 import 'package:flutter/material.dart';
-import 'package:warhammer_spearhead_companion_app/domain/regimentability.dart';
+import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/pageindicator.dart';
 
-class RegimentAbilitiesSection extends StatefulWidget {
-  const RegimentAbilitiesSection(this.regimentAbilities, {super.key});
-  final List<RegimentAbility> regimentAbilities;
+class CardCaroussel extends StatefulWidget {
+  const CardCaroussel(this.itemlist, this.title, {super.key});
+  final List<EntityBase> itemlist;
+  final String title;
 
   @override
-  State<RegimentAbilitiesSection> createState() =>
-      _RegimentAbilitiesSectionState();
+  State<CardCaroussel> createState() => _CardCarousselState();
 }
 
-class _RegimentAbilitiesSectionState extends State<RegimentAbilitiesSection>
+class _CardCarousselState extends State<CardCaroussel>
     with TickerProviderStateMixin {
   late TabController _tabController;
   int _currentPageIndex = 0;
@@ -20,10 +20,8 @@ class _RegimentAbilitiesSectionState extends State<RegimentAbilitiesSection>
   @override
   void initState() {
     super.initState();
-    _tabController = TabController(
-      length: widget.regimentAbilities.length,
-      vsync: this,
-    );
+
+    _tabController = TabController(length: widget.itemlist.length, vsync: this);
   }
 
   @override
@@ -34,16 +32,15 @@ class _RegimentAbilitiesSectionState extends State<RegimentAbilitiesSection>
 
   @override
   Widget build(BuildContext context) {
-    if (widget.regimentAbilities.isEmpty) return const SizedBox.shrink();
+    if (widget.itemlist.isEmpty) return const SizedBox.shrink();
     final generatedPages =
-        widget.regimentAbilities
-            .map((regimentAbility) => regimentAbility.getPage(context))
-            .toList();
+        widget.itemlist.map((item) => item.getPage(context)).toList();
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
       children: [
+        Text(widget.title, style: Theme.of(context).textTheme.headlineSmall),
         ExpandablePageView.builder(
           onPageChanged: _handlePageChanged,
           itemCount: generatedPages.length,
@@ -51,6 +48,7 @@ class _RegimentAbilitiesSectionState extends State<RegimentAbilitiesSection>
             return generatedPages[index];
           },
         ),
+
         PageIndicator(
           tabController: _tabController,
           currentPageIndex: _currentPageIndex,
@@ -60,10 +58,10 @@ class _RegimentAbilitiesSectionState extends State<RegimentAbilitiesSection>
     );
   }
 
-  void _handlePageChanged(int index) {
+  void _handlePageChanged(int currentPageIndex) {
     setState(() {
-      _currentPageIndex = index;
-      _tabController.index = index;
+      _currentPageIndex = currentPageIndex;
+      _tabController.index = currentPageIndex;
     });
   }
 
