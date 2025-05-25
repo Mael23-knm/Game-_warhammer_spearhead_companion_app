@@ -1,0 +1,102 @@
+{
+  "factions": [
+    {
+      "key": "faction_key",
+      "title": "Faction Name",
+      "description": "Description of the faction.",
+      "keywords": ["Order", "Example"],
+      "factionIconPath": "assets/path/to/icon.png",
+      "units": [
+        {
+          "key": "unit_key",
+          "imgPath": "assets/path/to/unit_image.png",
+          "title": "Unit Name",
+          "description": "Description of the unit.",
+          "keywords": ["Infantry", "Hero"],
+          "count": 1,
+          "health": 5,
+          "move": 6.0,
+          "save": 4,
+          "control": 2,
+          "weapons": [
+            {
+              "key": "weapon_key",
+              "title": "Weapon Name",
+              "description": "Weapon description.",
+              "keywords": ["Melee"],
+              "type": "melee",
+              "range": 0,
+              "attacks": 2,
+              "hit": 3,
+              "wound": 4,
+              "rend": 1,
+              "damage": "D3",
+              "ability": ""
+            }
+          ],
+          "abilities": [
+            {
+              "key": "unitability_key",
+              "occurrence": "Phase or timing",
+              "title": "Ability Name",
+              "description": "Ability description.",
+              "effect": "Ability effect.",
+              "declare": "Ability trigger.",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "possibleGeneralEnhancements": [
+            {
+              "key": "enhancement_key",
+              "occurrence": "Phase or timing",
+              "title": "Enhancement Name",
+              "description": "Enhancement description.",
+              "effect": "Enhancement effect.",
+              "declare": "Enhancement trigger.",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            }
+          ],
+          "isGeneral": false
+        }
+      ],
+      "battletraits": [
+        {
+          "key": "battletrait_key",
+          "occurrence": "Phase or timing",
+          "title": "Battletrait Name",
+          "description": "Battletrait description.",
+          "effect": "Battletrait effect.",
+          "declare": "Battletrait trigger.",
+          "usedBy": "",
+          "battletraitTable": {
+            "Round": "Ability",
+            "1": "Tide 1 description.",
+            "2": "Tide 2 description."
+          },
+          "runes": [
+            {
+              "name": "Rune Name",
+              "standardEffect": "Standard effect text.",
+              "enhancedEffect": "Enhanced effect text."
+            }
+          ],
+          "keywords": ["Battletrait"]
+        }
+      ],
+      "regimentabilities": [
+        {
+          "key": "regimentability_key",
+          "occurrence": "When and/or how often",
+          "title": "Regiment Ability Name",
+          "description": "Regiment ability description.",
+          "effect": "Regiment ability effect.",
+          "declare": "Regiment ability trigger.",
+          "usedBy": "",
+          "keywords": ["RegimentAbility"]
+        }
+      ]
+    }
+  ]
+}
