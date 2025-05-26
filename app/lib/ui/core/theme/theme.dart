@@ -15,6 +15,12 @@ abstract final class AppTheme {
       color: AppColors.highlightTextColor1,
       backgroundColor: AppColors.highlightBgColor1,
     ),
+    headlineMedium: TextStyle(
+      fontSize: 24,
+      fontWeight: FontWeight.w500,
+      color: AppColors.highlightTextColor1,
+      backgroundColor: AppColors.highlightBgColor1,
+    ),
     headlineSmall: TextStyle(
       fontSize: 18,
       fontWeight: FontWeight.w400,
@@ -66,6 +72,8 @@ abstract final class AppTheme {
       color: AppColors.textColor1,
     ),
   );
+
+  static TextTheme getTextTheme() => _textTheme;
 
   static const _inputDecorationTheme = InputDecorationTheme(
     hintStyle: TextStyle(

@@ -3,6 +3,7 @@ import 'package:warhammer_spearhead_companion_app/domain/trait_base.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/dividerwidget.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/theme/theme.dart';
 
 class Battletrait extends TraitBase {
   final Map<String, List<String>> _battletraitTable;
@@ -113,17 +114,20 @@ class Battletrait extends TraitBase {
         padding: EdgeInsets.all(5),
         child: Column(
           children: [
-            Container(
-              padding: EdgeInsets.all(5),
-              margin: EdgeInsets.only(bottom: 5),
-              decoration: BoxDecoration(
-                color: Theme.of(context).textTheme.titleSmall?.backgroundColor,
-                borderRadius: BorderRadius.circular(5),
-              ),
-
-              child: Text(
-                "Runes",
-                style: Theme.of(context).textTheme.titleSmall,
+            SizedBox(
+              width: double.infinity,
+              child: Container(
+                padding: EdgeInsets.all(5),
+                decoration: BoxDecoration(
+                  color: AppColors.highlightBgColor1,
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(color: Colors.transparent, width: 0),
+                ),
+                child: Text(
+                  "Runes",
+                  style: AppTheme.getTextTheme().headlineSmall,
+                  textAlign: TextAlign.center,
+                ),
               ),
             ),
 
@@ -141,14 +145,20 @@ class Battletrait extends TraitBase {
                               //margin: EdgeInsets.only(left: 5),
                               padding: EdgeInsets.fromLTRB(5, 0, 0, 0),
 
-                              child: Text(
-                                rune.name,
-                                style: Theme.of(
-                                  context,
-                                ).textTheme.bodyLarge?.copyWith(
-                                  fontSize: 15,
-                                  fontWeight: FontWeight.bold,
-                                  fontStyle: FontStyle.italic,
+                              child: Container(
+                                width: double.infinity,
+                                padding: EdgeInsets.only(top: 5, bottom: 0),
+                                alignment: Alignment.center,
+                                child: Text(
+                                  rune.name,
+                                  textAlign: TextAlign.center,
+                                  style: Theme.of(
+                                    context,
+                                  ).textTheme.bodyLarge?.copyWith(
+                                    fontSize: 15,
+                                    fontWeight: FontWeight.bold,
+                                    fontStyle: FontStyle.italic,
+                                  ),
                                 ),
                               ),
                             ),
