@@ -25,6 +25,7 @@ class FactionPage extends StatelessWidget {
               child: ExpandableText(
                 text: factionObj.getDescription(),
                 style: Theme.of(context).textTheme.bodyMedium,
+                textAlign: TextAlign.center,
               ),
             ),
 

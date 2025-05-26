@@ -21,14 +21,30 @@ abstract final class AppTheme {
       color: AppColors.highlightTextColor1,
       backgroundColor: AppColors.highlightBgColor1,
     ),
+    titleLarge: TextStyle(
+      fontSize: 22,
+      fontWeight: FontWeight.w600,
+      color: AppColors.highlightTextColor1,
+      backgroundColor: AppColors.highlightBgColor1,
+    ),
     titleMedium: TextStyle(
       fontSize: 18,
       fontWeight: FontWeight.w500,
       color: AppColors.highlightTextColor1,
       backgroundColor: AppColors.highlightBgColor1,
     ),
+    titleSmall: TextStyle(
+      fontSize: 16,
+      fontWeight: FontWeight.w500,
+      color: AppColors.highlightTextColor1,
+      backgroundColor: AppColors.highlightBgColor1,
+    ),
     bodyLarge: TextStyle(fontSize: 18, fontWeight: FontWeight.w400),
-    bodyMedium: TextStyle(fontSize: 16, fontWeight: FontWeight.w400),
+    bodyMedium: TextStyle(
+      fontSize: 16,
+      fontWeight: FontWeight.w400,
+      color: AppColors.textColor1,
+    ),
     bodySmall: TextStyle(
       fontSize: 14,
       fontWeight: FontWeight.w400,
@@ -36,6 +52,11 @@ abstract final class AppTheme {
     ),
     labelSmall: TextStyle(
       fontSize: 10,
+      fontWeight: FontWeight.w500,
+      color: AppColors.textColor1,
+    ),
+    labelMedium: TextStyle(
+      fontSize: 14,
       fontWeight: FontWeight.w500,
       color: AppColors.textColor1,
     ),

@@ -12,7 +12,8 @@ abstract final class AppColors {
   static const highlightBgColor1 = Color(0xFF0D00A4);
   static const highlightBorderColor2 = Color(0xFF0D00A4);
   static const appBgColor1 = Color(0xFF95969D);
-
+  static const darkerAppBgColor = Color.fromARGB(255, 65, 66, 69);
+  static const darkerAppTextColor = Color.fromARGB(255, 255, 255, 255);
 
   static const darkColorScheme = ColorScheme(
     brightness: Brightness.dark,

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
 
 class Weapon extends EntityBase {
   final String _type;
@@ -64,53 +65,46 @@ class Weapon extends EntityBase {
   bool get isMelee => _type.toLowerCase() == 'melee';
 
   @override
-  Card getPage(BuildContext context) {
-    return Card(
-      surfaceTintColor:
-          Theme.of(context).textTheme.headlineLarge?.color ??
-          Colors.transparent,
-      elevation: 3,
-      child: Column(
-        //mainAxisAlignment: MainAxisAlignment.center,
-        //crossAxisAlignment: CrossAxisAlignment.center,
+  Widget getPage(BuildContext context) {
+    List<Widget> widgetList = [];
+    widgetList.add(getTitleContainer(context, firstElement: true));
+    widgetList.add(getStatTable(context));
+    return CustomCard(widgetList: widgetList, zIndex: 1);
+  }
+
+  Widget getStatTable(BuildContext context) {
+    return Container(
+      alignment: Alignment.center,
+      padding: const EdgeInsets.all(5.0),
+      child: Table(
+        columnWidths: const <int, TableColumnWidth>{
+          0: IntrinsicColumnWidth(),
+          1: IntrinsicColumnWidth(),
+        },
+        defaultVerticalAlignment: TableCellVerticalAlignment.middle,
         children: [
-          Text(getTitle(), style: Theme.of(context).textTheme.titleSmall),
-          Table(
-            columnWidths: const <int, TableColumnWidth>{
-              0: IntrinsicColumnWidth(),
-              1: IntrinsicColumnWidth(),
-            },
-            defaultVerticalAlignment: TableCellVerticalAlignment.middle,
-            children: [
-              getTableRow(Icons.gavel, "Type", _type, context),
-              getTableRow(
-                Icons.straighten,
-                "Range",
-                (_type == 'melee') ? '-' : '$_range"',
-                context,
-              ),
-              getTableRow(
-                Icons.flash_on,
-                "Attacks",
-                _attacks.toString(),
-                context,
-              ),
-              getTableRow(Icons.gps_fixed, "Hit", '$_hit+', context),
-              getTableRow(Icons.healing, "Wound", '$_wound+', context),
-              getTableRow(
-                Icons.filter_none,
-                "Rend",
-                (_rend == 0) ? '-' : '$_rend',
-                context,
-              ),
-              getTableRow(Icons.bolt, "Damage", _damage, context),
-              getTableRow(
-                Icons.auto_awesome,
-                "Ability",
-                _ability.isEmpty ? '-' : _ability,
-                context,
-              ),
-            ],
+          getTableRow(Icons.gavel, "Type", _type, context),
+          getTableRow(
+            Icons.straighten,
+            "Range",
+            (_type == 'melee') ? '-' : '$_range"',
+            context,
+          ),
+          getTableRow(Icons.flash_on, "Attacks", _attacks.toString(), context),
+          getTableRow(Icons.gps_fixed, "Hit", '$_hit+', context),
+          getTableRow(Icons.healing, "Wound", '$_wound+', context),
+          getTableRow(
+            Icons.filter_none,
+            "Rend",
+            (_rend == 0) ? '-' : '$_rend',
+            context,
+          ),
+          getTableRow(Icons.bolt, "Damage", _damage, context),
+          getTableRow(
+            Icons.auto_awesome,
+            "Ability",
+            _ability.isEmpty ? '-' : _ability,
+            context,
           ),
         ],
       ),

@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/trait_base.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/dividerwidget.dart';
 
 class Battletrait extends TraitBase {
-  final Map<String, String> _battletraitTable;
+  final Map<String, List<String>> _battletraitTable;
   final List<Rune> _runes;
 
   Battletrait(
@@ -19,10 +22,16 @@ class Battletrait extends TraitBase {
   );
 
   // Getter
-  Map<String, String> getBattletraitTable() => _battletraitTable;
+  Map<String, List<String>> getBattletraitTable() => _battletraitTable;
   List<Rune> getRunes() => _runes;
 
   factory Battletrait.fromJson(Map<String, dynamic> json) {
+    Map<String, List<String>> battletraitTable = {};
+    if (json['battletraitTable'] != null) {
+      (json['battletraitTable'] as Map<String, dynamic>).forEach((key, value) {
+        battletraitTable[key] = List<String>.from(value as List);
+      });
+    }
     return Battletrait(
       json['key'] as String,
       json['occurrence'] as String,
@@ -31,7 +40,7 @@ class Battletrait extends TraitBase {
       json['effect'] as String,
       json['declare'] as String,
       json['usedBy'] as String,
-      Map<String, String>.from(json['battletraitTable'] ?? {}),
+      battletraitTable,
       (json['runes'] as List<dynamic>? ?? [])
           .map((r) => Rune.fromJson(r))
           .toList(),
@@ -49,92 +58,186 @@ class Battletrait extends TraitBase {
       'effect': getEffect(),
       'declare': getDeclare(),
       'usedBy': getUsedBy(),
-      'battletraitTable': getBattletraitTable(),
+      'battletraitTable': getBattletraitTable().map((k, v) => MapEntry(k, v)),
       'runes': getRunes().map((r) => r.toJson()).toList(),
       'keywords': getKeywords(),
     };
   }
 
   @override
-  Card getPage(BuildContext context) {
+  Widget getPage(BuildContext context) {
     List<Widget> widgetList = [];
     if (getOccurrence() != "") {
-      widgetList.add(
-        Text(getOccurrence(), style: Theme.of(context).textTheme.titleSmall),
-      );
+      widgetList.add(getOccurrenceContainer(context));
     }
-    widgetList.add(Text("${getTitle().toUpperCase()}: ${getDescription()}"));
+    widgetList.add(getTitleContainer(context));
+
+    widgetList.add(getDescriptionWidget(context));
+
+    widgetList.add(DividerWidget(color: AppColors.darkerAppBgColor));
+
     if (getUsedBy() != "") {
-      widgetList.add(Text("Used by: ${getUsedBy()}"));
+      widgetList.add(getUsedByRichText(context));
     }
     if (getDeclare() != "") {
-      widgetList.add(Text("Declare: ${getDeclare()}"));
+      widgetList.add(getDeclareRichText(context));
     }
     if (getEffect() != "") {
-      widgetList.add(Text("Effect: ${getEffect()}"));
+      widgetList.add(getEffectRichText(context));
     }
+
+    widgetList.add(DividerWidget(color: AppColors.darkerAppBgColor));
+
     if (getBattletraitTable().isNotEmpty) {
-      widgetList.add(
-        Table(
-          border: TableBorder.all(),
-          columnWidths: const <int, TableColumnWidth>{
-            0: IntrinsicColumnWidth(),
-            1: FlexColumnWidth(),
-          },
-          defaultVerticalAlignment: TableCellVerticalAlignment.middle,
-          children:
-              getBattletraitTable().entries.map((battletraitTableEntry) {
-                return TableRow(
-                  children: [
-                    TableCell(child: Text(battletraitTableEntry.key)),
-                    TableCell(child: Text(battletraitTableEntry.value)),
-                  ],
-                );
-              }).toList(),
-        ),
-      );
+      widgetList.add(getBattletraitTableWidget(context));
     }
+
+    if (getBattletraitTable().isNotEmpty && getRunes().isNotEmpty) {
+      widgetList.add(DividerWidget(color: AppColors.darkerAppBgColor));
+    }
+
     if (getRunes().isNotEmpty) {
-      widgetList.add(
-        Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children:
-              getRunes()
-                  .map(
-                    (rune) => Column(
-                      mainAxisSize: MainAxisSize.min,
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          rune.name,
-                          style: Theme.of(context).textTheme.titleSmall,
-                        ),
-                        Text("Standard: ${rune.standardEffect}"),
-                        Text("Enhanced: ${rune.enhancedEffect}"),
-                        const SizedBox(height: 8),
-                      ],
-                    ),
-                  )
-                  .toList(),
-        ),
-      );
+      widgetList.add(getRunesCard(context));
     }
     if (getKeywords().isNotEmpty) {
-      widgetList.add(Text("Keywords: ${getKeywords().join(', ')}"));
+      widgetList.add(getKeywordsContainer(context));
     }
+
+    return CustomCard(widgetList: widgetList);
+  }
+
+  Card getRunesCard(BuildContext context) {
     return Card(
-      surfaceTintColor:
-          Theme.of(context).textTheme.headlineLarge?.backgroundColor ??
-          Colors.transparent,
-      elevation: 3,
+      elevation: 0,
       child: Padding(
         padding: EdgeInsets.all(5),
         child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: widgetList,
+          children: [
+            Container(
+              padding: EdgeInsets.all(5),
+              margin: EdgeInsets.only(bottom: 5),
+              decoration: BoxDecoration(
+                color: Theme.of(context).textTheme.titleSmall?.backgroundColor,
+                borderRadius: BorderRadius.circular(5),
+              ),
+
+              child: Text(
+                "Runes",
+                style: Theme.of(context).textTheme.titleSmall,
+              ),
+            ),
+
+            Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children:
+                  getRunes()
+                      .map(
+                        (rune) => Column(
+                          mainAxisSize: MainAxisSize.min,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Container(
+                              //margin: EdgeInsets.only(left: 5),
+                              padding: EdgeInsets.fromLTRB(5, 0, 0, 0),
+
+                              child: Text(
+                                rune.name,
+                                style: Theme.of(
+                                  context,
+                                ).textTheme.bodyLarge?.copyWith(
+                                  fontSize: 15,
+                                  fontWeight: FontWeight.bold,
+                                  fontStyle: FontStyle.italic,
+                                ),
+                              ),
+                            ),
+                            getTraitPropertyRichText(
+                              context,
+                              "Standard",
+                              rune.standardEffect,
+                            ),
+                            getTraitPropertyRichText(
+                              context,
+                              "Enhanced",
+                              rune.enhancedEffect,
+                            ),
+                            const SizedBox(height: 8),
+                          ],
+                        ),
+                      )
+                      .toList(),
+            ),
+          ],
         ),
+      ),
+    );
+  }
+
+  Card getBattletraitTableWidget(BuildContext context) {
+    bool hasHeader = getBattletraitTable().entries.first.value.length == 1;
+
+    MapEntry<String, List<String>> header = getBattletraitTable().entries.first;
+    Iterable<MapEntry<String, List<String>>> battletraitTableContentIterator =
+        getBattletraitTable().entries.skip(hasHeader ? 1 : 0);
+
+    List<TableRow> tableRows = [];
+    if (hasHeader) {
+      tableRows.add(
+        TableRow(
+          children: [
+            getWrappedTableCellKey(header.key),
+            getWrappedTableCellKey(header.value.first),
+          ],
+        ),
+      );
+    }
+    tableRows.addAll(
+      battletraitTableContentIterator.map((battletraitTableEntry) {
+        return TableRow(
+          children: [
+            getWrappedTableCellKey(battletraitTableEntry.key),
+            getWrappedTableCellValueList(battletraitTableEntry.value, context),
+          ],
+        );
+      }),
+    );
+    return Card(
+      elevation: 0,
+      margin: EdgeInsets.all(5),
+      child: Table(
+        border: TableBorder.symmetric(
+          inside: BorderSide(color: AppColors.textColor1, width: 1.0),
+        ),
+        columnWidths: const <int, TableColumnWidth>{
+          0: IntrinsicColumnWidth(),
+          1: FlexColumnWidth(),
+        },
+        defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+        children: tableRows,
+      ),
+    );
+  }
+
+  TableCell getWrappedTableCellKey(String text) {
+    return TableCell(
+      verticalAlignment: TableCellVerticalAlignment.middle,
+      child: Padding(
+        padding: const EdgeInsets.all(8.0),
+        child: Text(text, textAlign: TextAlign.center),
+      ),
+    );
+  }
+
+  TableCell getWrappedTableCellValueList(
+    List<String> values,
+    BuildContext context,
+  ) {
+    return TableCell(
+      verticalAlignment: TableCellVerticalAlignment.middle,
+      child: Padding(
+        padding: const EdgeInsets.all(8.0),
+        child: getTraitPropertyRichText(context, values.first, values.last),
       ),
     );
   }

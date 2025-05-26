@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/trait_base.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/dividerwidget.dart';
 
 class RegimentAbility extends TraitBase {
   RegimentAbility(
@@ -41,39 +44,27 @@ class RegimentAbility extends TraitBase {
   }
 
   @override
-  Card getPage(BuildContext context) {
+  Widget getPage(BuildContext context) {
     List<Widget> widgetList = [];
     if (getOccurrence() != "") {
-      widgetList.add(
-        Text(getOccurrence(), style: Theme.of(context).textTheme.titleSmall),
-      );
+      widgetList.add(getOccurrenceContainer(context));
     }
-    widgetList.add(Text("${getTitle().toUpperCase()}: ${getDescription()}"));
+    widgetList.add(getTitleContainer(context));
+    widgetList.add(getDescriptionWidget(context));
+    widgetList.add(DividerWidget(color: AppColors.darkerAppBgColor));
+
     if (getUsedBy() != "") {
-      widgetList.add(Text("Used by: ${getUsedBy()}"));
+      widgetList.add(getUsedByRichText(context));
     }
     if (getDeclare() != "") {
-      widgetList.add(Text("Declare: ${getDeclare()}"));
+      widgetList.add(getDeclareRichText(context));
     }
     if (getEffect() != "") {
-      widgetList.add(Text("Effect: ${getEffect()}"));
+      widgetList.add(getEffectRichText(context));
     }
     if (getKeywords().isNotEmpty) {
-      widgetList.add(Text("Keywords: ${getKeywords().join(', ')}"));
+      widgetList.add(getKeywordsContainer(context));
     }
-    return Card(
-      surfaceTintColor:
-          Theme.of(context).textTheme.headlineLarge?.backgroundColor ??
-          Colors.transparent,
-      elevation: 3,
-      child: Padding(
-        padding: EdgeInsets.all(5),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: widgetList,
-        ),
-      ),
-    );
+    return CustomCard(widgetList: widgetList);
   }
 }

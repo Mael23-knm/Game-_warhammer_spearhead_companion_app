@@ -4,6 +4,7 @@ import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unitability.dart';
 import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
 
 class Unit extends EntityBase {
@@ -106,64 +107,16 @@ class Unit extends EntityBase {
   }
 
   @override
-  Card getPage(BuildContext context) {
+  Widget getPage(BuildContext context) {
     List<Widget> widgetList = [];
-    widgetList.add(
-      Center(
-        child: Text(
-          getTitle(),
-          style: Theme.of(context).textTheme.headlineMedium,
-          textAlign: TextAlign.center,
-        ),
-      ),
-    );
-    widgetList.add(
-      Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          ConstrainedBox(
-            constraints: BoxConstraints(
-              //maxWidth: (MediaQuery.of(context).size.width - 10) * 0.5,
-              maxWidth: (MediaQuery.of(context).size.width - 28) * 0.5,
-            ),
-            child: Column(
-              //crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                ExpandableText(
-                  text: getDescription(),
-                  style: Theme.of(context).textTheme.bodySmall,
-                  textAlign: TextAlign.center,
-                ),
-
-                getStatCard(context),
-              ],
-            ),
-          ),
-          ConstrainedBox(
-            constraints: BoxConstraints(
-              maxWidth: (MediaQuery.of(context).size.width - 28) * 0.5,
-            ),
-            child: Column(
-              //crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Image.asset(getImgPath(), fit: BoxFit.scaleDown),
-                Text(
-                  "Keywords: ${getKeywords().join(", ")}",
-                  style: Theme.of(context).textTheme.bodySmall,
-                  softWrap: true,
-                  textAlign: TextAlign.center,
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
+    widgetList.add(getTitleContainer(context, firstElement: true));
+    widgetList.add(getUnitInfoWidget(context));
     widgetList.add(
       CardCaroussel(
         getWeapons(),
         "Weapons",
         Theme.of(context).textTheme.headlineSmall,
+        zIndex: 1,
       ),
     );
     widgetList.add(
@@ -171,6 +124,7 @@ class Unit extends EntityBase {
         getAbilities(),
         "Abilities",
         Theme.of(context).textTheme.headlineSmall,
+        zIndex: 1,
       ),
     );
     if (isGeneral() && getPossibleGeneralEnhancements().isNotEmpty) {
@@ -179,22 +133,11 @@ class Unit extends EntityBase {
           getPossibleGeneralEnhancements(),
           "Enhancements",
           Theme.of(context).textTheme.headlineSmall,
+          zIndex: 1,
         ),
       );
     }
-    return Card(
-      surfaceTintColor:
-          Theme.of(context).textTheme.headlineLarge?.backgroundColor ??
-          Colors.transparent,
-      elevation: 3,
-      child: Padding(
-        padding: const EdgeInsets.all(5),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: widgetList,
-        ),
-      ),
-    );
+    return CustomCard(widgetList: widgetList);
   }
 
   Card getStatCard(BuildContext context) {
@@ -285,6 +228,39 @@ class Unit extends EntityBase {
           ],
         ),
       ),
+    );
+  }
+
+  Widget getUnitInfoWidget(BuildContext context) {
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+      children: [
+        Expanded(
+          child: Column(
+            //crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              ExpandableText(
+                text: getDescription(),
+                style: Theme.of(context).textTheme.bodySmall,
+                textAlign: TextAlign.center,
+              ),
+
+              getStatCard(context),
+            ],
+          ),
+        ),
+
+        Expanded(
+          child: Column(
+            //crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Image.asset(getImgPath(), fit: BoxFit.scaleDown),
+              getKeywordsContainer(context, isFooterContainer: false),
+            ],
+          ),
+        ),
+      ],
     );
   }
 }

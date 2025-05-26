@@ -4,10 +4,17 @@ import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/pageindicator.dart';
 
 class CardCaroussel extends StatefulWidget {
-  const CardCaroussel(this.itemlist, this.title, this.titleStyle, {super.key});
+  const CardCaroussel(
+    this.itemlist,
+    this.title,
+    this.titleStyle, {
+    super.key,
+    this.zIndex = 0,
+  });
   final List<EntityBase> itemlist;
   final String title;
   final TextStyle? titleStyle;
+  final int zIndex;
 
   @override
   State<CardCaroussel> createState() => _CardCarousselState();
@@ -34,11 +41,19 @@ class _CardCarousselState extends State<CardCaroussel>
   @override
   Widget build(BuildContext context) {
     if (widget.itemlist.isEmpty) return const SizedBox.shrink();
-    List<Card> generatedPages =
+    List<Widget> generatedPages =
         widget.itemlist.map((item) => item.getPage(context)).toList();
 
+    BoxBorder border =
+        widget.zIndex == 0
+            ? Border.all(
+              color: widget.titleStyle?.color ?? Colors.black54,
+              width: 3,
+            )
+            : Border.all(color: Colors.transparent, width: 0);
+
     return Padding(
-      padding: EdgeInsets.all(5),
+      padding: EdgeInsets.all(0),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         mainAxisSize: MainAxisSize.min,
@@ -50,10 +65,7 @@ class _CardCarousselState extends State<CardCaroussel>
               decoration: BoxDecoration(
                 color: widget.titleStyle?.backgroundColor ?? Colors.transparent,
                 borderRadius: BorderRadius.circular(12),
-                border: Border.all(
-                  color: widget.titleStyle?.color ?? Colors.black54,
-                  width: 3,
-                ),
+                border: border,
               ),
               child: Text(
                 widget.title,
