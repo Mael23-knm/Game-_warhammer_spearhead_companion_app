@@ -7,6 +7,10 @@ abstract class Routes {
   static const String wiki = '/wiki';
   static const String factionDetail = '/faction/:factionKey';
   static String factionDetailPath(String factionKey) => '/faction/$factionKey';
+  static const String unitDetail = '/unit/:unitKey';
+  static String unitDetailPath(String unitKey) => '/unit/$unitKey';
+  static const String itemDetail = '/item/:itemKey';
+  static String itemDetailPath(String itemKey) => '/item/$itemKey';
 
   static const String gameLobby = '/:gameState';
   static String gameLobbyPath(GameState gameState) => '/gamelobby/$gameState';

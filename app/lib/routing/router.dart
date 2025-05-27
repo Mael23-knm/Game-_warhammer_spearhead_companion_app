@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:warhammer_spearhead_companion_app/domain/unit.dart';
+import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
 import 'package:warhammer_spearhead_companion_app/ui/create/create_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/join/join_page.dart';
+import 'package:warhammer_spearhead_companion_app/ui/wiki/item_page.dart';
+import 'package:warhammer_spearhead_companion_app/ui/wiki/unit_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/wiki/wiki_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/wiki/faction_page.dart';
 import '../ui/core/ui/scaffold_with_navigation_bar.dart';
@@ -27,10 +31,6 @@ final router = GoRouter(
       },
       branches: _bottomNavBranches,
     ),
-    GoRoute(
-      path: '/phases',
-      builder: (context, state) => const PhasePage(),
-    ),
   ],
 );
 
@@ -46,7 +46,7 @@ final _bottomNavBranches = [
     routes: [
       GoRoute(
         path: Routes.wiki,
-        builder: (context, state) => const WikiPage(),
+        builder: (context, state) => WikiPage(),
         routes: [
           GoRoute(
             name: 'factionDetail',
@@ -57,6 +57,28 @@ final _bottomNavBranches = [
                   state.extra as Map<String, dynamic>;
               final Faction factionObj = Faction.fromJson(factionJson);
               return FactionPage(factionObj);
+            },
+          ),
+          GoRoute(
+            name: 'unitDetail',
+            path: Routes.unitDetail,
+            builder: (context, state) {
+              //debugPrint("EXTRA = ${state.extra}");
+              final Map<String, dynamic> unitJson =
+                  state.extra as Map<String, dynamic>;
+              final Unit unitObj = Unit.fromJson(unitJson);
+              return UnitPage(unitObj);
+            },
+          ),
+          GoRoute(
+            name: 'itemDetail',
+            path: Routes.itemDetail,
+            builder: (context, state) {
+              //debugPrint("EXTRA = ${state.extra}");
+              final Map<String, dynamic> itemJson =
+                  state.extra as Map<String, dynamic>;
+              final Weapon itemObj = Weapon.fromJson(itemJson);
+              return ItemPage(itemObj);
             },
           ),
         ],

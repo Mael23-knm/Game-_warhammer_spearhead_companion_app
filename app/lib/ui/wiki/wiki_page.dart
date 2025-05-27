@@ -2,10 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:warhammer_spearhead_companion_app/domain/battletrait.dart';
 import 'package:warhammer_spearhead_companion_app/domain/enhancement.dart';
+import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/domain/regimentability.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unit.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unitability.dart';
 import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 
 import '../../utils/localization.dart';
 
@@ -13,14 +15,10 @@ import '../core/ui/titlebar.dart';
 import '../../domain/faction.dart';
 
 class WikiPage extends StatefulWidget {
-  const WikiPage({super.key});
+  WikiPage({super.key});
 
-  @override
-  State<WikiPage> createState() => _WikiPageState();
-}
-
-class _WikiPageState extends State<WikiPage> {
-  final List<Faction> factionItems = List.generate(
+  /// This is only for testing purposes. In a real application, you would fetch this data from the JSON loader
+  final List<Faction> factionItemsForTesting = List.generate(
     20,
     (index) => Faction(
       index.toString(),
@@ -33,6 +31,145 @@ class _WikiPageState extends State<WikiPage> {
           "branchwych",
           "assets/test/testunit.jpg",
           "Branchwych",
+          """Warrior matriarchs and guardians of the Sylvaneth’s legacy, Branchwyches lead their kin to battle with blasts of sorcery and hissing swings of their scythes, even as their bittergrub familiars lash and bite their adversaries. ese same weapons are used when the ghting is done to harvest the life essence and memories from the Sylvaneth’s fallen. It is the duty of the Branchwyches to revive their kin with the verdurous harmonies of Ghyran and, if they fall, to plant their lamentiri amidst the soulpod groves to allow Alarielle’s future children to inherit the feelings and experiences within them.""",
+          ["Hero", "Wizard", "Infantry"],
+          1,
+          5,
+          6,
+          5,
+          2,
+          [
+            Weapon(
+              "greenwood_scythe_longtest",
+              "Greenwood Scythe and Bittergrub Lorem Ipsum Longtestium Name Dolor Sit Amet",
+              "",
+              [],
+              "melee",
+              0,
+              3,
+              3,
+              4,
+              1,
+              "D3",
+              "",
+            ),
+          ],
+          [
+            UnitAbility(
+              "verdurous_harmony",
+              "Your Hero Phase",
+              "Verdurous Harmony",
+              "The wizard plucks reviving motes of magic from the air and uses them to renew the broken forms of fallen warriors.",
+              "On a 7+, you can return 1 slain model to the target unit. If you picked a Tree-Revenants unit, you can return D3 slain models instead of 1.",
+              "Pick a visible friendly unit wholly within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+          ],
+          [
+            Enhancement(
+              "regrowth",
+              "Your Hero Phase",
+              "Regrowth",
+              "Your general channels an invigorating bloom of magic.",
+              "On a 5+, Heal (D6) the target.",
+              "Pick a visible friendly unit wholly within 18\" of your general to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+            Enhancement(
+              "regrowth",
+              "Your Hero Phase",
+              "Regrowth",
+              "Your general channels an invigorating bloom of magic.",
+              "On a 5+, Heal (D6) the target.",
+              "Pick a visible friendly unit wholly within 18\" of your general to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+            Enhancement(
+              "regrowth",
+              "Your Hero Phase",
+              "Regrowth",
+              "Your general channels an invigorating bloom of magic.",
+              "On a 5+, Heal (D6) the target.",
+              "Pick a visible friendly unit wholly within 18\" of your general to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+            Enhancement(
+              "regrowth",
+              "Your Hero Phase",
+              "Regrowth",
+              "Your general channels an invigorating bloom of magic.",
+              "On a 5+, Heal (D6) the target.",
+              "Pick a visible friendly unit wholly within 18\" of your general to be the target, then make a casting roll of 2D6.",
+              "",
+              [],
+            ),
+          ],
+          true,
+        ),
+        Unit(
+          "kurnoth_hunters",
+          "assets/test/testunit3.jpg",
+          "Kurnoth Hunters",
+          """Champions amongst the forest kindred, each Kurnoth Hunter is skilled in the use of a variety of enchanted weapons, among them a greatbow the size of an artillery piece. The first of these ferocious warriors was planted after Alarielle came into her summer aspect, imbuing her chosen envoys with the tenacity and strength required for war. they are particularly in tune with the realmroots, allowing them to sense the Everqueen’s will and convey orders to their kin. During battle, Kurnoth Hunters armed with bows will dig their roots into the ground and fire into the enemy’s lines tirelessly, weathering any oncoming storm.""",
+          ["Infantry"],
+          3,
+          5,
+          5,
+          4,
+          2,
+          [
+            Weapon(
+              "kurnoth_greatbow",
+              "Kurnoth Greatbow",
+              "",
+              [],
+              "ranged",
+              18,
+              2,
+              3,
+              3,
+              1,
+              "2",
+              "",
+            ),
+            Weapon(
+              "vicious_claws",
+              "Vicious Claws",
+              "",
+              [],
+              "melee",
+              0,
+              3,
+              3,
+              3,
+              0, // Rend = "-" ist das gleiche wie 0?
+              "1",
+              "",
+            ),
+          ],
+          [
+            UnitAbility(
+              "envoys_of_the_everqueen",
+              "Passive",
+              "Envoys of the Everqueen",
+              "Kurnoth Hunters can channel a fraction of their goddess’s divine power through those sites that resonate with the realmroots.",
+              "While this unit is contesting an objective, friendly units contesting that objective have WARD (6+).",
+              "",
+              "",
+              [],
+            ),
+          ],
+          [],
+          false,
+        ),
+        Unit(
+          "branchwych_longtest",
+          "assets/test/testunit2.jpg",
+          "Branchwych Longtest Testitest Lorem Ipsum Name",
           """Warrior matriarchs and guardians of the Sylvaneth’s legacy, Branchwyches lead their kin to battle with blasts of sorcery and hissing swings of their scythes, even as their bittergrub familiars lash and bite their adversaries. ese same weapons are used when the ghting is done to harvest the life essence and memories from the Sylvaneth’s fallen. It is the duty of the Branchwyches to revive their kin with the verdurous harmonies of Ghyran and, if they fall, to plant their lamentiri amidst the soulpod groves to allow Alarielle’s future children to inherit the feelings and experiences within them.""",
           ["Hero", "Wizard", "Infantry"],
           1,
@@ -111,62 +248,6 @@ class _WikiPageState extends State<WikiPage> {
             ),
           ],
           true,
-        ),
-        Unit(
-          "kurnoth_hunters",
-          "assets/test/testunit.jpg",
-          "Kurnoth Hunters",
-          """Champions amongst the forest kindred, each Kurnoth Hunter is skilled in the use of a variety of enchanted weapons, among them a greatbow the size of an artillery piece. The first of these ferocious warriors was planted after Alarielle came into her summer aspect, imbuing her chosen envoys with the tenacity and strength required for war. they are particularly in tune with the realmroots, allowing them to sense the Everqueen’s will and convey orders to their kin. During battle, Kurnoth Hunters armed with bows will dig their roots into the ground and fire into the enemy’s lines tirelessly, weathering any oncoming storm.""",
-          ["Infantry"],
-          3,
-          5,
-          5,
-          4,
-          2,
-          [
-            Weapon(
-              "kurnoth_greatbow",
-              "Kurnoth Greatbow",
-              "",
-              [],
-              "ranged",
-              18,
-              2,
-              3,
-              3,
-              1,
-              "2",
-              "",
-            ),
-            Weapon(
-              "vicious_claws",
-              "Vicious Claws",
-              "",
-              [],
-              "melee",
-              0,
-              3,
-              3,
-              3,
-              0, // Rend = "-" ist das gleiche wie 0?
-              "1",
-              "",
-            ),
-          ],
-          [
-            UnitAbility(
-              "envoys_of_the_everqueen",
-              "Passive",
-              "Envoys of the Everqueen",
-              "Kurnoth Hunters can channel a fraction of their goddess’s divine power through those sites that resonate with the realmroots.",
-              "While this unit is contesting an objective, friendly units contesting that objective have WARD (6+).",
-              "",
-              "",
-              [],
-            ),
-          ],
-          [],
-          false,
         ),
       ],
       [
@@ -266,17 +347,30 @@ class _WikiPageState extends State<WikiPage> {
     ),
   );
 
-  // TODO change to real object
-  final List<Map<String, String>> unitItems = [
-    {'image': 'assets/test/testunit.jpg', 'label': 'Arkanaut Company'},
-    {'image': 'assets/test/testunit2.jpg', 'label': 'Berserkers'},
-    {'image': 'assets/test/testunit3.jpg', 'label': 'Liberators'},
-  ];
-  // TODO change to real object
-  final List<Map<String, String>> itemItems = [
-    {'image': 'assets/test/testitem.jpg', 'label': 'Hullbreaker Armor'},
-    {'image': 'assets/test/testitem.jpg', 'label': 'Sword of power'},
-  ];
+  @override
+  State<WikiPage> createState() => _WikiPageState();
+}
+
+class _WikiPageState extends State<WikiPage> {
+  late List<Faction> factionItems;
+  late List<Unit> unitItems;
+  late List<Weapon> itemItems;
+
+  @override
+  void initState() {
+    super.initState();
+    factionItems = <Faction>[];
+    // For testing purposes, we use the predefined faction items.
+    factionItems = widget.factionItemsForTesting;
+    unitItems = [];
+    for (Faction faction in factionItems) {
+      unitItems.addAll(faction.getUnits());
+    }
+    itemItems = [];
+    for (Unit unit in unitItems) {
+      itemItems.addAll(unit.getWeapons());
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -306,7 +400,7 @@ class _WikiPageState extends State<WikiPage> {
             ),
           ),
           const SizedBox(height: 16),
-          _buildExpansionTileFaction("Factions", factionItems),
+          _buildExpansionTile("Factions", factionItems),
           _buildExpansionTile("Units", unitItems),
           _buildExpansionTile("Items", itemItems),
         ],
@@ -314,12 +408,12 @@ class _WikiPageState extends State<WikiPage> {
     );
   }
 
-  Widget _buildExpansionTile(String title, List<Map<String, String>> items) {
+  Widget _buildExpansionTile(String title, List<EntityBase> items) {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 4),
       child: Container(
         decoration: BoxDecoration(
-          color: Colors.grey[200],
+          color: AppColors.appBgColor1,
           border: Border.all(color: Colors.blue.shade900, width: 1.5),
           borderRadius: BorderRadius.circular(8),
         ),
@@ -335,93 +429,12 @@ class _WikiPageState extends State<WikiPage> {
                 physics: const NeverScrollableScrollPhysics(),
                 shrinkWrap: true,
                 crossAxisCount: 4,
-                mainAxisSpacing: 10,
-                crossAxisSpacing: 10,
+                mainAxisSpacing: 8,
+                crossAxisSpacing: 8,
                 childAspectRatio: 0.65,
                 children:
                     items.map((item) {
-                      return Column(
-                        children: [
-                          Expanded(
-                            child: Image.asset(
-                              item['image']!,
-                              fit: BoxFit.contain,
-                              errorBuilder:
-                                  (context, error, stackTrace) =>
-                                      const Icon(Icons.broken_image),
-                            ),
-                          ),
-                          const SizedBox(height: 4),
-                          Text(
-                            item['label']!,
-                            style: const TextStyle(fontSize: 12),
-                            textAlign: TextAlign.center,
-                          ),
-                        ],
-                      );
-                    }).toList(),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget _buildExpansionTileFaction(String title, List<Faction> items) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 4),
-      child: Container(
-        decoration: BoxDecoration(
-          color: Colors.grey[200],
-          border: Border.all(color: Colors.blue.shade900, width: 1.5),
-          borderRadius: BorderRadius.circular(8),
-        ),
-        child: ExpansionTile(
-          title: Text(
-            title,
-            style: const TextStyle(fontWeight: FontWeight.bold),
-          ),
-          children: [
-            Padding(
-              padding: const EdgeInsets.all(8.0),
-              child: GridView.count(
-                physics: const NeverScrollableScrollPhysics(),
-                shrinkWrap: true,
-                crossAxisCount: 4,
-                mainAxisSpacing: 10,
-                crossAxisSpacing: 10,
-                childAspectRatio: 0.65,
-                children:
-                    items.map((item) {
-                      return GestureDetector(
-                        onTap: () {
-                          GoRouter.of(context).pushNamed(
-                            'factionDetail',
-                            pathParameters: {'factionKey': item.getKey()},
-                            extra: item.toJson(),
-                          );
-                        },
-                        child: Column(
-                          children: [
-                            Expanded(
-                              child: Image.asset(
-                                item.getIconPath(),
-                                fit: BoxFit.contain,
-                                errorBuilder:
-                                    (context, error, stackTrace) =>
-                                        const Icon(Icons.broken_image),
-                              ),
-                            ),
-                            const SizedBox(height: 4),
-                            Text(
-                              item.getTitle(),
-                              style: const TextStyle(fontSize: 12),
-                              textAlign: TextAlign.center,
-                            ),
-                          ],
-                        ),
-                      );
+                      return item.getMenuItem(context);
                     }).toList(),
               ),
             ),

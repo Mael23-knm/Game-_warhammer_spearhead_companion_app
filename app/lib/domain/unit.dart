@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:warhammer_spearhead_companion_app/domain/enhancement.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unitability.dart';
@@ -8,7 +9,7 @@ import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
 
 class Unit extends EntityBase {
-  final String _imgPath;
+  final String _imagePath;
   int _count;
   int _health;
   double _move;
@@ -21,7 +22,7 @@ class Unit extends EntityBase {
 
   Unit(
     super.key,
-    this._imgPath,
+    this._imagePath,
     super.title,
     super.description,
     super.keywords,
@@ -39,7 +40,7 @@ class Unit extends EntityBase {
   factory Unit.fromJson(Map<String, dynamic> json) {
     return Unit(
       json['key'] as String,
-      json['imgPath'] as String? ?? '',
+      json['imagePath'] as String? ?? '',
       json['title'] as String,
       json['description'] as String,
       List<String>.from(json['keywords'] ?? []),
@@ -65,7 +66,7 @@ class Unit extends EntityBase {
   Map<String, dynamic> toJson() {
     return {
       'key': getKey(),
-      'imgPath': _imgPath,
+      'imagePath': _imagePath,
       'title': getTitle(),
       'description': getDescription(),
       'keywords': getKeywords(),
@@ -82,7 +83,9 @@ class Unit extends EntityBase {
     };
   }
 
-  String getImgPath() => _imgPath;
+  @override
+  String getImagePath() => _imagePath;
+
   int getCount() => _count;
   int getHealth() => _health;
   double getMove() => _move;
@@ -245,7 +248,6 @@ class Unit extends EntityBase {
                 style: Theme.of(context).textTheme.bodySmall,
                 textAlign: TextAlign.center,
               ),
-
               getStatCard(context),
             ],
           ),
@@ -255,12 +257,26 @@ class Unit extends EntityBase {
           child: Column(
             //crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Image.asset(getImgPath(), fit: BoxFit.scaleDown),
+              Image.asset(getImagePath(), fit: BoxFit.scaleDown),
               getKeywordsContainer(context, isFooterContainer: false),
             ],
           ),
         ),
       ],
+    );
+  }
+
+  @override
+  GestureDetector getMenuItem(BuildContext context) {
+    return GestureDetector(
+      onTap: () {
+        GoRouter.of(context).pushNamed(
+          'unitDetail',
+          pathParameters: {'unitKey': getKey()},
+          extra: toJson(),
+        );
+      },
+      child: getMenuItemCard(context),
     );
   }
 }

@@ -19,6 +19,7 @@ dependencies:
   qr_flutter: ^4.0.0
   camera: ^0.10.5+5
   mobile_scanner: ^3.5.3
+  auto_size_text: ^3.0.0
 
 dev_dependencies:
   flutter_test:

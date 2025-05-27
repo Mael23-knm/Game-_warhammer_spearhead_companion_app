@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
 
@@ -147,6 +148,21 @@ class Weapon extends EntityBase {
           ),
         ),
       ],
+    );
+  }
+
+
+  @override
+  GestureDetector getMenuItem(BuildContext context) {
+    return GestureDetector(
+      onTap: () {
+        GoRouter.of(context).pushNamed(
+          'itemDetail',
+          pathParameters: {'itemKey': getKey()},
+          extra: toJson(),
+        );
+      },
+      child: getMenuItemCard(context),
     );
   }
 }

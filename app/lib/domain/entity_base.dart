@@ -1,3 +1,4 @@
+import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
@@ -24,6 +25,71 @@ abstract class EntityBase {
 
   Widget getPage(BuildContext context) {
     throw UnimplementedError("getPage is not implemented");
+  }
+
+
+
+  Card getMenuItemCard(BuildContext context) {
+    bool getImagePathImplemented = true;
+    try {
+      getImagePath();
+    } catch (unimplementedError) {
+      getImagePathImplemented = false;
+    }
+    return Card(
+      margin: EdgeInsets.all(0),
+      elevation: 1,
+      color: Colors.transparent,
+      surfaceTintColor: AppColors.highlightBgColor1,
+      child: Container(
+        alignment: Alignment.center,
+        padding: EdgeInsets.all(5),
+        child: getImagePathImplemented ? 
+          getMenuItemCardContentWithImage(context) :
+          getMenuItemCardContentWithoutImage(context),
+      ),
+    );
+  }
+
+  Widget getMenuItemCardContentWithImage(BuildContext context) {
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      crossAxisAlignment: CrossAxisAlignment.center,
+      children: [
+        Image.asset(
+          getImagePath(),
+          fit: BoxFit.scaleDown,
+          errorBuilder:
+              (context, error, stackTrace) => const Icon(Icons.broken_image),
+        ),
+
+        AutoSizeText(
+          getTitle(),
+          style: const TextStyle(fontSize: 14),
+          textAlign: TextAlign.center,
+          maxLines: 2,
+          minFontSize: 12,
+          overflow: TextOverflow.ellipsis,
+          wrapWords: false,
+        ),
+      ],
+    );
+  }
+
+  Widget getMenuItemCardContentWithoutImage(BuildContext context) {
+    return AutoSizeText(
+      getTitle(),
+      style: const TextStyle(fontSize: 14),
+      textAlign: TextAlign.center,
+      maxLines: 5,
+      minFontSize: 12,
+      overflow: TextOverflow.ellipsis,
+      wrapWords: false,
+    );
+  }
+
+  GestureDetector getMenuItem(BuildContext context) {
+    throw UnimplementedError("getMenuItem is not implemented");
   }
 
   Widget getTraitPropertyRichText(
@@ -121,5 +187,9 @@ abstract class EntityBase {
 
       child: keywordsWidget,
     );
+  }
+
+  String getImagePath() {
+    throw UnimplementedError("getImagePath is not implemented");
   }
 }

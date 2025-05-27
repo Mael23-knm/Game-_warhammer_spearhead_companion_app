@@ -5,11 +5,11 @@
       "title": "Faction Name",
       "description": "Description of the faction.",
       "keywords": ["Order", "Example"],
-      "factionIconPath": "assets/path/to/icon.png",
+      "imagePath": "assets/path/to/icon.png",
       "units": [
         {
           "key": "unit_key",
-          "imgPath": "assets/path/to/unit_image.png",
+          "imagePath": "assets/path/to/unit_image.png",
           "title": "Unit Name",
           "description": "Description of the unit.",
           "keywords": ["Infantry", "Hero"],
