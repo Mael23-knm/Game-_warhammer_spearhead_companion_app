@@ -145,7 +145,7 @@ beobachtet werden kann. Dadurch können Informationen über das Verhalten währe
 Die Fokusgruppe wäre ebenfalls eine nützliche Möglichkeit, um Einblicke in das Verhalten und Meinung des Users im Bezug auf die App zu bekommen. 
 
 
-## Personae
+## Personas
 
 ### Persona 1: Jonas
 
