@@ -1,0 +1,10 @@
+{
+    "phasePageTitle": "Game Phases",
+    "startOfTurn": "Start of Turn",
+    "heroPhase": "Hero Phase",
+    "movementPhase": "Movement Phase",
+    "shootingPhase": "Shooting Phase",
+    "chargePhase": "Charge Phase",
+    "combatPhase": "Combat Phase",
+    "endOfTurn": "End of Turn"
+}
