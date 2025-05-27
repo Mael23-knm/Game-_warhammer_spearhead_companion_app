@@ -23,11 +23,9 @@ abstract class EntityBase {
     throw UnimplementedError("EntityBase.fromJson is not implemented");
   }
 
-  Widget getPage(BuildContext context) {
+  Widget getPage(BuildContext context, {int zIndex = 0 }) {
     throw UnimplementedError("getPage is not implemented");
   }
-
-
 
   Card getMenuItemCard(BuildContext context) {
     bool getImagePathImplemented = true;
@@ -44,14 +42,15 @@ abstract class EntityBase {
       child: Container(
         alignment: Alignment.center,
         padding: EdgeInsets.all(5),
-        child: getImagePathImplemented ? 
-          getMenuItemCardContentWithImage(context) :
-          getMenuItemCardContentWithoutImage(context),
+        child:
+            getImagePathImplemented
+                ? _getMenuItemCardContentWithImage(context)
+                : _getMenuItemCardContentWithoutImage(context),
       ),
     );
   }
 
-  Widget getMenuItemCardContentWithImage(BuildContext context) {
+  Widget _getMenuItemCardContentWithImage(BuildContext context) {
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       crossAxisAlignment: CrossAxisAlignment.center,
@@ -76,7 +75,7 @@ abstract class EntityBase {
     );
   }
 
-  Widget getMenuItemCardContentWithoutImage(BuildContext context) {
+  Widget _getMenuItemCardContentWithoutImage(BuildContext context) {
     return AutoSizeText(
       getTitle(),
       style: const TextStyle(fontSize: 14),
@@ -139,6 +138,7 @@ abstract class EntityBase {
       child: Text(
         getTitle().toUpperCase(),
         style: Theme.of(context).textTheme.headlineSmall,
+        textAlign: TextAlign.center,
       ),
     );
   }

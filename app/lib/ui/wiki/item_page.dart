@@ -9,9 +9,28 @@ import '../../ui/core/ui/titlebar.dart';
 class ItemPage extends StatelessWidget {
   const ItemPage(this.itemObj, {super.key});
   final Weapon itemObj;
+  final int zIndex = 0;
 
   @override
   Widget build(BuildContext context) {
+    List<Widget> widgetList = [];
+
+    if (itemObj.getDescription() != "") {
+      widgetList.add(
+        Padding(
+          padding: const EdgeInsets.all(8.0),
+          child: ExpandableText(
+            text: itemObj.getDescription(),
+            style: Theme.of(context).textTheme.bodyMedium,
+            textAlign: TextAlign.center,
+          ),
+        ),
+      );
+      widgetList.add(const SizedBox(height: 12));
+    }
+
+    widgetList.add(itemObj.getPage(context, zIndex: zIndex));
+
     return Scaffold(
       appBar: Titlebar(itemObj.getTitle()),
       body: SingleChildScrollView(
@@ -19,20 +38,7 @@ class ItemPage extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
-          children: [
-            Padding(
-              padding: const EdgeInsets.all(8.0),
-              child: ExpandableText(
-                text: itemObj.getDescription(),
-                style: Theme.of(context).textTheme.bodyMedium,
-                textAlign: TextAlign.center,
-              ),
-            ),
-
-            const SizedBox(height: 12),
-
-            itemObj.getPage(context)
-          ],
+          children: widgetList,
         ),
       ),
     );

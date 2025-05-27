@@ -66,11 +66,13 @@ class Weapon extends EntityBase {
   bool get isMelee => _type.toLowerCase() == 'melee';
 
   @override
-  Widget getPage(BuildContext context) {
+  Widget getPage(BuildContext context, {int zIndex = 1}) {
     List<Widget> widgetList = [];
-    widgetList.add(getTitleContainer(context, firstElement: true));
+    if (zIndex > 0) {
+      widgetList.add(getTitleContainer(context, firstElement: true));
+    }
     widgetList.add(getStatTable(context));
-    return CustomCard(widgetList: widgetList, zIndex: 1);
+    return CustomCard(widgetList: widgetList, zIndex: zIndex);
   }
 
   Widget getStatTable(BuildContext context) {
@@ -150,7 +152,6 @@ class Weapon extends EntityBase {
       ],
     );
   }
-
 
   @override
   GestureDetector getMenuItem(BuildContext context) {

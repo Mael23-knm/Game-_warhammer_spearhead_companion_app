@@ -42,7 +42,7 @@ class UnitAbility extends TraitBase {
   }
 
   @override
-  Widget getPage(BuildContext context) {
+  Widget getPage(BuildContext context, {int zIndex = 2}) {
     List<Widget> widgetList = [];
 
     bool occurrenceIsEmpty = getOccurrence() == "";
@@ -66,6 +66,6 @@ class UnitAbility extends TraitBase {
       widgetList.add(getKeywordsContainer(context, isFooterContainer: true));
     }
 
-    return CustomCard(widgetList: widgetList, zIndex: 1);
+    return CustomCard(widgetList: widgetList, zIndex: zIndex);
   }
 }

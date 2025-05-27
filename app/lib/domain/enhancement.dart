@@ -42,7 +42,7 @@ class Enhancement extends TraitBase {
   }
 
   @override
-  Widget getPage(BuildContext context) {
+  Widget getPage(BuildContext context, {int zIndex = 2}) {
     List<Widget> widgetList = [];
 
     bool occurrenceIsEmpty = getOccurrence() == "";
@@ -67,6 +67,6 @@ class Enhancement extends TraitBase {
     if (getKeywords().isNotEmpty) {
       widgetList.add(getKeywordsContainer(context));
     }
-    return CustomCard(widgetList: widgetList, zIndex: 1);
+    return CustomCard(widgetList: widgetList, zIndex: zIndex);
   }
 }

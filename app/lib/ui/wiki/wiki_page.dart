@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
 import 'package:go_router/go_router.dart';
 import 'package:warhammer_spearhead_companion_app/domain/battletrait.dart';
 import 'package:warhammer_spearhead_companion_app/domain/enhancement.dart';
@@ -425,7 +426,21 @@ class _WikiPageState extends State<WikiPage> {
           children: [
             Padding(
               padding: const EdgeInsets.all(8.0),
-              child: GridView.count(
+              child: StaggeredGrid.count(
+                crossAxisCount: 4,
+                mainAxisSpacing: 8,
+                crossAxisSpacing: 8,
+                axisDirection: AxisDirection.down,
+                children:
+                    items.map((item) {
+                      return item.getMenuItem(context);
+                    }).toList(),
+              ),
+              // old / alternate grid view
+              // if we keep using the new one we may want to remove the maxLines
+              // propterties from the text on the menu Cards
+
+              /*GridView.count(
                 physics: const NeverScrollableScrollPhysics(),
                 shrinkWrap: true,
                 crossAxisCount: 4,
@@ -436,7 +451,7 @@ class _WikiPageState extends State<WikiPage> {
                     items.map((item) {
                       return item.getMenuItem(context);
                     }).toList(),
-              ),
+              ),*/
             ),
           ],
         ),

@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:expandable_page_view/expandable_page_view.dart';
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
@@ -42,16 +44,17 @@ class _CardCarousselState extends State<CardCaroussel>
   Widget build(BuildContext context) {
     if (widget.itemlist.isEmpty) return const SizedBox.shrink();
     List<Widget> generatedPages =
-        widget.itemlist.map((item) => item.getPage(context)).toList();
+        widget.itemlist
+            .map((item) => item.getPage(context, zIndex: widget.zIndex))
+            .toList();
 
     BoxBorder border =
-        widget.zIndex == 0
-            ? Border.all(
+        widget.zIndex % 2 == 0
+            ? Border.all(color: Colors.transparent, width: 0)
+            : Border.all(
               color: widget.titleStyle?.color ?? Colors.black54,
               width: 3,
-            )
-            : Border.all(color: Colors.transparent, width: 0);
-
+            );
     return Padding(
       padding: EdgeInsets.all(0),
       child: Column(

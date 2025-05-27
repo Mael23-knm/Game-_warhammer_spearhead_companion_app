@@ -44,7 +44,7 @@ class RegimentAbility extends TraitBase {
   }
 
   @override
-  Widget getPage(BuildContext context) {
+  Widget getPage(BuildContext context, {int zIndex = 1}) {
     List<Widget> widgetList = [];
     if (getOccurrence() != "") {
       widgetList.add(getOccurrenceContainer(context));
@@ -65,6 +65,6 @@ class RegimentAbility extends TraitBase {
     if (getKeywords().isNotEmpty) {
       widgetList.add(getKeywordsContainer(context));
     }
-    return CustomCard(widgetList: widgetList);
+    return CustomCard(widgetList: widgetList, zIndex: zIndex);
   }
 }

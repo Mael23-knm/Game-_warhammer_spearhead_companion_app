@@ -10,9 +10,9 @@ import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dar
 
 class Unit extends EntityBase {
   final String _imagePath;
-  int _count;
-  int _health;
-  double _move;
+  final int _count;
+  final int _health;
+  final double _move;
   final int _save;
   final int _control;
   final List<Weapon> _weapons;
@@ -97,29 +97,21 @@ class Unit extends EntityBase {
       _possibleGeneralEnhancements;
   bool isGeneral() => _isGeneral;
 
-  void setCount(int count) {
-    _count = count;
-  }
-
-  void setHealth(int health) {
-    _health = health;
-  }
-
-  void setMove(double move) {
-    _move = move;
-  }
-
   @override
-  Widget getPage(BuildContext context) {
+  Widget getPage(BuildContext context, {int zIndex = 1}) {
     List<Widget> widgetList = [];
-    widgetList.add(getTitleContainer(context, firstElement: true));
+
+    if (zIndex > 0) {
+      widgetList.add(getTitleContainer(context, firstElement: true));
+    }
+
     widgetList.add(getUnitInfoWidget(context));
     widgetList.add(
       CardCaroussel(
         getWeapons(),
         "Weapons",
         Theme.of(context).textTheme.headlineSmall,
-        zIndex: 1,
+        zIndex: zIndex + 1,
       ),
     );
     widgetList.add(
@@ -127,7 +119,7 @@ class Unit extends EntityBase {
         getAbilities(),
         "Abilities",
         Theme.of(context).textTheme.headlineSmall,
-        zIndex: 1,
+        zIndex: zIndex + 1,
       ),
     );
     if (isGeneral() && getPossibleGeneralEnhancements().isNotEmpty) {
@@ -136,11 +128,11 @@ class Unit extends EntityBase {
           getPossibleGeneralEnhancements(),
           "Enhancements",
           Theme.of(context).textTheme.headlineSmall,
-          zIndex: 1,
+          zIndex: zIndex + 1,
         ),
       );
     }
-    return CustomCard(widgetList: widgetList);
+    return CustomCard(widgetList: widgetList, zIndex: zIndex);
   }
 
   Card getStatCard(BuildContext context) {

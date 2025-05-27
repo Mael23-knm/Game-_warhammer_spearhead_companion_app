@@ -1,3 +1,4 @@
+import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/util.dart';
@@ -15,7 +16,7 @@ class Titlebar extends StatelessWidget implements PreferredSizeWidget {
     TextTheme textTheme = createTextTheme(context, "Inter", "Cinzel");
     return AppBar(
       backgroundColor: Theme.of(context).colorScheme.secondary,
-      title: Center(child: Text(title)),
+      title: Center(child: getTitleText(context, textTheme)),
       titleTextStyle: textTheme.headlineLarge,
     );
   }
@@ -29,7 +30,7 @@ class Titlebar extends StatelessWidget implements PreferredSizeWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Text(title),
+            getTitleText(context, textTheme),
             const SizedBox(width: 16),
             Image.asset(iconPath, height: 32),
           ],
@@ -44,5 +45,17 @@ class Titlebar extends StatelessWidget implements PreferredSizeWidget {
     return (hasIcon)
         ? getAppbarWithIcon(context)
         : getAppbarWithoutIcon(context);
+  }
+
+  AutoSizeText getTitleText(BuildContext context, TextTheme textTheme) {
+    return AutoSizeText(
+      title,
+      style: textTheme.headlineLarge,
+      maxLines: 1,
+      minFontSize: 16,
+      overflow: TextOverflow.ellipsis,
+      textAlign: TextAlign.center,
+      wrapWords: false,
+    );
   }
 }

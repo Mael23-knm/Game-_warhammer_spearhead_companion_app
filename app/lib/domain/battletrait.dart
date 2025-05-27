@@ -66,7 +66,7 @@ class Battletrait extends TraitBase {
   }
 
   @override
-  Widget getPage(BuildContext context) {
+  Widget getPage(BuildContext context, {int zIndex = 1}) {
     List<Widget> widgetList = [];
     if (getOccurrence() != "") {
       widgetList.add(getOccurrenceContainer(context));
@@ -104,7 +104,7 @@ class Battletrait extends TraitBase {
       widgetList.add(getKeywordsContainer(context));
     }
 
-    return CustomCard(widgetList: widgetList);
+    return CustomCard(widgetList: widgetList, zIndex: zIndex);
   }
 
   Card getRunesCard(BuildContext context) {

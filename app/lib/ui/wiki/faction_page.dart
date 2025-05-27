@@ -9,6 +9,7 @@ import '../../domain/faction.dart';
 class FactionPage extends StatelessWidget {
   const FactionPage(this.factionObj, {super.key});
   final Faction factionObj;
+  final int zIndex = 0;
 
   @override
   Widget build(BuildContext context) {
@@ -35,6 +36,7 @@ class FactionPage extends StatelessWidget {
               factionObj.getBattletraits(),
               "Battle Traits",
               Theme.of(context).textTheme.headlineLarge,
+              zIndex: zIndex + 1,
             ),
 
             //BattletraitsSection(factionObj.getBattletraits()),
@@ -44,6 +46,7 @@ class FactionPage extends StatelessWidget {
               factionObj.getRegimentAbilities(),
               "Regiment Abilities",
               Theme.of(context).textTheme.headlineLarge,
+              zIndex: zIndex + 1,
             ),
             const SizedBox(height: 12),
 
@@ -51,6 +54,7 @@ class FactionPage extends StatelessWidget {
               factionObj.getUnits(),
               "Units",
               Theme.of(context).textTheme.headlineLarge,
+              zIndex: zIndex + 1,
             ),
           ],
         ),

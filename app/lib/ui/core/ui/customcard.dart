@@ -10,10 +10,12 @@ class CustomCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Color borderColor =
-        (zIndex == 0) ? AppColors.highlightBorderColor1 : Colors.transparent;
-    double borderWidth = (zIndex == 0) ? 3 : 0;
-    double elevation = (zIndex == 0) ? 0 : 3;
-    double padding = (zIndex == 0) ? 5 : 0;
+        (zIndex % 2 == 0)
+            ? Colors.transparent
+            : AppColors.highlightBorderColor1;
+    double borderWidth = (zIndex % 2 == 0) ? 0 : 3;
+    double elevation = (zIndex % 2 == 0) ? 3 : 0;
+    double padding = (zIndex % 2 == 0) ? 0 : 5;
 
     return Card(
       shape: RoundedRectangleBorder(
