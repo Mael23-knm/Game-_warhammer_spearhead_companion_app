@@ -1,0 +1,10 @@
+{
+    "phasePageTitle": "Spielphasen",
+    "startOfTurn": "Zugbeginn",
+    "heroPhase": "Heldenphase",
+    "movementPhase": "Bewegungsphase",
+    "shootingPhase": "Schussphase",
+    "chargePhase": "Angriffsphase",
+    "combatPhase": "Nahkampfphase",
+    "endOfTurn": "Zugende"
+}
