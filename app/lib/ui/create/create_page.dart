@@ -1,18 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
+import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
 import 'package:warhammer_spearhead_companion_app/domain/gamestate.dart';
 import '../../utils/localization.dart';
 import '../../ui/core/ui/titlebar.dart';
 
 class CreatePage extends StatefulWidget {
-  CreatePage({super.key});
-
+  CreatePage(this.gamestateRepository, {super.key});
+  GameStateRepository gamestateRepository;
   @override
   State<CreatePage> createState() => _CreatePageState();
 }
 
 class _CreatePageState extends State<CreatePage> {
-  final TextEditingController _gameIdController = TextEditingController(text: "QWERTY69");
+  final TextEditingController _gameIdController = TextEditingController(
+    text: "QWERTY69",
+  );
 
   @override
   void dispose() {
@@ -22,19 +27,18 @@ class _CreatePageState extends State<CreatePage> {
 
   @override
   Widget build(BuildContext context) {
+    GameState gameState = widget.gamestateRepository.getGameState();
+    _gameIdController.text = gameState.getGameId();
     return Scaffold(
       appBar: Titlebar(context.loc.create_title),
       body: SingleChildScrollView(
         child: Column(
           children: [
-            const SizedBox(height: 10),
-            const Text(
-              "HOST GAME",
-              style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: Colors.amber),
-            ),
-            const SizedBox(height: 10),
+            const SizedBox(height: 20),
             Container(
-              decoration: BoxDecoration(border: Border.all(color: Colors.black, width: 2)),
+              decoration: BoxDecoration(
+                border: Border.all(color: Colors.black, width: 2),
+              ),
               padding: const EdgeInsets.all(10),
               child: Image.asset(
                 'logo/Qrcode.png', // Platzhalter-Bild
@@ -54,7 +58,10 @@ class _CreatePageState extends State<CreatePage> {
               child: Column(
                 children: [
                   Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 16,
+                      vertical: 12,
+                    ),
                     child: Row(
                       children: [
                         Expanded(
@@ -69,9 +76,13 @@ class _CreatePageState extends State<CreatePage> {
                         IconButton(
                           icon: const Icon(Icons.copy),
                           onPressed: () {
-                            Clipboard.setData(ClipboardData(text: _gameIdController.text));
+                            Clipboard.setData(
+                              ClipboardData(text: _gameIdController.text),
+                            );
                             ScaffoldMessenger.of(context).showSnackBar(
-                              const SnackBar(content: Text("GameID copied to clipboard")),
+                              const SnackBar(
+                                content: Text("GameID copied to clipboard"),
+                              ),
                             );
                           },
                         ),
@@ -79,14 +90,16 @@ class _CreatePageState extends State<CreatePage> {
                     ),
                   ),
                   const Divider(height: 1),
-                  const ListTile(
+                  ListTile(
                     leading: Icon(Icons.person, color: Colors.blue),
-                    title: Text("Host: Host/Player 1"),
+                    title: Text("Host: ${gameState.getHost().getUsername()}"),
                     trailing: Icon(Icons.shield),
                   ),
-                  const ListTile(
+                  ListTile(
                     leading: Icon(Icons.person, color: Colors.blue),
-                    title: Text("Client: Player 2"),
+                    title: Text(
+                      "Client: ${gameState.getClient()?.getUsername()}",
+                    ),
                     trailing: Icon(Icons.shield),
                   ),
                 ],
@@ -96,10 +109,18 @@ class _CreatePageState extends State<CreatePage> {
             ElevatedButton(
               onPressed: () {
                 // Start game logic
+
+                GoRouter.of(context).pushNamed(
+                  'gameLobby',
+                  pathParameters: {'gameId': gameState.getGameId()},
+                );
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.deepPurple,
-                padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 15),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 40,
+                  vertical: 15,
+                ),
               ),
               child: const Text("Start Game", style: TextStyle(fontSize: 18)),
             ),

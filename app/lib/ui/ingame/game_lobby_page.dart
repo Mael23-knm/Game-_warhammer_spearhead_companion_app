@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
+import 'package:warhammer_spearhead_companion_app/data/factionrepository.dart';
+import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
+import 'package:warhammer_spearhead_companion_app/domain/faction.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 import 'package:flutter/services.dart'; // Für Clipboard
 
@@ -10,29 +14,34 @@ import '../../domain/gamestate.dart';
 import '../../domain/player.dart';
 
 class GameLobbyPage extends StatelessWidget {
-  const GameLobbyPage({super.key});
+  GameStateRepository gameStateRepository;
+
+  GameLobbyPage(this.gameStateRepository, {super.key});
 
   @override
   Widget build(BuildContext context) {
     // Beispielwerte für gameId und players
-    final gameState = GameState(
-      gameId: "QWERTY69",
-      host: Player(userName: "Host/Player 1"),
-    );
-    gameState.setClient(Player(userName: "Player 2"));
 
     // Beispiel-Fraktionsdaten
-    final List<Map<String, String>> factionItems = List.generate(
-      20,
-      (index) => {'image': 'assets/test/testfaction.jpg', 'label': 'Faction A'},
-    );
-
+    List<Faction> factionItems =
+        Provider.of<FactionRepository>(context).getAllFactions();
+    GameState gameState = gameStateRepository.getGameState();
     return Scaffold(
       appBar: Titlebar(context.loc.game_lobby_title),
       body: Column(
         children: [
           buildGameLobbySection(context, gameState),
-          Titlebar(context.loc.faction_selection_title),
+          Container(
+            alignment: Alignment.center,
+            width: double.infinity,
+            color: AppColors.highlightBgColor1,
+            padding: EdgeInsets.all(5),
+            child: Text(
+              style: Theme.of(context).textTheme.titleSmall,
+              context.loc.faction_selection_title,
+              textAlign: TextAlign.center,
+            ),
+          ),
           // Faction-Auswahl unter der letzten Titlebar
           Expanded(
             child: Padding(
@@ -75,15 +84,24 @@ Widget buildGameLobbySection(BuildContext context, GameState gameState) {
                 ),
                 Text(
                   gameState.gameId,
-                  style: const TextStyle(color: AppColors.textColor1), // Textfarbe
+                  style: const TextStyle(
+                    color: AppColors.textColor1,
+                  ), // Textfarbe
                 ),
                 const Spacer(),
                 IconButton(
-                  icon: const Icon(Icons.copy, color: AppColors.textColor1), // Icon-Farbe
+                  icon: const Icon(
+                    Icons.copy,
+                    color: AppColors.textColor1,
+                  ), // Icon-Farbe
                   onPressed: () {
-                    Clipboard.setData(ClipboardData(text: gameState.gameId)); // Kopiert die GameID
+                    Clipboard.setData(
+                      ClipboardData(text: gameState.gameId),
+                    ); // Kopiert die GameID
                     ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(content: Text("GameID kopiert!")), // Feedback für den Nutzer
+                      const SnackBar(
+                        content: Text("GameID kopiert!"),
+                      ), // Feedback für den Nutzer
                     );
                   },
                 ),
@@ -92,18 +110,28 @@ Widget buildGameLobbySection(BuildContext context, GameState gameState) {
             const SizedBox(height: 12),
             ListTile(
               contentPadding: EdgeInsets.zero,
-              leading: const Icon(Icons.person, color: AppColors.highlightBgColor1), // Icon-Farbe
+              leading: const Icon(
+                Icons.person,
+                color: AppColors.highlightBgColor1,
+              ), // Icon-Farbe
               title: Text(
-                "Host: ${gameState.host.userName}",
-                style: const TextStyle(color: AppColors.textColor1), // Textfarbe
+                "Host: ${gameState.host.getUsername()}",
+                style: const TextStyle(
+                  color: AppColors.textColor1,
+                ), // Textfarbe
               ),
             ),
             ListTile(
               contentPadding: EdgeInsets.zero,
-              leading: const Icon(Icons.person, color: AppColors.highlightBgColor1), // Icon-Farbe
+              leading: const Icon(
+                Icons.person,
+                color: AppColors.highlightBgColor1,
+              ), // Icon-Farbe
               title: Text(
-                "Client: ${gameState.client.userName}",
-                style: const TextStyle(color: AppColors.textColor1), // Textfarbe
+                "Client: ${gameState.getClient()?.getUsername()}",
+                style: const TextStyle(
+                  color: AppColors.textColor1,
+                ), // Textfarbe
               ),
             ),
           ],
@@ -113,33 +141,35 @@ Widget buildGameLobbySection(BuildContext context, GameState gameState) {
   );
 }
 
-Widget _buildFactionGrid(List<Map<String, String>> items) {
+Widget _buildFactionGrid(List<Faction> factionItems) {
   return GridView.count(
-    physics: const NeverScrollableScrollPhysics(),
+    physics: ClampingScrollPhysics(),
     shrinkWrap: true,
     crossAxisCount: 4,
     mainAxisSpacing: 10,
     crossAxisSpacing: 10,
     childAspectRatio: 0.65,
-    children: items.map((item) {
-      return Column(
-        children: [
-          Expanded(
-            child: Image.asset(
-              item['image']!,
-              fit: BoxFit.contain,
-              errorBuilder: (context, error, stackTrace) =>
-                  const Icon(Icons.broken_image),
-            ),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            item['label']!,
-            style: const TextStyle(fontSize: 12),
-            textAlign: TextAlign.center,
-          ),
-        ],
-      );
-    }).toList(),
+    children:
+        factionItems.map((item) {
+          return Column(
+            children: [
+              Expanded(
+                child: Image.asset(
+                  item.getImagePath(),
+                  fit: BoxFit.contain,
+                  errorBuilder:
+                      (context, error, stackTrace) =>
+                          const Icon(Icons.broken_image),
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                item.getTitle(),
+                style: const TextStyle(fontSize: 12),
+                textAlign: TextAlign.center,
+              ),
+            ],
+          );
+        }).toList(),
   );
 }

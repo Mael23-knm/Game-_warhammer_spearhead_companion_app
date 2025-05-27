@@ -4,20 +4,52 @@ import 'gamephase.dart';
 class GameState {
   final String gameId;
   final Player host;
-  late Player client;
-  late GamePhase currentphase;
-  late int roundNr;
-  late Player currentPlayer;
+  Player? client;
+  GamePhase? currentPhase;
+  int? roundNr;
+  String? currentPlayerUsername;
 
-  GameState({required this.gameId, required this.host});
+  GameState(this.gameId, this.host, this.client, this.currentPhase, this.roundNr, this.currentPlayerUsername);
+
+  GameState.fromInit(this.gameId, this.host);
 
   setClient(Player client){
     this.client = client;
   }
 
   initGame(Player beginningPlayer) {
-    currentphase.setCurrentPhase(Phase.startOfTurn);
+    currentPhase?.setCurrentPhase(Phase.startOfTurn);
     roundNr = 0;
-    currentPlayer = beginningPlayer;
+    currentPlayerUsername = beginningPlayer.getUsername();
   }
+
+  String getGameId() => gameId;
+  Player getHost() => host;
+  Player? getClient() => client;
+  GamePhase? getCurrentPhase() => currentPhase;
+  int? getRoundNr() => roundNr;
+  String? getCurrentPlayerUserName() => currentPlayerUsername;
+
+  factory GameState.fromJson(Map<String, dynamic> json) {
+    return GameState(
+      json['gameid'] as String,
+      Player.fromJson(json['host']),
+      Player?.fromJson(json['client']),
+      GamePhase?.fromJson(json['currentphase']),
+      json['roundnr'] as int?,
+      json['currentplayerusername'] as String?,
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'gameid': getGameId(),
+      'host': getHost().toJson(),
+      'client': getClient()?.toJson(),
+      'currentphase': getCurrentPhase()?.toJson(),
+      'roundnr': getRoundNr(),
+      'currentplayerusername': getCurrentPlayerUserName()
+    };
+  }
+
 }

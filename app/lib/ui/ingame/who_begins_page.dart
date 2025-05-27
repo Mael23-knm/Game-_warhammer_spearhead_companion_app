@@ -12,7 +12,8 @@ import '../../domain/gamestate.dart';
 import '../../domain/player.dart';
 
 class WhoBeginsPage extends StatefulWidget {
-  const WhoBeginsPage({super.key});
+  WhoBeginsPage(this.gameState, {super.key});
+  GameState gameState;
 
   @override
   State<WhoBeginsPage> createState() => _WhoBeginsPageState();
@@ -39,8 +40,12 @@ class _WhoBeginsPageState extends State<WhoBeginsPage> {
 
         // Nach der Würfelanimation: Gewinner zufällig auswählen
         setState(() {
-          gameState.currentPlayer = _random.nextBool() ? gameState.host : gameState.client;
-          _winner = gameState.currentPlayer; // Gewinner speichern
+          _winner =
+              _random.nextBool()
+                  ? gameState.getHost()
+                  : gameState.getClient() ?? Player("", null);
+          gameState.currentPlayerUsername =
+              _winner?.getUsername(); // Gewinner speichern
         });
       }
     });
@@ -54,12 +59,6 @@ class _WhoBeginsPageState extends State<WhoBeginsPage> {
 
   @override
   Widget build(BuildContext context) {
-    final gameState = GameState(
-      gameId: "QWERTY69",
-      host: Player(userName: "Player 1"),
-    );
-    gameState.setClient(Player(userName: "Player 2"));
-
     return Scaffold(
       appBar: Titlebar(context.loc.who_begins_title),
       body: Center(
@@ -67,10 +66,10 @@ class _WhoBeginsPageState extends State<WhoBeginsPage> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              buildStyledPlayerSection(context, gameState),
+              buildStyledPlayerSection(context, widget.gameState),
               const SizedBox(height: 40),
               GestureDetector(
-                onTap: () => _rollDice(gameState),
+                onTap: () => _rollDice(widget.gameState),
                 child: Column(
                   children: [
                     Image.asset(
@@ -102,10 +101,7 @@ Widget buildStyledPlayerSection(BuildContext context, GameState gameState) {
   return Container(
     width: MediaQuery.of(context).size.width * 0.8,
     decoration: BoxDecoration(
-      border: Border.all(
-        color: AppColors.highlightBorderColor2,
-        width: 2.0,
-      ),
+      border: Border.all(color: AppColors.highlightBorderColor2, width: 2.0),
       borderRadius: BorderRadius.circular(12),
     ),
     child: Card(
@@ -119,17 +115,23 @@ Widget buildStyledPlayerSection(BuildContext context, GameState gameState) {
           children: [
             ListTile(
               contentPadding: EdgeInsets.zero,
-              leading: const Icon(Icons.person, color: AppColors.highlightBgColor1),
+              leading: const Icon(
+                Icons.person,
+                color: AppColors.highlightBgColor1,
+              ),
               title: Text(
-                "Host: ${gameState.host.userName}",
+                "Host: ${gameState.getHost().getUsername()}",
                 style: const TextStyle(color: AppColors.textColor1),
               ),
             ),
             ListTile(
               contentPadding: EdgeInsets.zero,
-              leading: const Icon(Icons.person, color: AppColors.highlightBgColor1),
+              leading: const Icon(
+                Icons.person,
+                color: AppColors.highlightBgColor1,
+              ),
               title: Text(
-                "Client: ${gameState.client.userName}",
+                "Client: ${gameState.getClient()?.getUsername()}",
                 style: const TextStyle(color: AppColors.textColor1),
               ),
             ),
@@ -144,10 +146,7 @@ Widget buildWinnerSection(BuildContext context, Player winner) {
   return Container(
     width: MediaQuery.of(context).size.width * 0.8,
     decoration: BoxDecoration(
-      border: Border.all(
-        color: AppColors.highlightBorderColor2,
-        width: 2.0,
-      ),
+      border: Border.all(color: AppColors.highlightBorderColor2, width: 2.0),
       borderRadius: BorderRadius.circular(12),
     ),
     child: Card(
@@ -158,9 +157,12 @@ Widget buildWinnerSection(BuildContext context, Player winner) {
         padding: const EdgeInsets.all(16.0),
         child: ListTile(
           contentPadding: EdgeInsets.zero,
-          leading: const Icon(Icons.emoji_events, color: AppColors.highlightBgColor1), // Gewinner-Icon
+          leading: const Icon(
+            Icons.emoji_events,
+            color: AppColors.highlightBgColor1,
+          ), // Gewinner-Icon
           title: Text(
-            " ${winner.userName} beginnt!",
+            " ${winner.getUsername()} beginnt!",
             style: const TextStyle(color: AppColors.textColor1),
           ),
         ),

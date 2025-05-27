@@ -2,13 +2,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
+import 'package:provider/provider.dart';
+import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
+import 'package:warhammer_spearhead_companion_app/domain/gamestate.dart';
 
 import '../../utils/localization.dart';
 import '../../routing/routes.dart';
 import '../core/ui/titlebar.dart';
 
 class JoinPage extends StatefulWidget {
-  const JoinPage({super.key});
+  JoinPage(this.gameStateRepository, {super.key});
+  GameStateRepository gameStateRepository;
 
   @override
   State<JoinPage> createState() => _JoinPageState();
@@ -21,7 +25,8 @@ class _JoinPageState extends State<JoinPage> {
   void _onQRCodeScanned(BarcodeCapture capture) {
     if (_hasScanned) return; // Verhindere mehrfaches Auslösen
 
-    final Barcode? barcode = capture.barcodes.isNotEmpty ? capture.barcodes.first : null;
+    final Barcode? barcode =
+        capture.barcodes.isNotEmpty ? capture.barcodes.first : null;
     final String? code = barcode?.rawValue;
     if (code != null && code.isNotEmpty) {
       setState(() {
@@ -29,9 +34,9 @@ class _JoinPageState extends State<JoinPage> {
         _hasScanned = true;
       });
 
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('QR Code gescannt: $code')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text('QR Code gescannt: $code')));
     }
   }
 
@@ -43,29 +48,14 @@ class _JoinPageState extends State<JoinPage> {
 
   @override
   Widget build(BuildContext context) {
+    GameState gameState =
+        Provider.of<GameStateRepository>(context).getGameState();
     return Scaffold(
       appBar: Titlebar(context.loc.join_title),
       body: Padding(
         padding: const EdgeInsets.all(8.0),
         child: Column(
           children: [
-            Container(
-              color: Colors.blue[900],
-              padding: const EdgeInsets.symmetric(vertical: 8),
-              width: double.infinity,
-              child: const Center(
-                child: Text(
-                  "Join Game",
-                  style: TextStyle(
-                    fontSize: 24,
-                    color: Colors.amber,
-                    fontWeight: FontWeight.bold,
-                    letterSpacing: 1.2,
-                  ),
-                ),
-              ),
-            ),
-            const SizedBox(height: 8),
             AspectRatio(
               aspectRatio: 1,
               child: Container(
@@ -99,7 +89,9 @@ class _JoinPageState extends State<JoinPage> {
                           if (id.isNotEmpty) {
                             Clipboard.setData(ClipboardData(text: id));
                             ScaffoldMessenger.of(context).showSnackBar(
-                              const SnackBar(content: Text("GameID copied to clipboard")),
+                              const SnackBar(
+                                content: Text("GameID copied to clipboard"),
+                              ),
                             );
                           }
                         },
@@ -119,21 +111,26 @@ class _JoinPageState extends State<JoinPage> {
                 ),
                 onPressed: () {
                   final id = _gameIdController.text;
-                  if (id.isNotEmpty) {
-                    // Navigation oder Beitrittslogik hier
-                    print("Joining game with ID: $id");
-                    // Beispiel: GoRouter.of(context).go('/game/$id');
-                  }
+
+                  // TODO remove id not empty check
+                  //if (id.isNotEmpty) {
+                  // Navigation oder Beitrittslogik hier
+                  print("Joining game with ID: $id");
+
+                  GoRouter.of(context).pushNamed(
+                    'gameLobby',
+                    pathParameters: {'gameId': gameState.getGameId()},
+                  );
+
+                  // Beispiel: GoRouter.of(context).go('/game/$id');
+                  //}
                 },
-                child: const Text(
-                  "Join Game",
-                  style: TextStyle(fontSize: 18),
-                ),
+                child: const Text("Join Game", style: TextStyle(fontSize: 18)),
               ),
             ),
           ],
         ),
-     ),
-);
-}
+      ),
+    );
+  }
 }

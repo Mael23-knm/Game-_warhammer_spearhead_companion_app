@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
+import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
+import 'package:warhammer_spearhead_companion_app/domain/gamestate.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unit.dart';
 import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
 import 'package:warhammer_spearhead_companion_app/ui/create/create_page.dart';
+import 'package:warhammer_spearhead_companion_app/ui/ingame/game_lobby_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/join/join_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/wiki/item_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/wiki/unit_page.dart';
@@ -20,25 +24,49 @@ final _wikiNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'wiki');
 final _joinNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'join');
 final _createNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'create');
 
-final router = GoRouter(
-  navigatorKey: _rootNavigatorKey,
-  debugLogDiagnostics: true,
-  initialLocation: Routes.wiki,
-  routes: [
-    StatefulShellRoute.indexedStack(
-      builder: (context, state, navigationShell) {
-        return ScaffoldWithNavigationBar(navigationShell: navigationShell);
-      },
-      branches: _bottomNavBranches,
-    ),
-  ],
-);
+GameStateRepository getGSRepo(BuildContext context) =>
+    Provider.of<GameStateRepository>(context);
+
+GoRouter createRouter(BuildContext context) {
+  return GoRouter(
+    navigatorKey: _rootNavigatorKey,
+    debugLogDiagnostics: true,
+    initialLocation: Routes.wiki,
+    routes: [
+      StatefulShellRoute.indexedStack(
+        builder: (context, state, navigationShell) {
+          return ScaffoldWithNavigationBar(navigationShell: navigationShell);
+        },
+        branches: _bottomNavBranches,
+      ),
+      GoRoute(
+        name: "ingame",
+        path: Routes.ingame,
+        // builds empty dummy site so GoRouter doesnt mecker rum
+        builder: (context, state) => const SizedBox.shrink(),
+        routes: [
+          GoRoute(
+            name: "gameLobby",
+            path: Routes.gameLobby,
+            builder: (context, state) {
+              //debugPrint("EXTRA = ${state.extra}");
+              return GameLobbyPage(getGSRepo(context));
+            },
+          ),
+        ],
+      ),
+    ],
+  );
+}
 
 final _bottomNavBranches = [
   StatefulShellBranch(
     navigatorKey: _joinNavigatorKey,
     routes: [
-      GoRoute(path: Routes.join, builder: (context, state) => const JoinPage()),
+      GoRoute(
+        path: Routes.join,
+        builder: (context, state) => JoinPage(getGSRepo(context)),
+      ),
     ],
   ),
   StatefulShellBranch(
@@ -82,19 +110,16 @@ final _bottomNavBranches = [
             },
           ),
         ],
-        //routes: [
-        //  GoRoute(
-        //    path: Routes.wiki,
-        //    builder: (context, state) => const WikiPage(),
-        //  ),
-        //],
       ),
     ],
   ),
   StatefulShellBranch(
     navigatorKey: _createNavigatorKey,
     routes: [
-      GoRoute(path: Routes.create, builder: (context, state) => CreatePage()),
+      GoRoute(
+        path: Routes.create,
+        builder: (context, state) => CreatePage(getGSRepo(context)),
+      ),
     ],
   ),
 ];

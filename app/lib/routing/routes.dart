@@ -12,16 +12,15 @@ abstract class Routes {
   static const String itemDetail = '/item/:itemKey';
   static String itemDetailPath(String itemKey) => '/item/$itemKey';
 
-  static const String gameLobby = '/:gameState';
-  static String gameLobbyPath(GameState gameState) => '/gamelobby/$gameState';
-  static const String whoBegins = '/:gameState';
-  static String whoBeginsPath(GameState gameState) => '/whobegins/$gameState';
-  static const String phaseScreen = '/:gameState';
-  static String phaseScreenPath(GameState gameState) =>
-      '/phasescreen/$gameState';
-  static const String ingameFaction = '/:gameState';
-  static String ingameFactionPath(GameState gameState) =>
-      '/ingamefaction/$gameState';
+  static const String ingame = '/ingame';
+  static const String gameLobby = '/gamelobby/:gameId';
+  static String gameLobbyPath(String gameId) => '/gamelobby/$gameId';
+  static const String whoBegins = '/whobegins/:gameId';
+  static String whoBeginsPath(String gameId) => '/whobegins/$gameId';
+  static const String phaseScreen = '/phasescreen/:gameId';
+  static String phaseScreenPath(String gameId) => '/phasescreen/$gameId';
+  static const String ingameFaction = '/ingamefaction/:gameId';
+  static String ingameFactionPath(String gameId) => '/ingamefaction/$gameId';
 
   // Product details route is nested under products
   //static const String productDetails = '/:id'; // works with /:id and with :id
