@@ -27,6 +27,10 @@ final router = GoRouter(
       },
       branches: _bottomNavBranches,
     ),
+    GoRoute(
+      path: '/phases',
+      builder: (context, state) => const PhasePage(),
+    ),
   ],
 );
 

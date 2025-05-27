@@ -1,18 +1,170 @@
+import 'dart:async';
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../utils/localization.dart';
 import '../../routing/routes.dart';
 import '../core/ui/titlebar.dart';
+import '../core/theme/colors.dart';
+import '../../domain/gamestate.dart';
+import '../../domain/player.dart';
 
-class WhoBeginsPage extends StatelessWidget {
+class WhoBeginsPage extends StatefulWidget {
   const WhoBeginsPage({super.key});
 
   @override
+  State<WhoBeginsPage> createState() => _WhoBeginsPageState();
+}
+
+class _WhoBeginsPageState extends State<WhoBeginsPage> {
+  int _currentDiceFace = 1;
+  Timer? _timer;
+  final Random _random = Random();
+  Player? _winner; // Gewinner wird hier gespeichert
+
+  void _rollDice(GameState gameState) {
+    _timer?.cancel();
+    int rollCount = 0;
+
+    _timer = Timer.periodic(const Duration(milliseconds: 100), (timer) {
+      setState(() {
+        _currentDiceFace = _random.nextInt(6) + 1;
+      });
+
+      rollCount++;
+      if (rollCount >= 10) {
+        _timer?.cancel();
+
+        // Nach der Würfelanimation: Gewinner zufällig auswählen
+        setState(() {
+          gameState.currentPlayer = _random.nextBool() ? gameState.host : gameState.client;
+          _winner = gameState.currentPlayer; // Gewinner speichern
+        });
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final gameState = GameState(
+      gameId: "QWERTY69",
+      host: Player(userName: "Player 1"),
+    );
+    gameState.setClient(Player(userName: "Player 2"));
+
     return Scaffold(
       appBar: Titlebar(context.loc.who_begins_title),
-      body: Text("Who begins Page"),
+      body: Center(
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              buildStyledPlayerSection(context, gameState),
+              const SizedBox(height: 40),
+              GestureDetector(
+                onTap: () => _rollDice(gameState),
+                child: Column(
+                  children: [
+                    Image.asset(
+                      'assets/dice/dice$_currentDiceFace.png',
+                      width: 100,
+                      height: 100,
+                    ),
+                    const SizedBox(height: 10),
+                    Text(
+                      'Tippe zum Würfeln!',
+                      style: Theme.of(context).textTheme.bodyLarge,
+                    ),
+                  ],
+                ),
+              ),
+              if (_winner != null) ...[
+                const SizedBox(height: 40),
+                buildWinnerSection(context, _winner!), // Gewinner anzeigen
+              ],
+            ],
+          ),
+        ),
+      ),
     );
   }
+}
+
+Widget buildStyledPlayerSection(BuildContext context, GameState gameState) {
+  return Container(
+    width: MediaQuery.of(context).size.width * 0.8,
+    decoration: BoxDecoration(
+      border: Border.all(
+        color: AppColors.highlightBorderColor2,
+        width: 2.0,
+      ),
+      borderRadius: BorderRadius.circular(12),
+    ),
+    child: Card(
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+      elevation: 4,
+      color: AppColors.bgColor1,
+      child: Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.person, color: AppColors.highlightBgColor1),
+              title: Text(
+                "Host: ${gameState.host.userName}",
+                style: const TextStyle(color: AppColors.textColor1),
+              ),
+            ),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.person, color: AppColors.highlightBgColor1),
+              title: Text(
+                "Client: ${gameState.client.userName}",
+                style: const TextStyle(color: AppColors.textColor1),
+              ),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
+Widget buildWinnerSection(BuildContext context, Player winner) {
+  return Container(
+    width: MediaQuery.of(context).size.width * 0.8,
+    decoration: BoxDecoration(
+      border: Border.all(
+        color: AppColors.highlightBorderColor2,
+        width: 2.0,
+      ),
+      borderRadius: BorderRadius.circular(12),
+    ),
+    child: Card(
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+      elevation: 4,
+      color: AppColors.bgColor1,
+      child: Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.emoji_events, color: AppColors.highlightBgColor1), // Gewinner-Icon
+          title: Text(
+            " ${winner.userName} beginnt!",
+            style: const TextStyle(color: AppColors.textColor1),
+          ),
+        ),
+      ),
+    ),
+  );
 }

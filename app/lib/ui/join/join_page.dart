@@ -1,18 +1,139 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
+import 'package:mobile_scanner/mobile_scanner.dart';
 
 import '../../utils/localization.dart';
 import '../../routing/routes.dart';
 import '../core/ui/titlebar.dart';
 
-class JoinPage extends StatelessWidget {
+class JoinPage extends StatefulWidget {
   const JoinPage({super.key});
+
+  @override
+  State<JoinPage> createState() => _JoinPageState();
+}
+
+class _JoinPageState extends State<JoinPage> {
+  final TextEditingController _gameIdController = TextEditingController();
+  bool _hasScanned = false;
+
+  void _onQRCodeScanned(BarcodeCapture capture) {
+    if (_hasScanned) return; // Verhindere mehrfaches Auslösen
+
+    final Barcode? barcode = capture.barcodes.isNotEmpty ? capture.barcodes.first : null;
+    final String? code = barcode?.rawValue;
+    if (code != null && code.isNotEmpty) {
+      setState(() {
+        _gameIdController.text = code;
+        _hasScanned = true;
+      });
+
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('QR Code gescannt: $code')),
+      );
+    }
+  }
+
+  @override
+  void dispose() {
+    _gameIdController.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: Titlebar(context.loc.join_title),
-      body: Text("Join Game Page"),
-    );
-  }
+      body: Padding(
+        padding: const EdgeInsets.all(8.0),
+        child: Column(
+          children: [
+            Container(
+              color: Colors.blue[900],
+              padding: const EdgeInsets.symmetric(vertical: 8),
+              width: double.infinity,
+              child: const Center(
+                child: Text(
+                  "Join Game",
+                  style: TextStyle(
+                    fontSize: 24,
+                    color: Colors.amber,
+                    fontWeight: FontWeight.bold,
+                    letterSpacing: 1.2,
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(height: 8),
+            AspectRatio(
+              aspectRatio: 1,
+              child: Container(
+                decoration: BoxDecoration(
+                  border: Border.all(color: Colors.amber, width: 3),
+                ),
+                child: MobileScanner(
+                  onDetect: _onQRCodeScanned,
+                  controller: MobileScannerController(
+                    detectionSpeed: DetectionSpeed.noDuplicates,
+                    facing: CameraFacing.back,
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+            Row(
+              children: [
+                const Text("GameID"),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: TextField(
+                    controller: _gameIdController,
+                    decoration: InputDecoration(
+                      hintText: "ID",
+                      border: const OutlineInputBorder(),
+                      suffixIcon: IconButton(
+                        icon: const Icon(Icons.copy),
+                        onPressed: () {
+                          final id = _gameIdController.text;
+                          if (id.isNotEmpty) {
+                            Clipboard.setData(ClipboardData(text: id));
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              const SnackBar(content: Text("GameID copied to clipboard")),
+                            );
+                          }
+                        },
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+            const Spacer(),
+            SizedBox(
+              width: double.infinity,
+              child: ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.deepPurple[900],
+                  padding: const EdgeInsets.symmetric(vertical: 16),
+                ),
+                onPressed: () {
+                  final id = _gameIdController.text;
+                  if (id.isNotEmpty) {
+                    // Navigation oder Beitrittslogik hier
+                    print("Joining game with ID: $id");
+                    // Beispiel: GoRouter.of(context).go('/game/$id');
+                  }
+                },
+                child: const Text(
+                  "Join Game",
+                  style: TextStyle(fontSize: 18),
+                ),
+              ),
+            ),
+          ],
+        ),
+     ),
+);
+}
 }

@@ -16,6 +16,9 @@ dependencies:
   intl: any
   rename_app: ^1.6.3
   expandable_page_view: ^1.0.17
+  qr_flutter: ^4.0.0
+  camera: ^0.10.5+5
+  mobile_scanner: ^3.5.3
 
 dev_dependencies:
   flutter_test:
@@ -30,6 +33,7 @@ flutter:
   assets:
     - logo/
     - assets/test/
+    - assets/dice/
 
 # flutter pub run flutter_launcher_icons
 flutter_launcher_icons:
