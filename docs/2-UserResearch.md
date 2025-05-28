@@ -8,6 +8,62 @@ Aktuell nutzen viele Spieler eine Mischung aus Büchern, PDFs, Webseiten und App
 
 Auch während des Spiels müssen Spieler wiederholt auf Fraktionsinformationen oder Regeln zugreifen.
 
+## Idealzustand
+
+Eine App, die User miteinander verbindet, damit diese Warhammer Spearhead spielen können
+
+Überschaubare screens, die user nicht mit informationen überwältigen.
+
+Einfache navigation, die User in 2 bis 3 clicks zum ziel führt.
+
+## Alternativen
+
+### The official Warhammer Age of Sigmar App
+- Sehr unübersichtliche app
+- Beinahe komplett unbrauchbar wenn sie nicht bezahlt wurde.
+- zu viele pop up screens, schnelles überladen an informationen
+
+Problem wurde nicht gelöst, da diese app so unübersichtlich ist, und beinahe dazu zwingt, geld auszugeben.
+
+### Bushido Companion
+- Fraktionen sind ordentlich unterteilt
+- Wiki bietet schnelle lösungen an, man findet immer für schwere regeln die antwort.
+- Bietet einen "Army builder" an, lässt user ihre lieblings-Fraktionen und einheiten vermerken
+
+Eine sehr simple, aber übersichtliche App
+
+### Battlescribe
+- Alle regeln, auch umsonst
+- App ist aber äußerst unübersichtlich, verwirrt schnell
+
+Battlescribe hat alles was man braucht, jedoch ist die App voll mit clutter und unüberischt, dies führt schnell zu verwirrung.
+
+## Abgrenzung
+Im vergleich zu anderen Apps, bietet unser Speahead companion eine klare, schnelle, user-freundliche angehensweise
+
+Dies bringt dem user weniger Clutter und ermöglicht ihm schnelleres spielen, anstatt nur regeln zu suchen.
+
+# Was ist Warhammer Spearhead?
+Warhammer ist ein komplexes Tabletop-Strategiespiel von Games Workshop, bei dem Spieler Miniaturarmeen in taktischen Schlachten gegeneinander antreten lassen.
+
+Spearhead ist ein neues, einsteigerfreundliches Spielformat innerhalb von Warhammer, das sich auf kleinere Armeen, kürzere Spielzeiten und einfachere Regeln konzentriert.
+
+Es dient als Einstiegsplattform für neue Spieler, als Trainingsformat für erfahrene Spieler oder als casual Format für kürzere Spiele.
+
+Typischerweise umfasst ein Spearhead-Spiel:
+- Feste einheiten
+- Feste missionssets und Geländepläne
+- Vereinfachte Spielstruktur
+
+## Was bezweckt eine Companion App?
+
+# Companion-Apps für Tabletop-Spiele wie Warhammer sollen:
+- Spieler beim Verwalten ihrer Armeen unterstützen (z. B. Einheiten wählen, Regeln nachschlagen)
+- Als digitale Regelreferenz dienen (Waffenprofile, Sonderregeln, etc.)
+- Spielabläufe vereinfachen und beschleunigen, besonders bei Turnieren oder Casual Games
+- Teilweise Missionsverwaltung, Siegpunktverfolgung oder Fortschritt in Kampagnen integrieren
+
+
 ## Ziel unserer App
 
 Unsere App soll Warhammer-Spearhead-Spielern dabei helfen:
