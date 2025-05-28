@@ -55,7 +55,7 @@ class GameLobbyPage extends StatelessWidget {
             child: ElevatedButton(
               onPressed: () {
                 GoRouter.of(context).pushNamed(
-                  'gameLobby',
+                  'whoBeginsScreen',
                   pathParameters: {'gameId': gameState.getGameId()},
                 );
               },

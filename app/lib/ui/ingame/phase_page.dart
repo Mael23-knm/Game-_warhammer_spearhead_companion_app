@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'dart:async';
 
+import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
+
 class PhasePage extends StatefulWidget {
-  const PhasePage({super.key});
+  PhasePage(this.gameStateRepository, {super.key});
+  GameStateRepository gameStateRepository;
 
   @override
   State<PhasePage> createState() => _PhasePageState();
