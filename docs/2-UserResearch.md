@@ -240,32 +240,32 @@ Die Fokusgruppe wäre ebenfalls eine nützliche Möglichkeit, um Einblicke in da
 Jan, 32 Jahre, Hobby-General mit wenig Zeit
 Motivation: Will am Wochenende mit Freunden Warhammer Spearhead spielen, aber vorher schnell eine passende Fraktion auswählen.
 
-Problem: Fraktionen sind komplex, Informationen sind verstreut, die offiziellen Apps nerven mit verschachtelten Menüs.
+###Problem: 
+- Fraktionen sind komplex, Informationen sind verstreut, die offiziellen Apps nerven mit verschachtelten Menüs.
 
-Frustmoment: Muss sich durch 5 Tabs klicken, um eine einzige Einheit zu verstehen.
+###Frustmoment: 
+- Muss sich durch 5 Tabs klicken, um eine einzige Einheit zu verstehen.
+
 „Spearhead army Builder“ hilft dir, in wenigen Minuten die passende Fraktion für dein Spiel zu finden – klar, schnell, mobil.
 
 
 ##Enthalten im MVP:
-Fraktionsübersicht mit klaren Icons
-
-Fraktions-Wiki (Beinhaltet alle Sonderregeln und Optionen für anstrebende Generäle)
-
-Typische Regeln pro Fraktion, einfach überschaubar
-
-2-Spieler Modus, Option dafür, Spieler miteinander zu verlinken. So sehen beide Spieler alle regeln!
+- Fraktionsübersicht mit klaren Icons
+- Fraktions-Wiki (Beinhaltet alle Sonderregeln und Optionen für anstrebende Generäle)
+- Typische Regeln pro Fraktion, einfach überschaubar
+- 2-Spieler Modus, Option dafür, Spieler miteinander zu verlinken. So sehen beide Spieler alle regeln!
 
 
 ##Delighter:
-Swipe Cards: Ästhetische, intuitive Fraktionskarten – durchwischen statt scrollen.
-Wiki-Page: bringt alle Optionen in nur einer suche zum Vorschein - Schnell ersichtlich statt stunden blättern.
-2 Player Mode: Bringt die regeln beider Spieler übersichtlich an alle Parteien - kein ständiges nachgefrage.
+- Swipe Cards: Ästhetische, intuitive Fraktionskarten – durchwischen statt scrollen.
+- Wiki-Page: bringt alle Optionen in nur einer suche zum Vorschein - Schnell ersichtlich statt stunden blättern.
+- 2 Player Mode: Bringt die regeln beider Spieler übersichtlich an alle Parteien - kein ständiges nachgefrage.
 
 
-##INVEST
-I – Independent	Funktioniert als eigenständige Fraktions-Entscheidungs- & Info-App
-N – Negotiable	Erweiterung auf Einheiten, Armeelisten etc. möglich – aber kein Muss fürs MVP
-V – Valuable	Spart Zeit, senkt Frust, erhöht Spielfreude – sofort spürbar
-E – Estimable	Klar: Vergleichstool + 5 Fraktionen + Quick-Access – in wenigen Tagen umsetzbar
-S – Small	Konzentriert sich auf 1 Haupt-Use Case: Fraktionswahl + Spielhilfe
-T – Testable	Nutzerfeedback möglich: Welche Fraktion wurde gewählt? Wurde der Spielstil getroffen? Wurde die Info im Spiel genutzt?
+##INVEST:
+- I– Independent	Funktioniert als eigenständige Fraktions-Entscheidungs- & Info-App
+- N– Negotiable	Erweiterung auf Einheiten, Armeelisten etc. möglich – aber kein Muss fürs MVP
+- V– Valuable	Spart Zeit, senkt Frust, erhöht Spielfreude – sofort spürbar
+- E– Estimable	Klar: Vergleichstool + 5 Fraktionen + Quick-Access – in wenigen Tagen umsetzbar
+- S– Small	Konzentriert sich auf 1 Haupt-Use Case: Fraktionswahl + Spielhilfe
+- T– Testable	Nutzerfeedback möglich: Welche Fraktion wurde gewählt? Wurde der Spielstil getroffen? Wurde die Info im Spiel genutzt?
