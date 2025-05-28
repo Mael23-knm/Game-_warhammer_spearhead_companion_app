@@ -85,6 +85,8 @@ class _WikiPageState extends State<WikiPage> {
           borderRadius: BorderRadius.circular(8),
         ),
         child: ExpansionTile(
+          iconColor: AppColors.textColor1,
+          collapsedIconColor: AppColors.textColor1,
           title: Text(
             title,
             style: const TextStyle(fontWeight: FontWeight.bold),

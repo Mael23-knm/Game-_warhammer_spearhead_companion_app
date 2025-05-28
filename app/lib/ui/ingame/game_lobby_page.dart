@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:warhammer_spearhead_companion_app/data/factionrepository.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
+import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/domain/faction.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 import 'package:flutter/services.dart'; // Für Clipboard
@@ -42,11 +44,29 @@ class GameLobbyPage extends StatelessWidget {
               textAlign: TextAlign.center,
             ),
           ),
+
           // Faction-Auswahl unter der letzten Titlebar
           Expanded(
-            child: Padding(
-              padding: const EdgeInsets.all(16.0),
-              child: _buildFactionGrid(factionItems),
+            child: _buildExpansionTile("Factions", factionItems, context),
+          ),
+
+          Padding(
+            padding: EdgeInsets.all(8),
+            child: ElevatedButton(
+              onPressed: () {
+                GoRouter.of(context).pushNamed(
+                  'gameLobby',
+                  pathParameters: {'gameId': gameState.getGameId()},
+                );
+              },
+              style: ElevatedButton.styleFrom(
+                backgroundColor: Colors.deepPurple,
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 40,
+                  vertical: 15,
+                ),
+              ),
+              child: const Text("Start Game", style: TextStyle(fontSize: 18)),
             ),
           ),
         ],
@@ -142,34 +162,103 @@ Widget buildGameLobbySection(BuildContext context, GameState gameState) {
 }
 
 Widget _buildFactionGrid(List<Faction> factionItems) {
-  return GridView.count(
-    physics: ClampingScrollPhysics(),
-    shrinkWrap: true,
-    crossAxisCount: 4,
-    mainAxisSpacing: 10,
-    crossAxisSpacing: 10,
-    childAspectRatio: 0.65,
-    children:
-        factionItems.map((item) {
-          return Column(
+  return ExpansionTile(
+    iconColor: AppColors.textColor1,
+    collapsedIconColor: AppColors.textColor1,
+    title: Text("Factions", style: TextStyle(fontWeight: FontWeight.bold)),
+    children: [
+      GridView.count(
+        physics: NeverScrollableScrollPhysics(),
+        shrinkWrap: true,
+        crossAxisCount: 4,
+        mainAxisSpacing: 10,
+        crossAxisSpacing: 10,
+        childAspectRatio: 0.65,
+        children:
+            factionItems.map((item) {
+              return Column(
+                children: [
+                  Expanded(
+                    child: Image.asset(
+                      item.getImagePath(),
+                      fit: BoxFit.contain,
+                      errorBuilder:
+                          (context, error, stackTrace) =>
+                              const Icon(Icons.broken_image),
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    item.getTitle(),
+                    style: const TextStyle(fontSize: 12),
+                    textAlign: TextAlign.center,
+                  ),
+                ],
+              );
+            }).toList(),
+      ),
+    ],
+  );
+}
+
+Widget _buildExpansionTile(
+  String title,
+  List<EntityBase> items,
+  BuildContext context,
+) {
+  return Padding(
+    padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 4),
+    child: Container(
+      decoration: BoxDecoration(
+        color: AppColors.appBgColor1,
+        border: Border.all(color: Colors.blue.shade900, width: 1.5),
+        borderRadius: BorderRadius.circular(8),
+      ),
+      child: Scrollbar(
+        thumbVisibility: true,
+        child: SingleChildScrollView(
+          physics: ClampingScrollPhysics(),
+          child: ExpansionTile(
+            iconColor: AppColors.textColor1,
+            collapsedIconColor: AppColors.textColor1,
+            title: Text(
+              title,
+              style: const TextStyle(fontWeight: FontWeight.bold),
+            ),
             children: [
-              Expanded(
-                child: Image.asset(
-                  item.getImagePath(),
-                  fit: BoxFit.contain,
-                  errorBuilder:
-                      (context, error, stackTrace) =>
-                          const Icon(Icons.broken_image),
+              Padding(
+                padding: EdgeInsets.all(5),
+                child: StaggeredGrid.count(
+                  crossAxisCount: 4,
+                  mainAxisSpacing: 8,
+                  crossAxisSpacing: 8,
+                  axisDirection: AxisDirection.down,
+                  children:
+                      items.map((item) {
+                        return item.getMenuItem(context);
+                      }).toList(),
                 ),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                item.getTitle(),
-                style: const TextStyle(fontSize: 12),
-                textAlign: TextAlign.center,
+                // old / alternate grid view
+                // if we keep using the new one we may want to remove the maxLines
+                // propterties from the text on the menu Cards
+
+                /*GridView.count(
+                physics: const NeverScrollableScrollPhysics(),
+                shrinkWrap: true,
+                crossAxisCount: 4,
+                mainAxisSpacing: 8,
+                crossAxisSpacing: 8,
+                childAspectRatio: 0.65,
+                children:
+                    items.map((item) {
+                      return item.getMenuItem(context);
+                    }).toList(),
+              ),*/
               ),
             ],
-          );
-        }).toList(),
+          ),
+        ),
+      ),
+    ),
   );
 }
