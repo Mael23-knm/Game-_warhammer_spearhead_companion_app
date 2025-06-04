@@ -23,7 +23,7 @@ Feedback vom anderen Praktika Team:
 
 - fehlendes Hauptmenü oder Tutorial
 
-## Fonts and Colors
+## Schriftarten und Farben
 
 ### Vorgeschlagenes Farbschema 1 (geteilte Komplementärfarbe)
 
@@ -56,6 +56,41 @@ Sekundäre Schriftart: Cinzel
 Inter: https://fonts.google.com/specimen/Inter
 
 Cinzel: https://fonts.google.com/specimen/Cinzel
+
+### Finales Farbeschema
+
+Primäre Farben
+
+    Background: #E8E9F3
+    – bgColor1
+
+    Text: #230007
+    – textColor1
+
+Sekundäre Farben
+
+    Highlight Text: #D2BF55
+    – highlightTextColor1
+
+    Highlight Background: #0D00A4
+    – highlightBgColor1
+
+    Highlight Border 1: #D2BF55
+    – highlightBorderColor1
+
+    Highlight Border 2: #0D00A4
+    – highlightBorderColor2
+
+Tertiärfarben / Ergänzende Farben
+
+    App Background: #95969D
+    – appBgColor1
+
+    Dunklerer App Background: #414245 (ARGB: 255, 65, 66, 69)
+    – darkerAppBgColor
+
+    Helle Textfarbe auf dunklem Grund: #FFFFFF
+    – darkerAppTextColor
 
 ## Logo-Vorschläge
 
