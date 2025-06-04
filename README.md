@@ -17,8 +17,8 @@ Please complete the following list according to the instructions provided in the
 This repo
 
 - shows the publication with gitlab ci and gitlab pages of
-  - [documentation](???) written in md-files using [mkdocs](https://www.mkdocs.org/)
-  - the running flutter app as a [web app](???)
+  - [documentation](https://hci-mi5y-boardgameorganizer-920232.h-da.io/docs/) written in md-files using [mkdocs](https://www.mkdocs.org/)
+  - the running flutter app as a [web app](https://hci-mi5y-boardgameorganizer-920232.h-da.io/app/)
 - contains templates for **new issues**, bugs and merge requests
 
 ## Getting started
