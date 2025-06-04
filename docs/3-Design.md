@@ -75,7 +75,7 @@ Cinzel: https://fonts.google.com/specimen/Cinzel
 
 Primäre Farben
 
-Background: ![#E8E9F3]
+Background: ![#E8E9F3](https://placehold.co/15x15/E8E9F3/E8E9F3.png)
     
 Text: #230007
 
