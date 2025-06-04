@@ -1,8 +1,8 @@
 # Design
 
-## Paper Prototypes
+## Papier Prototypen
 
-### Paper Prototype 1
+### Papier Prototyp 1
 ![Paper Prototype 1 by Johannes](assets/images/paperprototype1.jpg)
 
 Feedback vom anderen Praktika Team:
@@ -22,6 +22,20 @@ Feedback vom anderen Praktika Team:
 - Präsentation der Einheiten (im Einzelnen das Layout, in dem sie präsentiert werden)
 
 - fehlendes Hauptmenü oder Tutorial
+
+### Finales Figma Prototype
+![Warhammer Figma Design](assets/WarhammerFigmaDesign.pdf)
+
+### Finales Flutter Design
+![Wiki](assets/images/Wiki.png)
+![Wiki2](assets/images/Wiki2.png)
+![Wiki3](assets/images/Wiki3.png)
+![Wiki4](assets/images/Wiki4.png)
+![Wiki_Factionpage0.png](assets/images/Wiki_Factionpage0.png)
+![Wiki_Factionpage1.png](assets/images/Wiki_Factionpage1.png)
+![Wiki_Factionpage2.png](assets/images/Wiki_Factionpage2.png)
+![Wiki_Factionpage3.png](assets/images/Wiki_Factionpage3.png)
+![Wiki_Factionpage4.png](assets/images/Wiki_Factionpage4.png)
 
 ## Schriftarten und Farben
 
@@ -114,9 +128,6 @@ Dies ist das vorgeschlagene Logo 2, erstellt von ChatGPT (DALLE)
 
 ### User Flow Diagram
 ![User Flow Diagram by Nick](assets/images/User_flow_diagram.png)
-
-### Final Figma Prototype
-![Warhammer Figma Design](assets/WarhammerFigmaDesign.pdf)
 
 ### Test cases and testing process.
 **Testfall 1: Choose Faction** 
