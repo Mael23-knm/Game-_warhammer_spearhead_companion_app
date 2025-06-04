@@ -2,60 +2,377 @@
   "factions": [
     {
       "key": "faction_key",
-      "title": "Faction Name",
-      "description": "Description of the faction.",
-      "keywords": ["Order", "Example"],
-      "imagePath": "assets/path/to/icon.png",
+      "title": "Kharadron Overlords",
+      "description": "The Kharadron naval doctrine emphasises the swift and decisive application of intense firepower in order to seize profitable territory. On occasions where it is infeasible to deploy the full might of their sky-fleet in order to achieve this purpose, a Kharadron Admiral will often take charge of a single Arkanaut Frigate and a carefully selected retinue of trusted aeronauts, forming a heavy-hitting ad-hoc formation known as a Skyhammer Task Force.",
+      "keywords": ["Order"],
+      "imagePath": "assets/icons/Kharadron_Icon_2.jpg",
       "units": [
         {
-          "key": "unit_key",
-          "imagePath": "assets/path/to/unit_image.png",
-          "title": "Unit Name",
-          "description": "Description of the unit.",
+          "key": "KO_unit_1",
+          "imagePath": "assets/KO/Admiral.jpg",
+          "title": "Arkanaut Admiral",
+          "description": "Arkanaut Admirals are the cream of the sky-ports’ officer class, intrepid leaders and battle-hardened veterans of a thousand aerial engagements whose booming commands inspire their crew to mighty deeds in the search for profit.",
           "keywords": ["Infantry", "Hero"],
           "count": 1,
-          "health": 5,
-          "move": 6.0,
-          "save": 4,
+          "health": 6,
+          "move": 4.0,
+          "save": 3,
           "control": 2,
           "weapons": [
             {
-              "key": "weapon_key",
-              "title": "Weapon Name",
-              "description": "Weapon description.",
-              "keywords": ["Melee"],
-              "type": "melee",
-              "range": 0,
-              "attacks": 2,
+              "key": "Admiral_weapon_1",
+              "title": "Masterwork Volley Pistol",
+              "description": " ",
+              "keywords": ["Shoot in combat"],
+              "type": "Ranged",
+              "range": 10,
+              "attacks": 3,
               "hit": 3,
-              "wound": 4,
+              "wound": 3,
               "rend": 1,
-              "damage": "D3",
-              "ability": ""
+              "damage": "2",
+              "ability": "Shoot in combat"
+            },
+            {
+              "key": "Admiral_weapon_2",
+              "title": "Skalfhammer",
+              "description": " ",
+              "keywords": [""],
+              "type": "Melee",
+              "range": 0,
+              "attacks": 3,
+              "hit": 3,
+              "wound": 2,
+              "rend": 1,
+              "damage": "3",
+              "ability": " "
             }
           ],
           "abilities": [
             {
-              "key": "unitability_key",
-              "occurrence": "Phase or timing",
-              "title": "Ability Name",
-              "description": "Ability description.",
-              "effect": "Ability effect.",
-              "declare": "Ability trigger.",
+              "key": "Admiral_Ability_1",
+              "occurrence": "Your hero Phase",
+              "title": "Always take what you are owed",
+              "description": "Following the decrees of the Code, the Admiral directs their fleet in the pursuit of profit and glory.",
+              "effect": "Pick a friendly Arkanaut Company unit wholly within 12' of this unit to be the target.",
+              "declare": "Add D6 to the target’s control score until the start of your next turn.",
               "usedBy": "",
               "keywords": ["Ability"]
             }
           ],
           "possibleGeneralEnhancements": [
             {
-              "key": "enhancement_key",
-              "occurrence": "Phase or timing",
-              "title": "Enhancement Name",
-              "description": "Enhancement description.",
-              "effect": "Enhancement effect.",
-              "declare": "Enhancement trigger.",
+              "key": "Admiral_enhancement_1",
+              "occurrence": "passive",
+              "title": "Masterwrought Armor",
+              "description": "This Admiral's finely crafted suit of Armor is the acme of the armourer's craft.",
+              "effect": "Your general has a Ward (6)",
+              "declare": "Passive",
               "usedBy": "",
               "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Admiral_enhancement_2",
+              "occurrence": "Once Per Battle",
+              "title": "Masterwrought Armor",
+              "description": "this rare duardin drink is said to be good for whatever ails you",
+              "effect": "Heal (D6) your general",
+              "declare": "Any hero phase",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Admiral_enhancement_3",
+              "occurrence": "Once Per Battle",
+              "title": "There's no reward without risk",
+              "description": "Under the Command of their admiral, the crew close in on their prize without a moments hesitation",
+              "effect": "You can re-roll the charge roll for that charge ability",
+              "declare": "Reaction: You declared a charge ability for a unit wholly within 12' of your general",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Admiral_enhancement_4",
+              "occurrence": "Once Per Battle",
+              "title": "Leave no duardin behind",
+              "description": "With a rousing speech, the admiral rallies his crew and steels their resolve",
+              "effect": "For each 4+, you can return 1 slain model to that unit",
+              "declare": "Pick a friendly Arkanaur Company unit wholly within 12' of your general and roll a dice for each slain model from that unit",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            }
+          ],
+          "isGeneral": true
+        },
+        {
+          "key": "KO_unit_2",
+          "imagePath": "assets/KO/Skywarden.jpg",
+          "title": "Skywardens",
+          "description": "Skywardens are elite formations of Arkanaut warriors whose duty is to safeguard their sky-fleet’s vessels against attack",
+          "keywords": ["Infantry", "Fly", "Reinforcements"],
+          "count": 3,
+          "health": 2,
+          "move": 12.0,
+          "save": 4,
+          "control": 1,
+          "weapons": [
+            {
+              "key": "Skywarden_weapon_1",
+              "title": "Vulcaniser Pistol",
+              "description": " ",
+              "keywords": ["Shoot in combat"],
+              "type": "Ranged",
+              "range": 10,
+              "attacks": 3,
+              "hit": 3,
+              "wound": 3,
+              "rend": 1,
+              "damage": "1",
+              "ability": "Shoot in combat"
+            },
+            {
+              "key": "Skywarden_weapon_2",
+              "title": "Aethermatic Volley Gun",
+              "description": " ",
+              "keywords": [""],
+              "type": "Ranged",
+              "range": 15,
+              "attacks": "2d6",
+              "hit": 4,
+              "wound": 4,
+              "rend": 0,
+              "damage": "1",
+              "ability": " "
+            },
+            {
+              "key": "Skywarden_weapon_3",
+              "title": "Skypike",
+              "description": " ",
+              "keywords": [""],
+              "type": "Melee",
+              "range": 0,
+              "attacks": 2,
+              "hit": 3,
+              "wound": 3,
+              "rend": 1,
+              "damage": "2",
+              "ability": "Crit (Mortal)"
+            },
+            {
+              "key": "Skywarden_weapon_4",
+              "title": "Gun Butt",
+              "description": " ",
+              "keywords": [""],
+              "type": "Melee",
+              "range": 0,
+              "attacks": 1,
+              "hit": 4,
+              "wound": 5,
+              "rend": 0,
+              "damage": "1",
+              "ability": " "
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Skywarden_Ability_1",
+              "occurrence": "End of any turn",
+              "title": "Timed Charges",
+              "description": "Skywardens are practised at striking hard and then retreating quickly amidst timed explosions to cause massive damage.",
+              "effect": "On a 2+, inflict 1 mortal damage on the target, and this unit can immediately use the ‘Retreat’ ability without any mortal damage being inflicted on it.",
+              "declare": "Pick an enemy unit in combat with this unit to be the target, then roll a dice.",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "isGeneral": false
+        },
+        {
+          "key": "KO_unit_3",
+          "imagePath": "assets/KO/Company.jpg",
+          "title": "Arkanaur Company",
+          "description": "The backbone of the Kharadron airfleets are the Arkanaut Companies.",
+          "keywords": ["Infantry", "Reinforcements"],
+          "count": 10,
+          "health": 1,
+          "move": 4.0,
+          "save": 4,
+          "control": 1,
+          "weapons": [
+            {
+              "key": "Company_weapon_1",
+              "title": "privateer Pistol",
+              "description": " ",
+              "keywords": ["Shoot in combat"],
+              "type": "Ranged",
+              "range": 10,
+              "attacks": 2,
+              "hit": 4,
+              "wound": 4,
+              "rend": 0,
+              "damage": "1",
+              "ability": "Shoot in combat"
+            },
+            {
+              "key": "Company_weapon_2",
+              "title": "Aethermatic Volley Gun",
+              "description": " ",
+              "keywords": [""],
+              "type": "Ranged",
+              "range": 15,
+              "attacks": "2d6",
+              "hit": 4,
+              "wound": 4,
+              "rend": 0,
+              "damage": "1",
+              "ability": " "
+            },
+            {
+              "key": "Company_weapon_3",
+              "title": "Light Skyhook",
+              "description": " ",
+              "keywords": [""],
+              "type": "Ranged",
+              "range": 15,
+              "attacks": 1,
+              "hit": 4,
+              "wound": 3,
+              "rend": 2,
+              "damage": "D3",
+              "ability": " "
+            },
+            {
+              "key": "Company_weapon_4",
+              "title": "Arkanaut cutter",
+              "description": " ",
+              "keywords": [""],
+              "type": "Melee",
+              "range": 0,
+              "attacks": 2,
+              "hit": 4,
+              "wound": 4,
+              "rend": 0,
+              "damage": "1",
+              "ability": ""
+            },
+            {
+              "key": "Company_weapon_5",
+              "title": "Gun Butt",
+              "description": " ",
+              "keywords": [""],
+              "type": "Melee",
+              "range": 0,
+              "attacks": 1,
+              "hit": 4,
+              "wound": 5,
+              "rend": 0,
+              "damage": "1",
+              "ability": " "
+            },
+            {
+              "key": "Company_weapon_6",
+              "title": "Skypike",
+              "description": " ",
+              "keywords": [""],
+              "type": "Melee",
+              "range": 0,
+              "attacks": 2,
+              "hit": 3,
+              "wound": 3,
+              "rend": 1,
+              "damage": "2",
+              "ability": "Crit (Mortal)"
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Company_Ability_1",
+              "occurrence": "Passive",
+              "title": "Glory-Seekers",
+              "description": "All of the warriors that make up an Arkanaut Company are eager to win recognition for daring deeds.",
+              "effect": "Add 1 to hit rolls for attacks made by this unit that target a unit contesting an objective.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "isGeneral": false
+        },
+        {
+          "key": "KO_unit_4",
+          "imagePath": "assets/KO/Frigate.jpg",
+          "title": "Arkanaut Frigate",
+          "description": "The unmistakable profile of an Arkanaut Frigate set against the sky is a sight greatly feared by the Kharadron’s enemies, who know all too well the devastating firepower these airships possess and the fighting spirit of the skysailors they carry into battle",
+          "keywords": ["War Machine", "Fly"],
+          "count": 1,
+          "health": 15,
+          "move": 12.0,
+          "save": 3,
+          "control": 5,
+          "weapons": [
+            {
+              "key": "Frigate_weapon_1",
+              "title": "Heavy Skyhook",
+              "description": " ",
+              "keywords": ["Battle Damage"],
+              "type": "Ranged",
+              "range": 24,
+              "attacks": 2,
+              "hit": 4,
+              "wound": 3,
+              "rend": 2,
+              "damage": "d6",
+              "ability": ""
+            },
+            {
+              "key": "Frigate_weapon_2",
+              "title": "Aethershot Carbines",
+              "description": " ",
+              "keywords": ["Shoot in combat"],
+              "type": "Ranged",
+              "range": 12,
+              "attacks": "4",
+              "hit": 3,
+              "wound": 3,
+              "rend": 1,
+              "damage": "2",
+              "ability": "Shoot in combat"
+            },
+            {
+              "key": "Frigate_weapon_3",
+              "title": "Crew's boarding weapons",
+              "description": " ",
+              "keywords": [""],
+              "type": "Melee",
+              "range": 0,
+              "attacks": 8,
+              "hit": 4,
+              "wound": 4,
+              "rend": 0,
+              "damage": "1",
+              "ability": ""
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Frigate_Ability_1",
+              "occurrence": "Passive",
+              "title": "Battle Damage",
+              "description": "",
+              "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its Heavy Skyhook is 1.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            },
+            {
+              "key": "Frigate_Ability_2",
+              "occurrence": "Once per battle, your movement phase",
+              "title": "Bomb Racks",
+              "description": "This skyvessel carries a variety of bombs that can be dropped onto the battlefield below to obliterate ground targets.",
+              "effect": "On a 2+, inflict D3 mortal damage on the target",
+              "declare": "Pick an enemy unit that this unit passed across this phase to be the target, then roll a dice.",
+              "usedBy": "",
+              "keywords": ["Ability"]
             }
           ],
           "isGeneral": false
@@ -63,36 +380,34 @@
       ],
       "battletraits": [
         {
-          "key": "battletrait_key",
-          "occurrence": "Phase or timing",
-          "title": "Battletrait Name",
-          "description": "Battletrait description.",
-          "effect": "Battletrait effect.",
+          "key": "KO_Battletrait",
+          "occurrence": "Reaction: You declared a non-Charge Move ability for an Arkanaut Frigate",
+          "title": "Ply the Skies",
+          "description": "the Kharadron rule the skies of the realms with fleets of fearsome airships crewed by hardened duardin.",
+          "effect": "Pick a friendly Infantry unit that is wholly within the combat range of that Arkanaut Frigate and not in combat to be transported. Remove that Infantry unit from the battlefield. Then, when the Arkanaut Frigate ends its move, set up the Infantry unit on the battlefield again, wholly within the combat range of the Arkanaut Frigate and not in combat. A unit cannot use Charge abilities if it was transported in the same turn",
           "declare": "Battletrait trigger.",
-          "usedBy": "",
-          "battletraitTable": {
-            "Round": ["Ability"],
-            "1": ["Tide 1 Title", "Tide 1 description."],
-            "2": ["Tide 2 Title", "Tide 2 description."]
-          },
-          "runes": [
-            {
-              "name": "Rune Name",
-              "standardEffect": "Standard effect text.",
-              "enhancedEffect": "Enhanced effect text."
-            }
-          ],
+          "usedBy": "The Arkanaut Frigate that is using that Move ability",
           "keywords": ["Battletrait"]
         }
       ],
       "regimentabilities": [
         {
-          "key": "regimentability_key",
-          "occurrence": "When and/or how often",
-          "title": "Regiment Ability Name",
-          "description": "Regiment ability description.",
-          "effect": "Regiment ability effect.",
-          "declare": "Regiment ability trigger.",
+          "key": "KO_regimentability_1",
+          "occurrence": "Once Per Battle, Your Movement Phase",
+          "title": "Assault Boat",
+          "description": "The speed and manoeuvrability of the Arkanaut Frigate allows it to deliver Arkanaut Companies directly into the fray.",
+          "effect": "That unit can still use Charge abilities later in the turn",
+          "declare": "Pick a friendly unit that was transported this turn to use this ability",
+          "usedBy": "",
+          "keywords": ["RegimentAbility"]
+        },
+        {
+          "key": "KO_regimentability_2",
+          "occurrence": "Once Per Battle, Your Movement Phase",
+          "title": "Disengage",
+          "description": "At an officer’s command, the vessel disengages with all guns blazing",
+          "effect": "If that unit uses a Retreat ability this phase, no mortal damage is inflicted on it and can still use shoot abilities later in the turn",
+          "declare": "Pick a friendly Arkanaut Frigate to use this ability",
           "usedBy": "",
           "keywords": ["RegimentAbility"]
         }

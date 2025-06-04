@@ -1,13 +1,20 @@
 {
   "wiki_title": "Wiki", 
 
+  "faction_title": "Fraktionen",
+
+  "units_title": "Einheiten",
+
+  "items_title": "Gegenstände"
+
   "join_title": "Spiel beitreten",
 
   "create_title": "Spiel erstellen",
 
   "game_lobby_title": "Game Lobby",
 
-  "faction_selection_title": "Faction Selection",
+  "faction_selection_title": "Fraktionswahl",
 
-  "who_begins_title": "Who Begins?"
+  "who_begins_title": "WWer startet?"
+
 }
