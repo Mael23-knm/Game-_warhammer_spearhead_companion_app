@@ -77,32 +77,25 @@ Primäre Farben
 
 Background: ![#E8E9F3](https://placehold.co/15x15/E8E9F3/E8E9F3.png)
     
-Text: #230007
+Text: ![#230007](https://placehold.co/15x15/230007/230007.png)
 
 Sekundäre Farben
 
-    Highlight Text: #D2BF55
-    – highlightTextColor1
+Highlight Text: ![#D2BF55](https://placehold.co/15x15/D2BF55/D2BF55.png)
 
-    Highlight Background: #0D00A4
-    – highlightBgColor1
+Highlight Background: ![#0D00A4](https://placehold.co/15x15/0D00A4/0D00A4.png)
 
-    Highlight Border 1: #D2BF55
-    – highlightBorderColor1
+Highlight Border 1: ![#D2BF55](https://placehold.co/15x15/D2BF55/D2BF55.png)
 
-    Highlight Border 2: #0D00A4
-    – highlightBorderColor2
+Highlight Border 2: ![#0D00A4](https://placehold.co/15x15/0D00A4/0D00A4.png)
 
 Tertiärfarben / Ergänzende Farben
 
-    App Background: #95969D
-    – appBgColor1
+App Background: ![#95969D](https://placehold.co/15x15/95969D/95969D.png)
 
-    Dunklerer App Background: #414245 (ARGB: 255, 65, 66, 69)
-    – darkerAppBgColor
+Dunklerer App Background: ![#414245](https://placehold.co/15x15/414245/414245.png)
 
-    Helle Textfarbe auf dunklem Grund: #FFFFFF
-    – darkerAppTextColor
+Helle Textfarbe auf dunklem Grund: ![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png)
 
 ## Logo-Vorschläge
 
