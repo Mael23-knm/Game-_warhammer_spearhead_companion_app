@@ -71,15 +71,15 @@ Inter: https://fonts.google.com/specimen/Inter
 
 Cinzel: https://fonts.google.com/specimen/Cinzel
 
-### Finales Farbeschema
+## Finales Farbeschema
 
-Primäre Farben
+### Primäre Farben
 
 Background: ![#E8E9F3](https://placehold.co/15x15/E8E9F3/E8E9F3.png)
     
 Text: ![#230007](https://placehold.co/15x15/230007/230007.png)
 
-Sekundäre Farben
+### Sekundäre Farben
 
 Highlight Text: ![#D2BF55](https://placehold.co/15x15/D2BF55/D2BF55.png)
 
@@ -89,7 +89,7 @@ Highlight Border 1: ![#D2BF55](https://placehold.co/15x15/D2BF55/D2BF55.png)
 
 Highlight Border 2: ![#0D00A4](https://placehold.co/15x15/0D00A4/0D00A4.png)
 
-Tertiärfarben / Ergänzende Farben
+### Tertiärfarben / Ergänzende Farben
 
 App Background: ![#95969D](https://placehold.co/15x15/95969D/95969D.png)
 
