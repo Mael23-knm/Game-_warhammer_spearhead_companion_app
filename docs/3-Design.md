@@ -75,7 +75,7 @@ Cinzel: https://fonts.google.com/specimen/Cinzel
 
 Primäre Farben
 
-    Background: #E8E9F3
+    Background: ![#E8E9F3]
     – bgColor1
 
     Text: #230007
