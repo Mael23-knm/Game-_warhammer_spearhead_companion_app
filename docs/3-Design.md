@@ -172,3 +172,57 @@ Spielvorbereitung mit Lieblingsfraktion
 
 Komplettes Spiel im vernetzten Modus durchführen
 
+
+1. Gedanken zu den Methoden : 
+
+Die Prototyping-Methoden (Papierprototyp, Figma, Flutter) waren sinnvoll und effektiv, um frühzeitig Feedback zu sammeln und die Benutzerfreundlichkeit zu testen:
+
+- Papierprototyp (Low-Fidelity):
+
+✔ Schnell & kostengünstig – Erlaubte frühe Tests ohne Code.
+
+✔ Direktes Feedback (z. B. unklare Longpress-Funktion, Suchbutton-Problem).
+
+✖ Limitiert für Interaktionen – Manche Funktionen (z. B. dynamische Menüs) waren schwer darstellbar.
+
+- Figma (High-Fidelity Prototyp):
+
+✔ Realistischere UI-Interaktionen (z. B. Phasenwechsel, Fraktionsauswahl).
+
+✔ Visuelles Feedback (Farben, Schriftarten, Layout).
+
+✖ Keine echte Logik – Funktionen wie Armee-Validierung blieben abstrakt.
+
+- Flutter (Finales Design):
+
+✔ Funktionsfähiger Prototyp – Näher am Endprodukt.
+
+✔ Testfälle überprüfbar (z. B. Phasenablauf, Fraktionsfilter).
+
+✖ Mehr Aufwand für Änderungen im Vergleich zu Figma/Papier.
+
+2. Sinnhaftigkeit der Prototypen :
+
+Ja, sie waren sehr hilfreich!
+
+Frühe Usability-Probleme wurden erkannt (z. B. Suchfunktion, Longpress-Unklarheit).
+
+Iterative Verbesserung durch Feedback (z. B. Kontextmenü statt Longpress, bessere Einheiten-Darstellung).
+
+Visuelle Entscheidungen (Farben, Schriftarten, Logo) konnten fundiert getroffen werden.
+
+3. Verwendete Quellen/Hilfsmittel : 
+
+AI-Tools für Logo-Design:2
+
+recraft.ai → Logo-Vorschlag 1
+
+ChatGPT (DALL·E) → Logo-Vorschlag 2
+
+Müssen in lit.bib referenziert werden (z. B. als "Generierte Logos mittels KI-Tool").
+
+- Farb- & Schriftwahl:
+
+Google Fonts (Inter, Cinzel) → Korrekte Links in der Dokumentation angeben.
+
+Farbpaletten-Tools (z. B. Adobe Color) → Falls verwendet, referenzieren.
