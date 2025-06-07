@@ -7,6 +7,8 @@ import 'package:warhammer_spearhead_companion_app/domain/unit.dart';
 import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
 import 'package:warhammer_spearhead_companion_app/ui/create/create_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/ingame/game_lobby_page.dart';
+import 'package:warhammer_spearhead_companion_app/ui/ingame/ingame_faction_page.dart';
+import 'package:warhammer_spearhead_companion_app/ui/ingame/who_begins_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/join/join_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/wiki/item_page.dart';
 import 'package:warhammer_spearhead_companion_app/ui/wiki/unit_page.dart';
@@ -53,6 +55,30 @@ GoRouter createRouter(BuildContext context) {
               return GameLobbyPage(getGSRepo(context));
             },
           ),
+          GoRoute(
+            name: "phaseScreen",
+            path: Routes.phaseScreen,
+            builder: (context, state) {
+              //debugPrint("EXTRA = ${state.extra}");
+              return GameLobbyPage(getGSRepo(context));
+            },
+            ),
+            GoRoute(
+              name: "whoBeginsScreen",
+              path: Routes.whoBegins,
+              builder: (context, state) {
+                //debugPrint("EXTRA = ${state.extra}");
+                return WhoBeginsPage(getGSRepo(context));
+              },
+            ),
+            GoRoute(
+              name: "ingameFactionScreen",
+              path: Routes.ingameFaction,
+              builder: (context, state) {
+                //debugPrint("EXTRA = ${state.extra}");
+                return IngameFactionPage(getGSRepo(context));
+              },
+            ),
         ],
       ),
     ],

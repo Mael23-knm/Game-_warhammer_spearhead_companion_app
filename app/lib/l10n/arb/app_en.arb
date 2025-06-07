@@ -1,6 +1,12 @@
 {
   "wiki_title": "Wiki", 
 
+  "faction_title": "Factions",
+
+  "units_title": "Units",
+
+  "items_title": "Items"
+
   "join_title": "Join game",
 
   "create_title": "Create game",

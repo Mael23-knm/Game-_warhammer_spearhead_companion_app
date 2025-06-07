@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
 
 import '../../utils/localization.dart';
 import '../../routing/routes.dart';
@@ -12,8 +13,8 @@ import '../../domain/gamestate.dart';
 import '../../domain/player.dart';
 
 class WhoBeginsPage extends StatefulWidget {
-  WhoBeginsPage(this.gameState, {super.key});
-  GameState gameState;
+  WhoBeginsPage(this.gameStateRepository, {super.key});
+  GameStateRepository gameStateRepository;
 
   @override
   State<WhoBeginsPage> createState() => _WhoBeginsPageState();
@@ -66,10 +67,10 @@ class _WhoBeginsPageState extends State<WhoBeginsPage> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              buildStyledPlayerSection(context, widget.gameState),
+              buildStyledPlayerSection(context, widget.gameStateRepository.getGameState()),
               const SizedBox(height: 40),
               GestureDetector(
-                onTap: () => _rollDice(widget.gameState),
+                onTap: () => _rollDice(widget.gameStateRepository.getGameState()),
                 child: Column(
                   children: [
                     Image.asset(

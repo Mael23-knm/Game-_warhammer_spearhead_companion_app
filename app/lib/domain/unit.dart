@@ -55,9 +55,11 @@ class Unit extends EntityBase {
       (json['abilities'] as List<dynamic>? ?? [])
           .map((a) => UnitAbility.fromJson(a))
           .toList(),
-      (json['possibleGeneralEnhancements'] as List<dynamic>? ?? [])
-          .map((e) => Enhancement.fromJson(e))
-          .toList(),
+      (json.containsKey('possibleGeneralEnhancements')
+        ? (json['possibleGeneralEnhancements'] as List<dynamic>)
+        : [])
+        .map((e) => Enhancement.fromJson(e))
+        .toList(),
       json['isGeneral'] as bool? ?? false,
     );
   }
