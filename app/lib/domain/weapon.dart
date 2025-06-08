@@ -6,7 +6,7 @@ import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
 class Weapon extends EntityBase {
   final String _type;
   final int _range;
-  final int _attacks;
+  final String _attacks;
   final int _hit;
   final int _wound;
   final int _rend;
@@ -36,7 +36,7 @@ class Weapon extends EntityBase {
       List<String>.from(json['keywords'] ?? []),
       json['type'] as String? ?? '',
       json['range'] as int? ?? 0,
-      json['attacks'] as int? ?? 0,
+      json['attacks'] as String,
       json['hit'] as int? ?? 0,
       json['wound'] as int? ?? 0,
       json['rend'] as int? ?? 0,

@@ -27,7 +27,6 @@ class Faction extends EntityBase {
   @override
   String getImagePath() => _imagePath;
 
-
   List<Unit> getUnits() => _units;
   List<Battletrait> getBattletraits() => _battletraits;
   List<RegimentAbility> getRegimentAbilities() => _regimentabilities;
@@ -57,13 +56,13 @@ class Faction extends EntityBase {
       'key': getKey(),
       'title': getTitle(),
       'description': getDescription(),
+      'keywords': getKeywords(),
       'imagePath': getImagePath(),
       'units': _units.map((u) => u.toJson()).toList(),
       'battletraits': _battletraits.map((b) => b.toJson()).toList(),
       'regimentabilities': _regimentabilities.map((r) => r.toJson()).toList(),
     };
   }
-
 
   @override
   GestureDetector getMenuItem(BuildContext context) {
