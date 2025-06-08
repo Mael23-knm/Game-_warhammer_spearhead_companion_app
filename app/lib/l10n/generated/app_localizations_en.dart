@@ -12,6 +12,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wiki_title => 'Wiki';
 
   @override
+  String get faction_title => 'Factions';
+
+  @override
+  String get units_title => 'Units';
+
+  @override
+  String get items_title => 'Items';
+
+  @override
   String get join_title => 'Join game';
 
   @override

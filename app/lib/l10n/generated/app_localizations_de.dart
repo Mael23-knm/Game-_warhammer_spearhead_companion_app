@@ -12,6 +12,15 @@ class AppLocalizationsDe extends AppLocalizations {
   String get wiki_title => 'Wiki';
 
   @override
+  String get faction_title => 'Fraktionen';
+
+  @override
+  String get units_title => 'Einheiten';
+
+  @override
+  String get items_title => 'Gegenstände';
+
+  @override
   String get join_title => 'Spiel beitreten';
 
   @override
@@ -21,8 +30,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get game_lobby_title => 'Game Lobby';
 
   @override
-  String get faction_selection_title => 'Faction Selection';
+  String get faction_selection_title => 'Fraktionswahl';
 
   @override
-  String get who_begins_title => 'Who Begins?';
+  String get who_begins_title => 'WWer startet?';
 }

@@ -101,6 +101,24 @@ abstract class AppLocalizations {
   /// **'Wiki'**
   String get wiki_title;
 
+  /// No description provided for @faction_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Factions'**
+  String get faction_title;
+
+  /// No description provided for @units_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Units'**
+  String get units_title;
+
+  /// No description provided for @items_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Items'**
+  String get items_title;
+
   /// No description provided for @join_title.
   ///
   /// In en, this message translates to:
