@@ -37,6 +37,9 @@ flutter:
     - logo/
     - assets/test/
     - assets/dice/
+    - assets/Icons/
+    - assets/KO/
+    - data/
 
 # flutter pub run flutter_launcher_icons
 flutter_launcher_icons:
