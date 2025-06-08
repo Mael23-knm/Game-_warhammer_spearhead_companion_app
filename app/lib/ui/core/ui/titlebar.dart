@@ -23,18 +23,27 @@ class Titlebar extends StatelessWidget implements PreferredSizeWidget {
 
   Widget getAppbarWithIcon(BuildContext context) {
     TextTheme textTheme = createTextTheme(context, "Inter", "Cinzel");
+
+    double iconHeight = 32;
+    // calculate padding to include icon height
+    double rightPaddingText = iconHeight + 16;
+
     return AppBar(
       backgroundColor: Theme.of(context).colorScheme.secondary,
-      title: Center(
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.center,
-          children: [
-            getTitleText(context, textTheme),
-            const SizedBox(width: 16),
-            Image.asset(iconPath, height: 32),
-          ],
-        ),
+      title: Stack(
+        alignment: Alignment.center,
+        children: [
+          Center(
+            child: Padding(
+              padding: EdgeInsets.fromLTRB(0, 0, rightPaddingText, 0),
+              child: getTitleText(context, textTheme),
+            ),
+          ),
+          Positioned(
+            right: 0,
+            child: Image.asset(iconPath, height: iconHeight),
+          ),
+        ],
       ),
       titleTextStyle: textTheme.headlineLarge,
     );
@@ -50,9 +59,15 @@ class Titlebar extends StatelessWidget implements PreferredSizeWidget {
   AutoSizeText getTitleText(BuildContext context, TextTheme textTheme) {
     return AutoSizeText(
       title,
+      /*style: TextStyle(
+        backgroundColor: textTheme.headlineLarge?.backgroundColor,
+        color: textTheme.headlineLarge?.color,
+        fontFamily: textTheme.headlineLarge?.fontFamily,
+        fontWeight: textTheme.headlineLarge?.fontWeight,
+      ),*/
       style: textTheme.headlineLarge,
       maxLines: 1,
-      minFontSize: 16,
+      minFontSize: 14,
       overflow: TextOverflow.ellipsis,
       textAlign: TextAlign.center,
       wrapWords: false,
