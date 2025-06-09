@@ -67,10 +67,14 @@ class _WhoBeginsPageState extends State<WhoBeginsPage> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              buildStyledPlayerSection(context, widget.gameStateRepository.getGameState()),
+              buildStyledPlayerSection(
+                context,
+                widget.gameStateRepository.getGameState(),
+              ),
               const SizedBox(height: 40),
               GestureDetector(
-                onTap: () => _rollDice(widget.gameStateRepository.getGameState()),
+                onTap:
+                    () => _rollDice(widget.gameStateRepository.getGameState()),
                 child: Column(
                   children: [
                     Image.asset(
@@ -88,7 +92,11 @@ class _WhoBeginsPageState extends State<WhoBeginsPage> {
               ),
               if (_winner != null) ...[
                 const SizedBox(height: 40),
-                buildWinnerSection(context, _winner!), // Gewinner anzeigen
+                buildWinnerSection(
+                  context,
+                  _winner!,
+                  widget.gameStateRepository,
+                ), // Gewinner anzeigen
               ],
             ],
           ),
@@ -143,31 +151,57 @@ Widget buildStyledPlayerSection(BuildContext context, GameState gameState) {
   );
 }
 
-Widget buildWinnerSection(BuildContext context, Player winner) {
-  return Container(
-    width: MediaQuery.of(context).size.width * 0.8,
-    decoration: BoxDecoration(
-      border: Border.all(color: AppColors.highlightBorderColor2, width: 2.0),
-      borderRadius: BorderRadius.circular(12),
-    ),
+GestureDetector getRoutingBtn(BuildContext context, String gameId) {
+  // TODO change to always route to phaseScreen when finished
+  bool phasePageReady = true;
+  String routeName = (phasePageReady) ? "phaseScreen" : "ingameFactionScreen";
+
+  return GestureDetector(
+    onTap: () {
+      GoRouter.of(
+        context,
+      ).pushNamed(routeName, pathParameters: {'gameId': gameId});
+    },
     child: Card(
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-      elevation: 4,
-      color: AppColors.bgColor1,
       child: Padding(
-        padding: const EdgeInsets.all(16.0),
-        child: ListTile(
-          contentPadding: EdgeInsets.zero,
-          leading: const Icon(
-            Icons.emoji_events,
-            color: AppColors.highlightBgColor1,
-          ), // Gewinner-Icon
-          title: Text(
-            " ${winner.getUsername()} beginnt!",
-            style: const TextStyle(color: AppColors.textColor1),
+        padding: EdgeInsets.all(10),
+        child: Text(context.loc.start_game),
+      ),
+    ),
+  );
+}
+
+Widget buildWinnerSection(
+  BuildContext context,
+  Player winner,
+  GameStateRepository gsRepo,
+) {
+  return Card(
+    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+    elevation: 4,
+    color: AppColors.bgColor1,
+    child: Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      crossAxisAlignment: CrossAxisAlignment.center,
+      children: [
+        Center(
+          child: Padding(
+            padding: const EdgeInsets.all(16.0),
+            child: ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(
+                Icons.emoji_events,
+                color: AppColors.highlightBgColor1,
+              ), // Gewinner-Icon
+              title: Text(
+                " ${winner.getUsername()} beginnt!",
+                style: const TextStyle(color: AppColors.textColor1),
+              ),
+            ),
           ),
         ),
-      ),
+        getRoutingBtn(context, gsRepo.getGameState().getGameId()),
+      ],
     ),
   );
 }
