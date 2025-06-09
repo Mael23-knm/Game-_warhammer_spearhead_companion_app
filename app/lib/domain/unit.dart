@@ -56,10 +56,10 @@ class Unit extends EntityBase {
           .map((a) => UnitAbility.fromJson(a))
           .toList(),
       (json.containsKey('possibleGeneralEnhancements')
-        ? (json['possibleGeneralEnhancements'] as List<dynamic>)
-        : [])
-        .map((e) => Enhancement.fromJson(e))
-        .toList(),
+              ? (json['possibleGeneralEnhancements'] as List<dynamic>)
+              : [])
+          .map((e) => Enhancement.fromJson(e))
+          .toList(),
       json['isGeneral'] as bool? ?? false,
     );
   }
@@ -251,7 +251,17 @@ class Unit extends EntityBase {
           child: Column(
             //crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Image.asset(getImagePath(), fit: BoxFit.scaleDown),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(10),
+                child: Image.asset(
+                  getImagePath(),
+                  fit: BoxFit.scaleDown,
+                  errorBuilder:
+                      (context, error, stackTrace) =>
+                          const Icon(Icons.broken_image),
+                ),
+              ),
+
               getKeywordsContainer(context, isFooterContainer: false),
             ],
           ),

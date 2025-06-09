@@ -41,7 +41,16 @@ class Titlebar extends StatelessWidget implements PreferredSizeWidget {
           ),
           Positioned(
             right: 0,
-            child: Image.asset(iconPath, height: iconHeight),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(5),
+              child: Image.asset(
+                iconPath,
+                height: iconHeight,
+                errorBuilder:
+                    (context, error, stackTrace) =>
+                        const Icon(Icons.broken_image),
+              ),
+            ),
           ),
         ],
       ),

@@ -14,15 +14,15 @@ class CustomCard extends StatelessWidget {
             ? Colors.transparent
             : AppColors.highlightBorderColor1;
     double borderWidth = (zIndex % 2 == 0) ? 0 : 3;
-    double elevation = (zIndex % 2 == 0) ? 3 : 0;
+    double elevation = (zIndex % 2 == 0) ? 5 : 3;
     double padding = (zIndex % 2 == 0) ? 0 : 5;
 
     return Card(
-      shape: RoundedRectangleBorder(
+      /*shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16.0),
         side: BorderSide(color: borderColor, width: borderWidth),
-      ),
-      borderOnForeground: true,
+      ),*/
+      // borderOnForeground: true,
       surfaceTintColor:
           Theme.of(context).textTheme.headlineLarge?.backgroundColor ??
           Colors.transparent,

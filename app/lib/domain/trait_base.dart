@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
 
 abstract class TraitBase extends EntityBase {
   final String _occurrence;
@@ -45,7 +46,16 @@ abstract class TraitBase extends EntityBase {
         color: AppColors.darkerAppBgColor,
         //border: Border.all(color: AppColors.appBorderColor, width: 2),
       ),
-      child: Text(_occurrence, style: getOccurrenceTextStyle(context)),
+
+      child: Padding(
+        padding: EdgeInsets.symmetric(vertical: 0, horizontal: 10),
+        child: ExpandableText(
+          text: getOccurrence(),
+          style: getOccurrenceTextStyle(context),
+          maxLines: 1,
+          textAlign: TextAlign.center,
+        ),
+      ),
     );
   }
 

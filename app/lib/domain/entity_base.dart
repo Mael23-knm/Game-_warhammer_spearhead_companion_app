@@ -23,7 +23,7 @@ abstract class EntityBase {
     throw UnimplementedError("EntityBase.fromJson is not implemented");
   }
 
-  Widget getPage(BuildContext context, {int zIndex = 0 }) {
+  Widget getPage(BuildContext context, {int zIndex = 0}) {
     throw UnimplementedError("getPage is not implemented");
   }
 
@@ -55,11 +55,14 @@ abstract class EntityBase {
       mainAxisAlignment: MainAxisAlignment.center,
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        Image.asset(
-          getImagePath(),
-          fit: BoxFit.scaleDown,
-          errorBuilder:
-              (context, error, stackTrace) => const Icon(Icons.broken_image),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(10),
+          child: Image.asset(
+            getImagePath(),
+            fit: BoxFit.scaleDown,
+            errorBuilder:
+                (context, error, stackTrace) => const Icon(Icons.broken_image),
+          ),
         ),
 
         AutoSizeText(
@@ -162,13 +165,15 @@ abstract class EntityBase {
     BoxDecoration decoration =
         isFooterContainer
             ? BoxDecoration(
-              color: AppColors.darkerAppBgColor,
+              //color: AppColors.darkerAppBgColor,
               borderRadius: BorderRadius.only(
                 bottomLeft: Radius.circular(12),
                 bottomRight: Radius.circular(12),
               ),
             )
-            : BoxDecoration(color: AppColors.darkerAppBgColor);
+            : BoxDecoration(
+              //color: AppColors.darkerAppBgColor
+            );
 
     Widget keywordsWidget = getTraitPropertyRichText(
       context,
@@ -176,15 +181,15 @@ abstract class EntityBase {
       getKeywords().join(', '),
       style: Theme.of(
         context,
-      ).textTheme.bodySmall?.copyWith(color: AppColors.darkerAppTextColor),
+      ).textTheme.bodySmall?.copyWith(color: AppColors.textColor1),
     );
 
     return Container(
       alignment: Alignment.center,
       //padding: const EdgeInsets.fromLTRB(, top, right, bottom),
       decoration: decoration,
-      margin: const EdgeInsets.fromLTRB(5, 0, 5, 5),
 
+      //margin: const EdgeInsets.fromLTRB(5, 0, 5, 5),
       child: keywordsWidget,
     );
   }
