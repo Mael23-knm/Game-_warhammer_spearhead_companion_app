@@ -169,7 +169,7 @@ abstract class EntityBase {
     BoxDecoration decoration =
         isFooterContainer
             ? BoxDecoration(
-              //color: AppColors.darkerAppBgColor,
+              color: AppColors.darkerAppBgColor,
               borderRadius: BorderRadius.only(
                 bottomLeft: Radius.circular(12),
                 bottomRight: Radius.circular(12),
@@ -178,14 +178,20 @@ abstract class EntityBase {
             : BoxDecoration(
               //color: AppColors.darkerAppBgColor
             );
+    TextStyle? style =
+        isFooterContainer
+            ? Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: AppColors.darkerAppTextColor)
+            : Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: AppColors.textColor1);
 
     Widget keywordsWidget = getTraitPropertyRichText(
       context,
       "Keywords",
       getKeywords().join(', '),
-      style: Theme.of(
-        context,
-      ).textTheme.bodySmall?.copyWith(color: AppColors.textColor1),
+      style: style,
     );
 
     return Container(
