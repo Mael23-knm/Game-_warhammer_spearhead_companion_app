@@ -148,6 +148,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Who Begins?'**
   String get who_begins_title;
+
+  /// No description provided for @start_game.
+  ///
+  /// In en, this message translates to:
+  /// **'Start game'**
+  String get start_game;
+
+  /// No description provided for @phasePageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Game Phases'**
+  String get phasePageTitle;
+
+  /// No description provided for @startOfTurn.
+  ///
+  /// In en, this message translates to:
+  /// **'Start of Turn'**
+  String get startOfTurn;
+
+  /// No description provided for @heroPhase.
+  ///
+  /// In en, this message translates to:
+  /// **'Hero Phase'**
+  String get heroPhase;
+
+  /// No description provided for @movementPhase.
+  ///
+  /// In en, this message translates to:
+  /// **'Movement Phase'**
+  String get movementPhase;
+
+  /// No description provided for @shootingPhase.
+  ///
+  /// In en, this message translates to:
+  /// **'Shooting Phase'**
+  String get shootingPhase;
+
+  /// No description provided for @chargePhase.
+  ///
+  /// In en, this message translates to:
+  /// **'Charge Phase'**
+  String get chargePhase;
+
+  /// No description provided for @combatPhase.
+  ///
+  /// In en, this message translates to:
+  /// **'Combat Phase'**
+  String get combatPhase;
+
+  /// No description provided for @endOfTurn.
+  ///
+  /// In en, this message translates to:
+  /// **'End of Turn'**
+  String get endOfTurn;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

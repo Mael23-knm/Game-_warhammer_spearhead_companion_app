@@ -15,6 +15,16 @@
 
   "faction_selection_title": "Fraktionswahl",
 
-  "who_begins_title": "WWer startet?"
+  "who_begins_title": "WWer startet?",
+
+  "start_game": "Starte Spiel",
+  "phasePageTitle": "Spielphasen",
+  "startOfTurn": "Zugbeginn",
+  "heroPhase": "Heldenphase",
+  "movementPhase": "Bewegungsphase",
+  "shootingPhase": "Schussphase",
+  "chargePhase": "Angriffsphase",
+  "combatPhase": "Nahkampfphase",
+  "endOfTurn": "Zugende"
 
 }

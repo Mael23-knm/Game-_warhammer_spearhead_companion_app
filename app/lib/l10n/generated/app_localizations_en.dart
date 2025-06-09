@@ -34,4 +34,31 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get who_begins_title => 'Who Begins?';
+
+  @override
+  String get start_game => 'Start game';
+
+  @override
+  String get phasePageTitle => 'Game Phases';
+
+  @override
+  String get startOfTurn => 'Start of Turn';
+
+  @override
+  String get heroPhase => 'Hero Phase';
+
+  @override
+  String get movementPhase => 'Movement Phase';
+
+  @override
+  String get shootingPhase => 'Shooting Phase';
+
+  @override
+  String get chargePhase => 'Charge Phase';
+
+  @override
+  String get combatPhase => 'Combat Phase';
+
+  @override
+  String get endOfTurn => 'End of Turn';
 }

@@ -15,5 +15,16 @@
 
   "faction_selection_title": "Faction Selection",
 
-  "who_begins_title": "Who Begins?"
+  "who_begins_title": "Who Begins?",
+
+  "start_game": "Start game",
+  "phasePageTitle": "Game Phases",
+  "startOfTurn": "Start of Turn",
+  "heroPhase": "Hero Phase",
+  "movementPhase": "Movement Phase",
+  "shootingPhase": "Shooting Phase",
+  "chargePhase": "Charge Phase",
+  "combatPhase": "Combat Phase",
+  "endOfTurn": "End of Turn"
+
 }
