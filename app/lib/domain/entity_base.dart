@@ -5,7 +5,7 @@ import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 
 abstract class EntityBase {
   final String _key;
-  final String _title;
+  String _title;
   final String _description;
   final List<String> _keywords;
 
@@ -16,6 +16,10 @@ abstract class EntityBase {
   String getDescription() => _description;
 
   List<String> getKeywords() => _keywords;
+
+  void setTitle(String newTitle) {
+    _title = newTitle;
+  }
 
   Map<String, dynamic> toJson();
 

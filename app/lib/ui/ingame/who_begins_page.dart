@@ -153,7 +153,7 @@ Widget buildStyledPlayerSection(BuildContext context, GameState gameState) {
 
 GestureDetector getRoutingBtn(BuildContext context, String gameId) {
   // TODO change to always route to phaseScreen when finished
-  bool phasePageReady = true;
+  bool phasePageReady = false;
   String routeName = (phasePageReady) ? "phaseScreen" : "ingameFactionScreen";
 
   return GestureDetector(
