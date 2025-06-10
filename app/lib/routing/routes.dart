@@ -21,6 +21,8 @@ abstract class Routes {
   static String phaseScreenPath(String gameId) => '/phasescreen/$gameId';
   static const String ingameFaction = '/ingamefaction/:gameId';
   static String ingameFactionPath(String gameId) => '/ingamefaction/$gameId';
+  static const String ingameFactionOpponent = '/ingamefaction/:gameId';
+  static String ingameFactionOpponentPath(String gameId) => '/ingamefaction/$gameId';
 
   // Product details route is nested under products
   //static const String productDetails = '/:id'; // works with /:id and with :id

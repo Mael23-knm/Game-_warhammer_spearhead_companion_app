@@ -80,6 +80,14 @@ GoRouter createRouter(BuildContext context) {
               return IngameFactionPage(getGSRepo(context));
             },
           ),
+          GoRoute(
+            name: "ingameOpponentFactionScreen",
+            path: Routes.ingameFactionOpponent,
+            builder: (context, state) {
+              //debugPrint("EXTRA = ${state.extra}");
+              return IngameFactionPage(getGSRepo(context), opponentview: true);
+            },
+          ),
         ],
       ),
     ],
@@ -100,6 +108,7 @@ final _bottomNavBranches = [
     navigatorKey: _wikiNavigatorKey,
     routes: [
       GoRoute(
+        name: "wiki",
         path: Routes.wiki,
         builder: (context, state) => WikiPage(),
         routes: [

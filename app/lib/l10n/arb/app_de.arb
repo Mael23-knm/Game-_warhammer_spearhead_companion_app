@@ -25,6 +25,9 @@
   "shootingPhase": "Schussphase",
   "chargePhase": "Angriffsphase",
   "combatPhase": "Nahkampfphase",
-  "endOfTurn": "Zugende"
+  "endOfTurn": "Zugende",
+  "leave_game": "Spiel verlassen",
+  "opponent_info": "Gegnerinfo",
+  "next_phase": "Nächste Phase"
 
 }
