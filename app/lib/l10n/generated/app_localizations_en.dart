@@ -61,4 +61,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get endOfTurn => 'End of Turn';
+
+  @override
+  String get leave_game => 'Leave Game';
+
+  @override
+  String get opponent_info => 'Opponent info';
+
+  @override
+  String get next_phase => 'Next phase';
 }

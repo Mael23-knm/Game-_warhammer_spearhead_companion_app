@@ -202,6 +202,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'End of Turn'**
   String get endOfTurn;
+
+  /// No description provided for @leave_game.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave Game'**
+  String get leave_game;
+
+  /// No description provided for @opponent_info.
+  ///
+  /// In en, this message translates to:
+  /// **'Opponent info'**
+  String get opponent_info;
+
+  /// No description provided for @next_phase.
+  ///
+  /// In en, this message translates to:
+  /// **'Next phase'**
+  String get next_phase;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
