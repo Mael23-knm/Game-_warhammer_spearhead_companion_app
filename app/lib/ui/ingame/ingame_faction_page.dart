@@ -8,6 +8,7 @@ import 'package:warhammer_spearhead_companion_app/domain/ingamefaction.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/ingamebottomnav.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/ingamebottomnav.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/titlebar.dart';
 
 import '../../utils/localization.dart';
@@ -19,6 +20,7 @@ class IngameFactionPage extends StatelessWidget {
     super.key,
     this.opponentview = false,
   });
+
 
   GameStateRepository gameStateRepository;
   int zIndex = 0;
