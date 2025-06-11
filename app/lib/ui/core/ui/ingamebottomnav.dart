@@ -24,7 +24,7 @@ class IngameButtomNav extends StatelessWidget {
     }
     onLeaveGame() {
       // TODO add user input to leave
-      GoRouter.of(context).pushNamed(
+      GoRouter.of(context).goNamed(
       "wiki",
       pathParameters: {},);
     }
