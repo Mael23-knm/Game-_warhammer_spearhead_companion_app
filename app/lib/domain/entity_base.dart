@@ -5,7 +5,7 @@ import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 
 abstract class EntityBase {
   final String _key;
-  final String _title;
+  String _title;
   final String _description;
   final List<String> _keywords;
 
@@ -16,6 +16,10 @@ abstract class EntityBase {
   String getDescription() => _description;
 
   List<String> getKeywords() => _keywords;
+
+  void setTitle(String newTitle) {
+    _title = newTitle;
+  }
 
   Map<String, dynamic> toJson();
 
@@ -165,7 +169,7 @@ abstract class EntityBase {
     BoxDecoration decoration =
         isFooterContainer
             ? BoxDecoration(
-              //color: AppColors.darkerAppBgColor,
+              color: AppColors.darkerAppBgColor,
               borderRadius: BorderRadius.only(
                 bottomLeft: Radius.circular(12),
                 bottomRight: Radius.circular(12),
@@ -174,14 +178,20 @@ abstract class EntityBase {
             : BoxDecoration(
               //color: AppColors.darkerAppBgColor
             );
+    TextStyle? style =
+        isFooterContainer
+            ? Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: AppColors.darkerAppTextColor)
+            : Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: AppColors.textColor1);
 
     Widget keywordsWidget = getTraitPropertyRichText(
       context,
       "Keywords",
       getKeywords().join(', '),
-      style: Theme.of(
-        context,
-      ).textTheme.bodySmall?.copyWith(color: AppColors.textColor1),
+      style: style,
     );
 
     return Container(
