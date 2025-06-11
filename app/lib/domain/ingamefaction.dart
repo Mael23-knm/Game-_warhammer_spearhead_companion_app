@@ -35,13 +35,20 @@ class IngameFaction extends EntityBase {
   // => Unit 1.1, Unit 1.2, Unit 1.3
   // so the player can e.g. distribute damage
   static List<IngameUnit> _buildIngameUnits(Faction faction) {
-    return faction
-        .getUnits()
-        .expand(
-          (unit) =>
-              List.generate(unit.getCount(), (_) => IngameUnit.fromUnit(unit)),
-        )
-        .toList();
+    List<IngameUnit> ingameUnits = [];
+
+    for (Unit unit in faction.getUnits()) {
+      for (int i = 0; i < unit.getCount(); i++) {
+        IngameUnit ingameUnit = IngameUnit.fromUnit(unit);
+        ingameUnit.setTitle(
+          (unit.getCount() == 1)
+              ? unit.getTitle()
+              : '${unit.getTitle()} ${i + 1}',
+        );
+        ingameUnits.add(ingameUnit);
+      }
+    }
+    return ingameUnits;
   }
 
   IngameFaction(

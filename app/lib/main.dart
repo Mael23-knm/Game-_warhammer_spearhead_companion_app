@@ -24,6 +24,7 @@ void main() async {
   // if(kDebugMode){
   bool debug = false;
 
+  // TODO make more elegant
   if (debug) {
     // load from dart file with gibberish data
     factionRepository = FactionRepository(initialFactions: wikiTestData);

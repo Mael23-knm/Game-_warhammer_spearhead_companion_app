@@ -25,6 +25,10 @@
   "shootingPhase": "Shooting Phase",
   "chargePhase": "Charge Phase",
   "combatPhase": "Combat Phase",
-  "endOfTurn": "End of Turn"
+  "endOfTurn": "End of Turn",
+
+  "leave_game": "Leave Game",
+  "opponent_info": "Opponent info",
+  "next_phase": "Next phase"
 
 }

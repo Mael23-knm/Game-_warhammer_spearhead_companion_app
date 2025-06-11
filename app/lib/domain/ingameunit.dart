@@ -164,7 +164,19 @@ class IngameUnit extends EntityBase {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            
+            RichText(
+              text: TextSpan(
+                style: Theme.of(context).textTheme.bodySmall,
+                children: [
+                  WidgetSpan(
+                    child: Icon(
+                      Icons.groups,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                  ),
+                ],
+              ),
+            ),
             RichText(
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
@@ -254,7 +266,17 @@ class IngameUnit extends EntityBase {
           child: Column(
             //crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Image.asset(getImagePath(), fit: BoxFit.scaleDown),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(10),
+                child: Image.asset(
+                  getImagePath(),
+                  fit: BoxFit.scaleDown,
+                  errorBuilder:
+                      (context, error, stackTrace) =>
+                          const Icon(Icons.broken_image),
+                ),
+              ),
+
               getKeywordsContainer(context, isFooterContainer: false),
             ],
           ),
@@ -262,5 +284,4 @@ class IngameUnit extends EntityBase {
       ],
     );
   }
-
 }
