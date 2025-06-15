@@ -8,8 +8,11 @@ abstract class EntityBase {
   String _title;
   final String _description;
   final List<String> _keywords;
+  Map<dynamic, dynamic> getPageArgs = const {};
 
-  EntityBase(this._key, this._title, this._description, this._keywords);
+  EntityBase(this._key, this._title, this._description, this._keywords, {
+    this.getPageArgs = const {},
+  }) ;
 
   String getKey() => _key;
   String getTitle() => _title;

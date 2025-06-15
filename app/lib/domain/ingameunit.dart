@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
+import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
+import 'package:warhammer_spearhead_companion_app/data/localplayerprovider.dart';
 import 'package:warhammer_spearhead_companion_app/domain/enhancement.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
+import 'package:warhammer_spearhead_companion_app/domain/player.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unit.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unitability.dart';
 import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
@@ -116,8 +120,22 @@ class IngameUnit extends EntityBase {
       _possibleGeneralEnhancements;
   bool isGeneral() => _isGeneral;
 
+
+  void decreaseHealth(int amount) {
+    _health = (_health - amount).clamp(0, _baseUnit.getHealth());
+  }
+  void increaseHealth(int amount) {
+    _health = (_health + amount).clamp(0, _baseUnit.getHealth());
+  }
+  void decreaseMove(double amount) {
+    _move = (_move - amount).clamp(0, _baseUnit.getMove());
+  }
+  void increaseMove(double amount) {
+    _move = (_move + amount).clamp(0, _baseUnit.getMove());
+  }
+
   @override
-  Widget getPage(BuildContext context, {int zIndex = 1}) {
+  Widget getPage(BuildContext context, {int zIndex = 1, bool opponentView = false}) {
     List<Widget> widgetList = [];
 
     if (zIndex > 0) {
@@ -154,7 +172,14 @@ class IngameUnit extends EntityBase {
     return CustomCard(widgetList: widgetList, zIndex: zIndex);
   }
 
-  Card getStatCard(BuildContext context) {
+  Card getStatCard(BuildContext context, {bool opponentView = false}) {
+    Player? localPlayer = Provider.of<LocalPlayerProvider>(context).localPlayer;
+    GameStateRepository gsRepo = Provider.of<GameStateRepository>(context);
+
+
+
+    VoidCallback onHealthMinus;
+
     return Card(
       elevation: 0,
       color: Colors.transparent,
@@ -164,49 +189,54 @@ class IngameUnit extends EntityBase {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            RichText(
-              text: TextSpan(
-                style: Theme.of(context).textTheme.bodySmall,
-                children: [
-                  WidgetSpan(
-                    child: Icon(
-                      Icons.groups,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            RichText(
-              text: TextSpan(
-                style: Theme.of(context).textTheme.bodySmall,
-                children: [
-                  WidgetSpan(
-                    child: Icon(
-                      Icons.favorite,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                  ),
-                  TextSpan(text: " "),
-                  TextSpan(text: "Health: $_health"),
-                ],
-              ),
-            ),
-            RichText(
-              text: TextSpan(
-                style: Theme.of(context).textTheme.bodySmall,
-                children: [
-                  WidgetSpan(
-                    child: Icon(
-                      Icons.directions_run,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                  ),
-                  TextSpan(text: " "),
-                  TextSpan(text: "Move: ${_move.toStringAsFixed(1)}\""),
-                ],
-              ),
-            ),
+            
+            Row(
+            mainAxisAlignment: MainAxisAlignment.start,
+            children: [
+              Icon(Icons.favorite, color: Theme.of(context).colorScheme.onPrimary),
+              const SizedBox(width: 4),
+              Text("Health: $_health", style: Theme.of(context).textTheme.bodySmall),
+              const SizedBox(width: 8),
+              if (!opponentView) ...[
+                IconButton(
+                  icon: const Icon(Icons.remove),
+                  iconSize: 16,
+                  padding: EdgeInsets.zero,
+                  onPressed: () => gsRepo.decreaseHealth(localPlayer!, getKey()),
+                ),
+                IconButton(
+                  icon: const Icon(Icons.add),
+                  iconSize: 16,
+                  padding: EdgeInsets.zero,
+                  onPressed: () => gsRepo.increaseHealth(localPlayer!, getKey()),
+                ),
+              ],
+            ],
+          ),
+
+
+            Row(
+            children: [
+              Icon(Icons.directions_run, color: Theme.of(context).colorScheme.onPrimary),
+              const SizedBox(width: 4),
+              Text("Move: ${_move.toStringAsFixed(1)}\"", style: Theme.of(context).textTheme.bodySmall),
+              const SizedBox(width: 8),
+              if (!opponentView) ...[
+                IconButton(
+                  icon: const Icon(Icons.remove),
+                  iconSize: 16,
+                  padding: EdgeInsets.zero,
+                  onPressed: () => gsRepo.decreaseMovement(localPlayer!, getKey()),
+                ),
+                IconButton(
+                  icon: const Icon(Icons.add),
+                  iconSize: 16,
+                  padding: EdgeInsets.zero,
+                  onPressed: () => gsRepo.increaseMovement(localPlayer!, getKey()),
+                ),
+              ],
+            ],
+          ),
             RichText(
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
