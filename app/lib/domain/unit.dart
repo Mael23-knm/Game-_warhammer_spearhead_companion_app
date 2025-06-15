@@ -64,6 +64,8 @@ class Unit extends EntityBase {
     );
   }
 
+  get name => null;
+
   @override
   Map<String, dynamic> toJson() {
     return {
