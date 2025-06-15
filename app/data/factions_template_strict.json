@@ -492,7 +492,7 @@
               "effect": "Your general has strike-first this phase, but all attacks made by them this phase must target that enemy hero",
               "declare": "Pick enemy Hero in combat with your general.",
               "keywords": ["Enhancement"]
-            }
+            },
             {
               "key": "Unholy Flames",
               "occurrence": "Your Hero Phase",
@@ -501,7 +501,7 @@
               "effect": "On a 4+, add 1 to the Rend characteristic of that units melee weapons until the start of your next turn",
               "declare": "Pick a visible friendly unit wholly within 16' of your general, then make a chanting roll of D6.",
               "keywords": ["Enhancement"]
-            },
+            }
           ],
           "isGeneral": true
         },
