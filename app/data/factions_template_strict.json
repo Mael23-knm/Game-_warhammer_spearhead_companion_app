@@ -435,6 +435,8 @@
             {
               "key": "Slaughterpriest_weapon",
               "title": "Hackblade and Wrath-hammer",
+              "description": " ",
+              "keywords": [" "],
               "type": "Melee",
               "range": 0,
               "attacks": "4",
@@ -447,59 +449,65 @@
           ],
           "abilities": [
             {
-              "key": "blood_boil",
+              "key": "Slaughterpriest_Ability_1",
               "occurrence": "Your Hero Phase",
               "title": "Blood Boil",
               "description": "Spitting ritualistic words of wrath into the air, the Slaughterpriest turns the blood coursing through the veins of the enemy red-hot, burning them from the inside out.",
               "effect": "On a 4+, inflict D3 mortal damage on the target",
               "declare": "Pick a visible enemy within 16' to be the taget, then make a chanting roll of D6",
+              "usedBy": "",
               "keywords": ["Ability"]
             },
             {
-              "key": "blood_sacrifice",
+              "key": "Slaughterpriest_Ability_2",
               "occurrence": "Your Hero Phase",
               "title": "Blood Sacrifice",
               "description": "The Slaughterpriest answers their god’s call for blood by sacrificing one of their own.",
               "effect": "On a 2+, inflict D3 mortal damage on the target and you gain 1 blood tithe point.",
               "declare": "Pick a friendly unit within this unit's combat range to be the target.",
+              "usedBy": "",
               "keywords": ["Ability"]
             }
           ],
           "possibleGeneralEnhancements": [
             {
-              "key": "Resanguination",
+              "key": "Slaughterpriest_Enhancement_1",
               "occurrence": "Your Hero Phase",
               "title": "Resanguination",
               "description": "The Slaughterpriest calls upon Khorne’s favour to sear the wounds of an ally so that they can continue to shed the blood of the enemy.",
               "effect": "On a 3+, Heal (D3) that unit",
               "declare": "Pick a visible friendly unit wholly within 16' of your general, then make a chanting roll of D6.",
+              "usedBy": "",
               "keywords": ["Enhancement"]
             },
             {
-              "key": "crimson_plate",
+              "key": "Slaughterpriest_Enhancement_2",
               "occurrence": "Passive",
               "title": "The Crimson Plate",
               "description": "This Ancient armor bestows Khorne's protection upon its wearer, provided it is burnished daily with the blood of champions",
               "effect": "Your general has Ward (5+).",
               "declare": "Passive",
+              "usedBy": "",
               "keywords": ["Enhancement"]
             },
             {
-              "key": "headhunter",
+              "key": "Slaughterpriest_Enhancement_3",
               "occurrence": "Any Combat Phase",
               "title": "Headhunter",
               "description": "Even Khorne's priests will seek out the worthiest of foes against which to test their martial prowess",
               "effect": "Your general has strike-first this phase, but all attacks made by them this phase must target that enemy hero",
               "declare": "Pick enemy Hero in combat with your general.",
+              "usedBy": "",
               "keywords": ["Enhancement"]
             },
             {
-              "key": "Unholy Flames",
+              "key": "Slaughterpriest_Enhancement_4",
               "occurrence": "Your Hero Phase",
               "title": "Unholy Flames",
               "description": "The Priest imbues the blades of their allies with daemonic fire, so that they may claim skulls with horrific ease",
               "effect": "On a 4+, add 1 to the Rend characteristic of that units melee weapons until the start of your next turn",
               "declare": "Pick a visible friendly unit wholly within 16' of your general, then make a chanting roll of D6.",
+              "usedBy": "",
               "keywords": ["Enhancement"]
             }
           ],
@@ -520,6 +528,8 @@
             {
               "key": "bloodglaive",
               "title": "Bloodglaive",
+              "description": " ",
+              "keywords": [" "],
               "type": "Melee",
               "range": 0,
               "attacks": "3",
@@ -532,6 +542,8 @@
             {
               "key": "brazen_hooves",
               "title": "Juggernaut's Brazen Hooves",
+              "description": " ",
+              "keywords": [" "],
               "type": "Melee",
               "range": 0,
               "attacks": "2",
@@ -544,12 +556,13 @@
           ],
           "abilities": [
             {
-              "key": "brass_stampede",
+              "key": "skullcrusher_ability",
               "occurrence": "Your Charge Phase",
               "title": "Brass Stampede",
               "description": "Nothing can stop the thunderous onset of Khorne’s Juggernauts once they have scented the blood of the foe.",
               "effect": "On a 2+, inflict 1 mortal damage on the target.",
               "declare": "If this unit charged this phase, pick an enemy unit within 1' of it to be the target, then roll a dice",
+              "usedBy": "",
               "keywords": ["Ability"]
             }
           ],
@@ -570,6 +583,8 @@
             {
               "key": "goreaxe",
               "title": "Goreaxe and Gorefist",
+              "description": " ",
+              "keywords": [" "],
               "type": "Melee",
               "range": 0,
               "attacks": "3",
@@ -582,12 +597,13 @@
           ],
           "abilities": [
             {
-              "key": "no_respite",
+              "key": "Warrior_ability",
               "occurrence": "Passive",
               "title": "No Respite",
               "description": "Dying as they lived, Blood Warriors devote even their final moments to killing",
               "effect": "Each time a model in this unit is slain, you can pick an enemy unit in combat with this unit and roll a dice. On a 4+, inflict 1 mortal damage on that enemy unit.",
               "declare": "Whenever a model is slain.",
+              "usedBy": "",
               "keywords": ["Ability"]
             }
           ],
@@ -606,8 +622,10 @@
           "control": 1,
           "weapons": [
             {
-              "key": "reaver_blades",
+              "key": "reaver_ability",
               "title": "Reaver Blades",
+              "description": " ",
+              "keywords": [" "],
               "type": "Melee",
               "range": 0,
               "attacks": "2",
@@ -620,12 +638,13 @@
           ],
           "abilities": [
             {
-              "key": "frenzied_devotion",
+              "key": "reaver_ability_2",
               "occurrence": "End of Any Turn",
               "title": "Frenzied Devotion",
               "description": "When fighting in the presence of their leaders, these warriors fight until the bitter end.",
               "effect": "If this unit is within 8' of your general, you can return D3 slain models to this unit.",
               "declare": "Check proximity at end of any turn.",
+              "usedBy": "",
               "keywords": ["Ability"]
             }
           ],
@@ -634,7 +653,7 @@
       ],
       "battletraits": [
         {
-          "key": "blood_tithe",
+          "key": "Khorne_battletrait_1",
           "occurrence": "Passive",
           "title": "The Blood Tithe",
           "description": "Khorne’s warriors receive divine rewards when blood is shed; whether the sacrifice is theirs or that of their foes matters not.",
@@ -644,7 +663,7 @@
           "keywords": ["Battletrait"]
         },
         {
-          "key": "murderlust",
+          "key": "Khorne_battletrait_2",
           "occurrence": "Once Per Turn, Any Hero Phase",
           "title": "Murderlust",
           "description": "All servants of Khorne feel the urge to kill, but when prey is near, the impulse becomes all-consuming.",
@@ -654,7 +673,7 @@
           "keywords": ["RegimentAbility"]
         },
         {
-          "key": "heads_must_roll",
+          "key": "Khorne_battletrait_3",
           "occurrence": "Once Per Turn, Any Hero Phase",
           "title": "Heads Must Roll",
           "description": "A terrible hunger is awoken in the gore-slick weapons of the Bloodbound.",
@@ -666,7 +685,7 @@
       ],
       "regimentabilities": [
         {
-          "key": "Favoured of Khorne",
+          "key": "Khorne_regimentability_1",
           "occurrence": "Once Per Turn, Start of your Turn",
           "title": "Favoured by Khorne",
           "description": "These blood-marked warriors are the victors of many battles and court the favour of their patron",
@@ -676,7 +695,7 @@
           "keywords": ["RegimentAbility"]
         },
         {
-          "key": "Blood-Woken Runes",
+          "key": "Khorne_regimentability_2",
           "occurrence": "Passive",
           "title": "Blood-Woken Runes",
           "description": "Fell runes of resilience are carved into the armour of these warriors, needing only the touch of a foe’s blood to be empowered.",
