@@ -65,6 +65,8 @@ class Weapon extends EntityBase {
 
   bool get isMelee => _type.toLowerCase() == 'melee';
 
+  get name => null;
+
   @override
   Widget getPage(BuildContext context, {int zIndex = 1}) {
     List<Widget> widgetList = [];
