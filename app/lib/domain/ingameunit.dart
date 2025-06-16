@@ -43,23 +43,21 @@ class IngameUnit extends EntityBase {
   );
 
   IngameUnit.fromUnit(this._baseUnit)
-  :_imagePath = _baseUnit.getImagePath(),
-  _health = _baseUnit.getHealth(),
-  _move = _baseUnit.getMove(),
-  _save = _baseUnit.getSave(),
-  _control = _baseUnit.getControl(),
-  _weapons = _baseUnit.getWeapons(),
-  _abilities = _baseUnit.getAbilities(),
-  _possibleGeneralEnhancements = _baseUnit.getPossibleGeneralEnhancements(),
-  _isGeneral = _baseUnit.isGeneral(),
-  super(
-    _baseUnit.getKey(),
-    _baseUnit.getTitle(),
-    _baseUnit.getDescription(),
-    _baseUnit.getKeywords()
-  );
-
-  
+    : _imagePath = _baseUnit.getImagePath(),
+      _health = _baseUnit.getHealth(),
+      _move = _baseUnit.getMove(),
+      _save = _baseUnit.getSave(),
+      _control = _baseUnit.getControl(),
+      _weapons = _baseUnit.getWeapons(),
+      _abilities = _baseUnit.getAbilities(),
+      _possibleGeneralEnhancements = _baseUnit.getPossibleGeneralEnhancements(),
+      _isGeneral = _baseUnit.isGeneral(),
+      super(
+        _baseUnit.getKey(),
+        _baseUnit.getTitle(),
+        _baseUnit.getDescription(),
+        _baseUnit.getKeywords(),
+      );
 
   factory IngameUnit.fromJson(Map<String, dynamic> json) {
     return IngameUnit(
@@ -103,7 +101,7 @@ class IngameUnit extends EntityBase {
       'possibleGeneralEnhancements':
           _possibleGeneralEnhancements.map((e) => e.toJson()).toList(),
       'isGeneral': _isGeneral,
-      'baseUnit': _baseUnit.toJson()
+      'baseUnit': _baseUnit.toJson(),
     };
   }
 
@@ -120,22 +118,28 @@ class IngameUnit extends EntityBase {
       _possibleGeneralEnhancements;
   bool isGeneral() => _isGeneral;
 
-
   void decreaseHealth(int amount) {
     _health = (_health - amount).clamp(0, _baseUnit.getHealth());
   }
+
   void increaseHealth(int amount) {
     _health = (_health + amount).clamp(0, _baseUnit.getHealth());
   }
+
   void decreaseMove(double amount) {
     _move = (_move - amount).clamp(0, _baseUnit.getMove());
   }
+
   void increaseMove(double amount) {
     _move = (_move + amount).clamp(0, _baseUnit.getMove());
   }
 
   @override
-  Widget getPage(BuildContext context, {int zIndex = 1, bool opponentView = false}) {
+  Widget getPage(
+    BuildContext context, {
+    int zIndex = 1,
+    bool opponentView = false,
+  }) {
     List<Widget> widgetList = [];
 
     if (zIndex > 0) {
@@ -176,10 +180,6 @@ class IngameUnit extends EntityBase {
     Player? localPlayer = Provider.of<LocalPlayerProvider>(context).localPlayer;
     GameStateRepository gsRepo = Provider.of<GameStateRepository>(context);
 
-
-
-    VoidCallback onHealthMinus;
-
     return Card(
       elevation: 0,
       color: Colors.transparent,
@@ -189,54 +189,80 @@ class IngameUnit extends EntityBase {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            
             Row(
-            mainAxisAlignment: MainAxisAlignment.start,
-            children: [
-              Icon(Icons.favorite, color: Theme.of(context).colorScheme.onPrimary),
-              const SizedBox(width: 4),
-              Text("Health: $_health", style: Theme.of(context).textTheme.bodySmall),
-              const SizedBox(width: 8),
-              if (!opponentView) ...[
-                IconButton(
-                  icon: const Icon(Icons.remove),
-                  iconSize: 16,
-                  padding: EdgeInsets.zero,
-                  onPressed: () => gsRepo.decreaseHealth(localPlayer!, getKey()),
+              mainAxisAlignment: MainAxisAlignment.start,
+              children: [
+                Icon(
+                  Icons.favorite,
+                  color: Theme.of(context).colorScheme.onPrimary,
                 ),
-                IconButton(
-                  icon: const Icon(Icons.add),
-                  iconSize: 16,
-                  padding: EdgeInsets.zero,
-                  onPressed: () => gsRepo.increaseHealth(localPlayer!, getKey()),
+                // const SizedBox(width: 4),
+                Text(
+                  "Health: $_health",
+                  style: Theme.of(context).textTheme.bodySmall,
                 ),
+                // const SizedBox(width: 8),
+                if (!opponentView) ...[
+                  IconButton(
+                    icon: Icon(
+                      Icons.remove,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                    iconSize: 16,
+                    padding: EdgeInsets.zero,
+                    onPressed:
+                        () => gsRepo.decreaseHealth(localPlayer!, getKey()),
+                  ),
+                  IconButton(
+                    icon: Icon(
+                      Icons.add,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                    iconSize: 16,
+                    padding: EdgeInsets.zero,
+                    onPressed:
+                        () => gsRepo.increaseHealth(localPlayer!, getKey()),
+                  ),
+                ],
               ],
-            ],
-          ),
-
+            ),
 
             Row(
-            children: [
-              Icon(Icons.directions_run, color: Theme.of(context).colorScheme.onPrimary),
-              const SizedBox(width: 4),
-              Text("Move: ${_move.toStringAsFixed(1)}\"", style: Theme.of(context).textTheme.bodySmall),
-              const SizedBox(width: 8),
-              if (!opponentView) ...[
-                IconButton(
-                  icon: const Icon(Icons.remove),
-                  iconSize: 16,
-                  padding: EdgeInsets.zero,
-                  onPressed: () => gsRepo.decreaseMovement(localPlayer!, getKey()),
+              children: [
+                Icon(
+                  Icons.directions_run,
+                  color: Theme.of(context).colorScheme.onPrimary,
                 ),
-                IconButton(
-                  icon: const Icon(Icons.add),
-                  iconSize: 16,
-                  padding: EdgeInsets.zero,
-                  onPressed: () => gsRepo.increaseMovement(localPlayer!, getKey()),
+                // const SizedBox(width: 4),
+                Text(
+                  "Move: ${_move.toStringAsFixed(1)}\"",
+                  style: Theme.of(context).textTheme.bodySmall,
                 ),
+                // const SizedBox(width: 8),
+                if (!opponentView) ...[
+                  IconButton(
+                    icon: Icon(
+                      Icons.remove,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                    iconSize: 16,
+                    padding: EdgeInsets.zero,
+                    onPressed:
+                        () => gsRepo.decreaseMovement(localPlayer!, getKey()),
+                  ),
+                  IconButton(
+                    icon: Icon(
+                      Icons.add,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                    iconSize: 16,
+                    padding: EdgeInsets.zero,
+                    onPressed:
+                        () => gsRepo.increaseMovement(localPlayer!, getKey()),
+                  ),
+                ],
               ],
-            ],
-          ),
+            ),
             RichText(
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
