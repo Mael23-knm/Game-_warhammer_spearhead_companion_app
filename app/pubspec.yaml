@@ -39,6 +39,7 @@ flutter:
     - assets/dice/
     - assets/Icons/
     - assets/KO/
+    - assets/Khorne/
     - data/
 
 # flutter pub run flutter_launcher_icons
