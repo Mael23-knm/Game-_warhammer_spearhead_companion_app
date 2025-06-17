@@ -6,7 +6,7 @@ GameState gameStateTest = GameState(
   "GameId69",
   Player("username1", null),
   Player("username2", null),
-  null,
-  null,
-  null,
+  GamePhase.fromPhase(Phase.heroPhase),
+  1,
+  "username1",
 );
