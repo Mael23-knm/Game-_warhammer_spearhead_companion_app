@@ -208,7 +208,7 @@ class IngameUnit extends EntityBase {
                       Icons.remove,
                       color: Theme.of(context).colorScheme.onPrimary,
                     ),
-                    iconSize: 16,
+                    iconSize: 12,
                     padding: EdgeInsets.zero,
                     onPressed:
                         () => gsRepo.decreaseHealth(localPlayer!, getKey()),
@@ -218,7 +218,7 @@ class IngameUnit extends EntityBase {
                       Icons.add,
                       color: Theme.of(context).colorScheme.onPrimary,
                     ),
-                    iconSize: 16,
+                    iconSize: 12,
                     padding: EdgeInsets.zero,
                     onPressed:
                         () => gsRepo.increaseHealth(localPlayer!, getKey()),
@@ -245,7 +245,7 @@ class IngameUnit extends EntityBase {
                       Icons.remove,
                       color: Theme.of(context).colorScheme.onPrimary,
                     ),
-                    iconSize: 16,
+                    iconSize: 12,
                     padding: EdgeInsets.zero,
                     onPressed:
                         () => gsRepo.decreaseMovement(localPlayer!, getKey()),
@@ -255,7 +255,7 @@ class IngameUnit extends EntityBase {
                       Icons.add,
                       color: Theme.of(context).colorScheme.onPrimary,
                     ),
-                    iconSize: 16,
+                    iconSize: 12,
                     padding: EdgeInsets.zero,
                     onPressed:
                         () => gsRepo.increaseMovement(localPlayer!, getKey()),
