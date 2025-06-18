@@ -19,7 +19,6 @@ class PageIndicator extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.all(8.0),
       child: Row(
-        mainAxisAlignment: MainAxisAlignment.center,
         children: [
           IconButton(
             splashRadius: 16.0,
@@ -30,17 +29,11 @@ class PageIndicator extends StatelessWidget {
                     : null,
             icon: const Icon(Icons.arrow_left_rounded, size: 32.0),
           ),
-          /*TabPageSelector(
-            controller: tabController,
-            color: colorScheme.surface,
-            selectedColor: colorScheme.primary,
-          ),*/
           Expanded(
             child: Center(
               child: SingleChildScrollView(
                 scrollDirection: Axis.horizontal,
                 child: Row(
-                  mainAxisSize: MainAxisSize.min,
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: List.generate(
                     tabController.length,
@@ -65,7 +58,6 @@ class PageIndicator extends StatelessWidget {
               ),
             ),
           ),
-
           IconButton(
             splashRadius: 16.0,
             padding: EdgeInsets.zero,
