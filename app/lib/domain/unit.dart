@@ -253,14 +253,17 @@ class Unit extends EntityBase {
           child: Column(
             //crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(10),
-                child: Image.asset(
-                  getImagePath(),
-                  fit: BoxFit.scaleDown,
-                  errorBuilder:
-                      (context, error, stackTrace) =>
-                          const Icon(Icons.broken_image),
+              Container(
+                padding: const EdgeInsets.fromLTRB(10, 10, 0, 5),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(10),
+                  child: Image.asset(
+                    getImagePath(),
+                    fit: BoxFit.scaleDown,
+                    errorBuilder:
+                        (context, error, stackTrace) =>
+                            const Icon(Icons.broken_image),
+                  ),
                 ),
               ),
 

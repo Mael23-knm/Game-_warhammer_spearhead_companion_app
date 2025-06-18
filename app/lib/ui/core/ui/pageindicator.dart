@@ -30,11 +30,42 @@ class PageIndicator extends StatelessWidget {
                     : null,
             icon: const Icon(Icons.arrow_left_rounded, size: 32.0),
           ),
-          TabPageSelector(
+          /*TabPageSelector(
             controller: tabController,
             color: colorScheme.surface,
             selectedColor: colorScheme.primary,
+          ),*/
+          Expanded(
+            child: Center(
+              child: SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: List.generate(
+                    tabController.length,
+                    (index) => Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 4),
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 300),
+                        width: currentPageIndex == index ? 16.0 : 12,
+                        height: 12,
+                        decoration: BoxDecoration(
+                          color:
+                              currentPageIndex == index
+                                  ? colorScheme.primary
+                                  : colorScheme.surface,
+                          borderRadius: BorderRadius.circular(6),
+                          border: Border.all(color: colorScheme.outline),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
           ),
+
           IconButton(
             splashRadius: 16.0,
             padding: EdgeInsets.zero,

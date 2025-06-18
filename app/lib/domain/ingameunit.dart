@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
 import 'package:warhammer_spearhead_companion_app/data/localplayerprovider.dart';
@@ -12,6 +11,7 @@ import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/valuechangerbuttonset.dart';
 
 class IngameUnit extends EntityBase {
   final String _imagePath;
@@ -187,10 +187,10 @@ class IngameUnit extends EntityBase {
       child: Padding(
         padding: const EdgeInsets.all(5),
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+          crossAxisAlignment: CrossAxisAlignment.center,
           children: [
             Row(
-              mainAxisAlignment: MainAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(
                   Icons.favorite,
@@ -202,32 +202,19 @@ class IngameUnit extends EntityBase {
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 // const SizedBox(width: 8),
-                if (!opponentView) ...[
-                  IconButton(
-                    icon: Icon(
-                      Icons.remove,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                    iconSize: 12,
-                    padding: EdgeInsets.zero,
-                    onPressed:
-                        () => gsRepo.decreaseHealth(localPlayer!, getKey()),
-                  ),
-                  IconButton(
-                    icon: Icon(
-                      Icons.add,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                    iconSize: 12,
-                    padding: EdgeInsets.zero,
-                    onPressed:
-                        () => gsRepo.increaseHealth(localPlayer!, getKey()),
-                  ),
-                ],
               ],
             ),
-
+            if (!opponentView) ...[
+              ValueChangerButtonSet(
+                onPressedDecrease:
+                    () => gsRepo.decreaseHealth(localPlayer!, getKey()),
+                onPressedIncrease:
+                    () => gsRepo.increaseHealth(localPlayer!, getKey()),
+                statIcon: Icons.favorite_border_outlined,
+              ),
+            ],
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(
                   Icons.directions_run,
@@ -239,30 +226,17 @@ class IngameUnit extends EntityBase {
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 // const SizedBox(width: 8),
-                if (!opponentView) ...[
-                  IconButton(
-                    icon: Icon(
-                      Icons.remove,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                    iconSize: 12,
-                    padding: EdgeInsets.zero,
-                    onPressed:
-                        () => gsRepo.decreaseMovement(localPlayer!, getKey()),
-                  ),
-                  IconButton(
-                    icon: Icon(
-                      Icons.add,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                    iconSize: 12,
-                    padding: EdgeInsets.zero,
-                    onPressed:
-                        () => gsRepo.increaseMovement(localPlayer!, getKey()),
-                  ),
-                ],
               ],
             ),
+            if (!opponentView) ...[
+              ValueChangerButtonSet(
+                onPressedDecrease:
+                    () => gsRepo.decreaseMovement(localPlayer!, getKey()),
+                onPressedIncrease:
+                    () => gsRepo.increaseMovement(localPlayer!, getKey()),
+                statIcon: Icons.directions_run_outlined,
+              ),
+            ],
             RichText(
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
@@ -322,14 +296,17 @@ class IngameUnit extends EntityBase {
           child: Column(
             //crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(10),
-                child: Image.asset(
-                  getImagePath(),
-                  fit: BoxFit.scaleDown,
-                  errorBuilder:
-                      (context, error, stackTrace) =>
-                          const Icon(Icons.broken_image),
+              Container(
+                padding: const EdgeInsets.fromLTRB(10, 10, 0, 10),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(10),
+                  child: Image.asset(
+                    getImagePath(),
+                    fit: BoxFit.scaleDown,
+                    errorBuilder:
+                        (context, error, stackTrace) =>
+                            const Icon(Icons.broken_image),
+                  ),
                 ),
               ),
 
