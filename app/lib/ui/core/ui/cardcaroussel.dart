@@ -53,7 +53,7 @@ class _CardCarousselState extends State<CardCaroussel>
         return item.getPage(
           context,
           zIndex: widget.zIndex,
-          opponentView: widget.getPageArgs['opponentView'],
+          opponentView: widget.getPageArgs['opponentview'],
         );
       }
       return item.getPage(context, zIndex: widget.zIndex);
