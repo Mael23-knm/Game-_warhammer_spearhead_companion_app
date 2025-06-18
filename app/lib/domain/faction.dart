@@ -50,6 +50,8 @@ class Faction extends EntityBase {
     );
   }
 
+  get name => null;
+
   @override
   Map<String, dynamic> toJson() {
     return {

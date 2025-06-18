@@ -73,6 +73,9 @@ class IngameFactionPage extends StatelessWidget {
               "Regiment Abilities",
               Theme.of(context).textTheme.headlineLarge,
               zIndex: zIndex + 1,
+              getPageArgs: {
+                "opponentview": opponentview,
+              },
             ),
             const SizedBox(height: 12),
 

@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:expandable_page_view/expandable_page_view.dart';
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
+import 'package:warhammer_spearhead_companion_app/domain/ingameunit.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/pageindicator.dart';
 
 class CardCaroussel extends StatefulWidget {
@@ -12,11 +13,13 @@ class CardCaroussel extends StatefulWidget {
     this.titleStyle, {
     super.key,
     this.zIndex = 0,
+    this.getPageArgs = const {},
   });
   final List<EntityBase> itemlist;
   final String title;
   final TextStyle? titleStyle;
   final int zIndex;
+  final Map <dynamic,dynamic> getPageArgs;
 
   @override
   State<CardCaroussel> createState() => _CardCarousselState();
@@ -43,7 +46,21 @@ class _CardCarousselState extends State<CardCaroussel>
   @override
   Widget build(BuildContext context) {
     if (widget.itemlist.isEmpty) return const SizedBox.shrink();
-    List<Widget> generatedPages =
+    List<Widget> generatedPages = [];
+    if (widget.getPageArgs.isNotEmpty && widget.itemlist is List<IngameUnit>) {
+
+      generatedPages = widget.itemlist
+            .map((item) {
+              IngameUnit ingameUnitItem = item as IngameUnit;
+              return ingameUnitItem.getPage(context, zIndex: widget.zIndex, opponentView: widget.getPageArgs['opponentView']);
+              })
+            .toList();
+    }
+    else{
+      generatedPages = widget.itemlist
+            .map((item) => item.getPage(context, zIndex: widget.zIndex))
+            .toList();
+    }
         widget.itemlist
             .map((item) => item.getPage(context, zIndex: widget.zIndex))
             .toList();

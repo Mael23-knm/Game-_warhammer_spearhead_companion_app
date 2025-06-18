@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
+import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
+import 'package:warhammer_spearhead_companion_app/data/localplayerprovider.dart';
 import 'package:warhammer_spearhead_companion_app/domain/enhancement.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
+import 'package:warhammer_spearhead_companion_app/domain/player.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unit.dart';
 import 'package:warhammer_spearhead_companion_app/domain/unitability.dart';
 import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
@@ -39,23 +43,21 @@ class IngameUnit extends EntityBase {
   );
 
   IngameUnit.fromUnit(this._baseUnit)
-  :_imagePath = _baseUnit.getImagePath(),
-  _health = _baseUnit.getHealth(),
-  _move = _baseUnit.getMove(),
-  _save = _baseUnit.getSave(),
-  _control = _baseUnit.getControl(),
-  _weapons = _baseUnit.getWeapons(),
-  _abilities = _baseUnit.getAbilities(),
-  _possibleGeneralEnhancements = _baseUnit.getPossibleGeneralEnhancements(),
-  _isGeneral = _baseUnit.isGeneral(),
-  super(
-    _baseUnit.getKey(),
-    _baseUnit.getTitle(),
-    _baseUnit.getDescription(),
-    _baseUnit.getKeywords()
-  );
-
-  
+    : _imagePath = _baseUnit.getImagePath(),
+      _health = _baseUnit.getHealth(),
+      _move = _baseUnit.getMove(),
+      _save = _baseUnit.getSave(),
+      _control = _baseUnit.getControl(),
+      _weapons = _baseUnit.getWeapons(),
+      _abilities = _baseUnit.getAbilities(),
+      _possibleGeneralEnhancements = _baseUnit.getPossibleGeneralEnhancements(),
+      _isGeneral = _baseUnit.isGeneral(),
+      super(
+        _baseUnit.getKey(),
+        _baseUnit.getTitle(),
+        _baseUnit.getDescription(),
+        _baseUnit.getKeywords(),
+      );
 
   factory IngameUnit.fromJson(Map<String, dynamic> json) {
     return IngameUnit(
@@ -99,7 +101,7 @@ class IngameUnit extends EntityBase {
       'possibleGeneralEnhancements':
           _possibleGeneralEnhancements.map((e) => e.toJson()).toList(),
       'isGeneral': _isGeneral,
-      'baseUnit': _baseUnit.toJson()
+      'baseUnit': _baseUnit.toJson(),
     };
   }
 
@@ -116,8 +118,28 @@ class IngameUnit extends EntityBase {
       _possibleGeneralEnhancements;
   bool isGeneral() => _isGeneral;
 
+  void decreaseHealth(int amount) {
+    _health = (_health - amount).clamp(0, _baseUnit.getHealth());
+  }
+
+  void increaseHealth(int amount) {
+    _health = (_health + amount).clamp(0, _baseUnit.getHealth());
+  }
+
+  void decreaseMove(double amount) {
+    _move = (_move - amount).clamp(0, _baseUnit.getMove());
+  }
+
+  void increaseMove(double amount) {
+    _move = (_move + amount).clamp(0, _baseUnit.getMove());
+  }
+
   @override
-  Widget getPage(BuildContext context, {int zIndex = 1}) {
+  Widget getPage(
+    BuildContext context, {
+    int zIndex = 1,
+    bool opponentView = false,
+  }) {
     List<Widget> widgetList = [];
 
     if (zIndex > 0) {
@@ -154,7 +176,10 @@ class IngameUnit extends EntityBase {
     return CustomCard(widgetList: widgetList, zIndex: zIndex);
   }
 
-  Card getStatCard(BuildContext context) {
+  Card getStatCard(BuildContext context, {bool opponentView = false}) {
+    Player? localPlayer = Provider.of<LocalPlayerProvider>(context).localPlayer;
+    GameStateRepository gsRepo = Provider.of<GameStateRepository>(context);
+
     return Card(
       elevation: 0,
       color: Colors.transparent,
@@ -164,48 +189,79 @@ class IngameUnit extends EntityBase {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            RichText(
-              text: TextSpan(
-                style: Theme.of(context).textTheme.bodySmall,
-                children: [
-                  WidgetSpan(
-                    child: Icon(
-                      Icons.groups,
+            Row(
+              mainAxisAlignment: MainAxisAlignment.start,
+              children: [
+                Icon(
+                  Icons.favorite,
+                  color: Theme.of(context).colorScheme.onPrimary,
+                ),
+                // const SizedBox(width: 4),
+                Text(
+                  "Health: $_health",
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+                // const SizedBox(width: 8),
+                if (!opponentView) ...[
+                  IconButton(
+                    icon: Icon(
+                      Icons.remove,
                       color: Theme.of(context).colorScheme.onPrimary,
                     ),
+                    iconSize: 12,
+                    padding: EdgeInsets.zero,
+                    onPressed:
+                        () => gsRepo.decreaseHealth(localPlayer!, getKey()),
+                  ),
+                  IconButton(
+                    icon: Icon(
+                      Icons.add,
+                      color: Theme.of(context).colorScheme.onPrimary,
+                    ),
+                    iconSize: 12,
+                    padding: EdgeInsets.zero,
+                    onPressed:
+                        () => gsRepo.increaseHealth(localPlayer!, getKey()),
                   ),
                 ],
-              ),
+              ],
             ),
-            RichText(
-              text: TextSpan(
-                style: Theme.of(context).textTheme.bodySmall,
-                children: [
-                  WidgetSpan(
-                    child: Icon(
-                      Icons.favorite,
+
+            Row(
+              children: [
+                Icon(
+                  Icons.directions_run,
+                  color: Theme.of(context).colorScheme.onPrimary,
+                ),
+                // const SizedBox(width: 4),
+                Text(
+                  "Move: ${_move.toStringAsFixed(1)}\"",
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+                // const SizedBox(width: 8),
+                if (!opponentView) ...[
+                  IconButton(
+                    icon: Icon(
+                      Icons.remove,
                       color: Theme.of(context).colorScheme.onPrimary,
                     ),
+                    iconSize: 12,
+                    padding: EdgeInsets.zero,
+                    onPressed:
+                        () => gsRepo.decreaseMovement(localPlayer!, getKey()),
                   ),
-                  TextSpan(text: " "),
-                  TextSpan(text: "Health: $_health"),
-                ],
-              ),
-            ),
-            RichText(
-              text: TextSpan(
-                style: Theme.of(context).textTheme.bodySmall,
-                children: [
-                  WidgetSpan(
-                    child: Icon(
-                      Icons.directions_run,
+                  IconButton(
+                    icon: Icon(
+                      Icons.add,
                       color: Theme.of(context).colorScheme.onPrimary,
                     ),
+                    iconSize: 12,
+                    padding: EdgeInsets.zero,
+                    onPressed:
+                        () => gsRepo.increaseMovement(localPlayer!, getKey()),
                   ),
-                  TextSpan(text: " "),
-                  TextSpan(text: "Move: ${_move.toStringAsFixed(1)}\""),
                 ],
-              ),
+              ],
             ),
             RichText(
               text: TextSpan(
