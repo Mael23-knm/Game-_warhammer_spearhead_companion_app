@@ -26,6 +26,29 @@ Feedback vom anderen Praktika Team:
 ### Finales Figma Prototype
 ![Warhammer Figma Design](assets/WarhammerFigmaDesign.pdf)
 
+### Adaption des Papier-Prototyps in den finalen Figma-Prototyp
+
+Der finale Figma-Prototyp basiert größtenteils direkt auf dem zuvor erstellten Papier-Prototyp. Viele Elemente wurden nahezu unverändert übernommen, insbesondere die grundlegende Struktur der App sowie zentrale UI-Komponenten.
+Übernommene Elemente:
+
+    Join-Game-Page und weitere Seiten (außer GameLobby und WhoBegins) wurden fast identisch umgesetzt. Lediglich die untere Navigationsleiste wurde ergänzend eingefügt.
+
+    Buttons und Eingabefelder zur Game-ID wurden direkt übernommen.
+
+    Die CameraView mit QR-Code-Scanner wurde in der finalen Version technisch umgesetzt und im Emulator funktionsfähig integriert.
+
+    FFH-FaceScreen sowie die Item-Details wurden weitgehend übernommen, nur farblich an das finale Farbschema angepasst.
+
+    Das im Papierprototyp definierte Farbsystem wurde konsequent im finalen Design umgesetzt.
+
+Überarbeitete Elemente:
+
+    Die GameLobby-Page enthält zusätzliche Funktionen, z. B. ein erweitertes Menü und einen Button zum Kopieren der Game-ID.
+
+    Die WhoBegins-Page wurde vollständig neu gestaltet, um sich besser in das restliche Design einzufügen und ein konsistenteres Gesamtbild zu schaffen.
+
+Insgesamt wurden Struktur und Inhalt des Papier-Prototyps beibehalten. Anpassungen erfolgten vor allem auf gestalterischer Ebene (Farben, Icons, Navigationsleiste) sowie zur Verbesserung der Usability (zusätzliche Buttons, QR-Code-Integration).
+
 ### Finales Flutter Design
 ![Wiki](assets/images/Wiki.png)
 ![Wiki2](assets/images/Wiki2.png)
