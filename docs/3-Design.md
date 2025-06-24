@@ -288,3 +288,34 @@ Müssen in lit.bib referenziert werden (z. B. als "Generierte Logos mittels KI-T
 Google Fonts (Inter, Cinzel) → Korrekte Links in der Dokumentation angeben.
 
 Farbpaletten-Tools (z. B. Adobe Color) → Falls verwendet, referenzieren.
+
+
+## Reflexion des Designprozesses
+
+Der gesamte Designprozess vom Papierprototyp über Figma bis zur Flutter-Implementierung ermöglichte eine strukturierte und iterative Entwicklung der Benutzeroberfläche. Dabei wurden verschiedene Erkenntnisse gewonnen und gezielte Anpassungen vorgenommen.
+
+### Iterative Entwicklung mit klaren Schritten
+
+- **Papierprototyp**:  
+  Diente als erste Visualisierung der Grundidee. Die einfache Darstellung ermöglichte es, frühzeitig strukturelle Probleme und Missverständnisse im UI zu identifizieren. Rückmeldungen anderer Teams (z. B. zu versteckten Funktionen wie dem Longpress) halfen dabei, Designentscheidungen zu überdenken.
+
+- **Figma-Prototyp**:  
+  In Figma wurde das Design deutlich verfeinert. Hier erfolgte die Umsetzung des Farbschemas, der finalen Typografie und der Seitenstruktur. Besonders positiv war, dass viele Elemente aus dem Papierprototyp direkt übernommen werden konnten etwa die Join-Game- und Phase-Seiten und nur vereinzelt visuelle oder funktionale Anpassungen notwendig waren (z. B. neue WhoBegins-Seite, ergänzte Navigationsleiste).
+
+- **Flutter-Implementierung**:  
+  Die technische Umsetzung in Flutter ermöglichte schließlich echte Interaktivität. Die Nutzerführung, das Layout und die Farben wurden wie im Figma-Prototyp übernommen. Einige Elemente etwa QR-Code-Funktionalitäten oder das Menü in der GameLobby konnten jetzt praktisch erlebbar gemacht und getestet werden.
+
+### Stärken des Prozesses
+
+- Die **frühe Nutzerperspektive** durch Feedbackrunden war entscheidend für das Herausarbeiten intuitiver UI-Elemente.
+- Der **schrittweise Aufbau der Prototypen** hat sich bewährt: vom einfachen Skizzen-Feedback bis zur nutzbaren App.
+- Die **Wahl eines konsistenten Farbschemas** sowie der gezielte Einsatz von Typografie und Iconografie haben dem UI ein professionelles und thematisch passendes Erscheinungsbild verliehen.
+
+### Herausforderungen & Learnings
+
+- Manche Ideen wirkten auf Papier funktional, erwiesen sich aber in der realen Anwendung als unpraktisch
+- Der Aufwand für Änderungen nahm mit jedem Schritt zu. Änderungen, die im Papier noch in Sekunden machbar waren, mussten in Flutter technisch geplant und umgesetzt werden.
+
+### Fazit
+
+Der Designprozess war insgesamt sehr erfolgreich. Die iterative Vorgehensweise hat nicht nur zur Verbesserung der Usability beigetragen, sondern auch zur Klarheit im Team beigetragen, was Struktur, Designprinzipien und technische Umsetzung betrifft. Durch die direkte Rückkopplung aus Tests und Nutzerfeedback konnte ein durchdachtes, konsistentes und funktionales App-Design realisiert werden.
