@@ -120,6 +120,11 @@ Dies ist das vorgeschlagene Logo 2, erstellt von ChatGPT (DALLE)
 ### User Flow Diagram
 ![User Flow Diagram by Nick](assets/images/User_flow_diagram.png)
 
+**Anmerkung:**  
+Im Diagramm ist kein zentrales Hauptmenü eingezeichnet, da die Anwendung kein klassisches Hauptmenü besitzt. 
+Der Einstiegspunkt ist die Wiki-Seite, die als Startseite dient. Die Navigation zwischen den Hauptbereichen erfolgt über eine dauerhaft sichtbare Navigationsleiste am unteren Bildschirmrand.
+
+
 ### Test cases and testing process.
 **Testfall 1: Choose Faction** 
 
