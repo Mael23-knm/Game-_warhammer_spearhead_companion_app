@@ -122,7 +122,7 @@ Dies ist das vorgeschlagene Logo 2, erstellt von ChatGPT (DALLE)
 
 **Anmerkung:**  
 Im Diagramm ist kein zentrales Hauptmenü eingezeichnet, da die Anwendung kein klassisches Hauptmenü besitzt. 
-Der Einstiegspunkt ist die Wiki-Seite, die als Startseite dient. Die Navigation zwischen den Hauptbereichen erfolgt über eine dauerhaft sichtbare Navigationsleiste am unteren Bildschirmrand.
+Der Einstiegspunkt ist die Wiki-Seite, die als Startseite dient. Die Navigation zwischen den Hauptbereichen erfolgt über eine dauerhaft sichtbare Navigationsleiste am unteren Bildschirmrand.(Siehe oben "Finales Flutter Design")
 
 
 ### Test cases and testing process.
