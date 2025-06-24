@@ -309,7 +309,7 @@ Der gesamte Designprozess vom Papierprototyp über Figma bis zur Flutter-Impleme
 - Der **schrittweise Aufbau der Prototypen** hat sich bewährt: vom einfachen Skizzen-Feedback bis zur nutzbaren App.
 - Die **Wahl eines konsistenten Farbschemas** sowie der gezielte Einsatz von Typografie und Iconografie haben dem UI ein professionelles und thematisch passendes Erscheinungsbild verliehen.
 
-### Herausforderungen & Learnings
+### Herausforderungen & Zeitfresser
 
 - Manche Ideen wirkten auf Papier funktional, erwiesen sich aber in der realen Anwendung als unpraktisch
 - Der Aufwand für Änderungen nahm mit jedem Schritt zu. Änderungen, die im Papier noch in Sekunden machbar waren, mussten in Flutter technisch geplant und umgesetzt werden.
