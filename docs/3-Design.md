@@ -194,8 +194,6 @@ Erwartete Ergebnis:
 
 ## Demo
 
-
-
 # Zusammenfassung der wichtigsten Erkenntnisse und Anpassungen (Reflexion auf den UI-Test):
 Beim UI-Test und durch Rückmeldungen aus der Nutzung des Paper-Prototyps ergaben sich mehrere Verbesserungspotenziale in Bezug auf Benutzerführung, visuelle Gestaltung und Funktionsverständnis:
 
@@ -297,7 +295,7 @@ Der gesamte Designprozess vom Papierprototyp über Figma bis zur Flutter-Impleme
 ### Iterative Entwicklung mit klaren Schritten
 
 - **Papierprototyp**:  
-  Diente als erste Visualisierung der Grundidee. Die einfache Darstellung ermöglichte es, frühzeitig strukturelle Probleme und Missverständnisse im UI zu identifizieren. Rückmeldungen anderer Teams (z. B. zu versteckten Funktionen wie dem Longpress) halfen dabei, Designentscheidungen zu überdenken.
+  Diente als erste Visualisierung der Grundidee. Die einfache Darstellung ermöglichte es, frühzeitig strukturelle Probleme und Missverständnisse im UI zu identifizieren. Rückmeldungen anderer Teams halfen dabei, Designentscheidungen zu überdenken.
 
 - **Figma-Prototyp**:  
   In Figma wurde das Design deutlich verfeinert. Hier erfolgte die Umsetzung des Farbschemas, der finalen Typografie und der Seitenstruktur. Besonders positiv war, dass viele Elemente aus dem Papierprototyp direkt übernommen werden konnten etwa die Join-Game- und Phase-Seiten und nur vereinzelt visuelle oder funktionale Anpassungen notwendig waren (z. B. neue WhoBegins-Seite, ergänzte Navigationsleiste).
