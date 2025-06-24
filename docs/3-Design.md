@@ -33,19 +33,18 @@ Der finale Figma-Prototyp basiert in weiten Teilen auf dem zuvor erstellten Papi
 **Übernommene Elemente:**  
 - Die Join-Game-Seite und fast alle weiteren Screens wurden nahezu unverändert umgesetzt.  
 - Die untere Navigationsleiste wurde ergänzt, ist aber die einzige strukturelle Änderung auf diesen Seiten.  
-- Buttons und Eingabefelder zur Eingabe der Game-ID wurden direkt übernommen.  
-- Die CameraView mit QR-Code wurde in der finalen Version technisch umgesetzt und ist im Emulator funktionsfähig.  
-- Die FFH-Face-Seite wurde inhaltlich übernommen und farblich angepasst.  
+- Buttons und Eingabefelder zur Eingabe der Game-ID wurden direkt übernommen.    
+- Die Phase-Screen-Seite wurde inhaltlich übernommen und farblich angepasst.  
 - Die Item-Detailansicht wurde vollständig aus dem Papierprototyp übernommen.  
 - Das definierte Farbschema aus dem Papierprototyp wurde durchgehend umgesetzt.
 
 **Überarbeitete Elemente:**  
 - In der GameLobby wurde ein zusätzliches Menü ergänzt.  
-- Bei der Anzeige der Game-ID wurde ein Button zum Kopieren der ID hinzugefügt.  
+- Bei der Anzeige der Game-ID in der GameLobby wurde ein Button zum Kopieren der ID hinzugefügt.  
 - Die WhoBegins-Seite wurde vollständig neu gestaltet, um sich visuell besser in das Gesamtdesign einzufügen.
 
 **Fazit:**  
-Insgesamt wurde der Papier-Prototyp sehr direkt in den Figma-Prototyp überführt. Die meisten Änderungen betrafen die visuelle Verfeinerung sowie kleinere Erweiterungen zur Verbesserung der Benutzerfreundlichkeit.
+Die meisten Änderungen betrafen die visuelle Verfeinerung sowie kleinere Erweiterungen zur Verbesserung der Benutzerfreundlichkeit.
 
 
 ### Finales Flutter Design
@@ -71,13 +70,13 @@ Tertiärfarbe: #00669C Interaction ![#00669C](https://placehold.co/15x15/00669C/
 
 ### Vorgeschlagenes Farbschema 2
 
-Primäre Farben:
+**Primäre Farben:**
 
 Background #1E2A45 ![#1E2A45](https://placehold.co/15x15/1E2A45/1E2A45.png)
 
 Akzentfarben für Icons usw. #D4AF37 ![#D4AF37](https://placehold.co/15x15/D4AF37/D4AF37.png)
 
-Sekundäre Farben:
+**Sekundäre Farben:**
 
 Text #CCCCCC ![#CCCCCC](https://placehold.co/15x15/CCCCCC/CCCCCC.png)
 
@@ -129,13 +128,6 @@ Dies ist das vorgeschlagene Logo 2, erstellt von ChatGPT (DALLE)
 
 ![Logo-Vorschlag 2 von ChatGPT (DALLE)](assets/images/logo2.png)
 
-## App-Aufgaben zur Bewertung
-
-1. „Finde heraus, wie die Fraktion „Stormcast Eternals“ funktioniert.“
-2. „Stell dir vor, dein Gegner spielt „Skaven“. Nutze die App, um dich darüber zu informieren, was du wissen solltest.“
-3. „Bereite dich auf dein nächstes Spiel mit deiner Lieblingsfraktion vor.“
-4. „Spiele ein komplettes Spiel im Modus der verbundenen App.“
-
 ### Data Flow Diagram
 ![Data Flow Diagram by Max](assets/images/Data_flow_diagram.png)
 
@@ -146,6 +138,12 @@ Dies ist das vorgeschlagene Logo 2, erstellt von ChatGPT (DALLE)
 Im Diagramm ist kein zentrales Hauptmenü eingezeichnet, da die Anwendung kein klassisches Hauptmenü besitzt. 
 Der Einstiegspunkt ist die Wiki-Seite, die als Startseite dient. Die Navigation zwischen den Hauptbereichen erfolgt über eine dauerhaft sichtbare Navigationsleiste am unteren Bildschirmrand.(Siehe oben "Finales Flutter Design")
 
+## App-Aufgaben zur Bewertung
+
+1. „Finde heraus, wie die Fraktion „Stormcast Eternals“ funktioniert.“
+2. „Stell dir vor, dein Gegner spielt „Skaven“. Nutze die App, um dich darüber zu informieren, was du wissen solltest.“
+3. „Bereite dich auf dein nächstes Spiel mit deiner Lieblingsfraktion vor.“
+4. „Spiele ein komplettes Spiel im Modus der verbundenen App.“
 
 ### Test cases and testing process.
 **Testfall 1: Choose Faction** 
