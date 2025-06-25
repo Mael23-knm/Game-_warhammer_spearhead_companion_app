@@ -4,10 +4,8 @@ import '../../../utils/localization.dart';
 
 class ScaffoldWithNavigationBar extends StatelessWidget {
   /// Constructs an [ScaffoldWithNavBar].
-  const ScaffoldWithNavigationBar({
-    required this.navigationShell,
-    Key? key,
-  }) : super(key: key ?? const ValueKey<String>('ScaffoldWithNavigationBar'));
+  const ScaffoldWithNavigationBar({required this.navigationShell, Key? key})
+    : super(key: key ?? const ValueKey<String>('ScaffoldWithNavigationBar'));
 
   /// The navigation shell and container for the branch Navigators.
   final StatefulNavigationShell navigationShell;
@@ -20,13 +18,22 @@ class ScaffoldWithNavigationBar extends StatelessWidget {
       body: navigationShell,
       bottomNavigationBar: NavigationBar(
         destinations: <NavigationDestination>[
-          NavigationDestination(icon: Icon(Icons.home), label: context.loc.join_title),
-          NavigationDestination(icon: Icon(Icons.shop), label: context.loc.wiki_title),
           NavigationDestination(
-              icon: Icon(Icons.settings), label: context.loc.create_title),
+            icon: Icon(Icons.group_add),
+            label: context.loc.join_title,
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.menu_book),
+            label: context.loc.wiki_title,
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.add_box),
+            label: context.loc.create_title,
+          ),
         ],
         selectedIndex: navigationShell.currentIndex,
-        onDestinationSelected: (int index) => _onDestinationSelected(context, index),
+        onDestinationSelected:
+            (int index) => _onDestinationSelected(context, index),
       ),
     );
   }
