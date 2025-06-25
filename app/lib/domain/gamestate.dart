@@ -8,6 +8,7 @@ class GameState {
   GamePhase? currentPhase;
   int? roundNr;
   String? currentPlayerUsername;
+  List<Player> players = [];
 
   GameState(this.gameId, this.host, this.client, this.currentPhase, this.roundNr, this.currentPlayerUsername);
 
@@ -29,6 +30,10 @@ class GameState {
   GamePhase? getCurrentPhase() => currentPhase;
   int? getRoundNr() => roundNr;
   String? getCurrentPlayerUserName() => currentPlayerUsername;
+
+  void addPlayer(Player player) {
+    players.add(player);
+  }
 
   factory GameState.fromJson(Map<String, dynamic> json) {
     return GameState(

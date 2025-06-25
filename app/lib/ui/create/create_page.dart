@@ -4,8 +4,10 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
 import 'package:warhammer_spearhead_companion_app/domain/gamestate.dart';
+import 'package:warhammer_spearhead_companion_app/domain/player.dart';
 import '../../utils/localization.dart';
 import '../../ui/core/ui/titlebar.dart';
+import '../../data/localplayerprovider.dart';
 
 class CreatePage extends StatefulWidget {
   CreatePage(this.gamestateRepository, {super.key});
@@ -29,6 +31,14 @@ class _CreatePageState extends State<CreatePage> {
   Widget build(BuildContext context) {
     GameState gameState = widget.gamestateRepository.getGameState();
     _gameIdController.text = gameState.getGameId();
+
+    final localPlayerProvider = Provider.of<LocalPlayerProvider>(context);
+    Player hostPlayer = Player(
+      "HostPlayer",
+      null,
+    );
+    localPlayerProvider.setLocalPlayer(hostPlayer);
+
     return Scaffold(
       appBar: Titlebar(context.loc.create_title),
       body: SingleChildScrollView(
@@ -92,7 +102,7 @@ class _CreatePageState extends State<CreatePage> {
                   const Divider(height: 1),
                   ListTile(
                     leading: Icon(Icons.person, color: Colors.blue),
-                    title: Text("Host: ${gameState.getHost().getUsername()}"),
+                    title: Text("Host: ${localPlayerProvider.localPlayer?.getUsername()}"),
                     trailing: Icon(Icons.shield),
                   ),
                   ListTile(
