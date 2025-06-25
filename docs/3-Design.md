@@ -222,8 +222,6 @@ Spiel wurde gestartet, Armeen erstellt, Spieler:innen befinden sich im aktiven S
 
 - Einheitenansicht wurde als unübersichtlich empfunden  
   → **Verbesserung**: Überarbeitung des Layouts  
-- **Hauptmenü oder Tutorial** fehlte, insbesondere für neue Nutzer:innen  
-  → wurde mehrfach als notwendig genannt
 
 ---
 
@@ -238,9 +236,6 @@ Spiel wurde gestartet, Armeen erstellt, Spieler:innen befinden sich im aktiven S
 - Logos:  
   - Vorschlag 1 via **recraft.ai**  
   - Vorschlag 2 via **ChatGPT (DALL·E)**  
-  → Beide müssen in der `lit.bib` als KI-generiert referenziert werden
-
-
 
 ## Reflexion: Methoden & Vorgehen
 
