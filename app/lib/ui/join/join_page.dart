@@ -9,6 +9,8 @@ import 'package:warhammer_spearhead_companion_app/domain/gamestate.dart';
 import '../../utils/localization.dart';
 import '../../routing/routes.dart';
 import '../core/ui/titlebar.dart';
+import '../../data/localplayerprovider.dart';
+import '../../domain/player.dart';
 
 class JoinPage extends StatefulWidget {
   JoinPage(this.gameStateRepository, {super.key});
@@ -48,6 +50,13 @@ class _JoinPageState extends State<JoinPage> {
 
   @override
   Widget build(BuildContext context) {
+    final localPlayerProvider = Provider.of<LocalPlayerProvider>(context);
+    Player clientPlayer = Player(
+      "ClientPlayer",
+      null,
+    );
+    localPlayerProvider.setLocalPlayer(clientPlayer);
+
     GameState gameState =
         Provider.of<GameStateRepository>(context).getGameState();
     return Scaffold(
