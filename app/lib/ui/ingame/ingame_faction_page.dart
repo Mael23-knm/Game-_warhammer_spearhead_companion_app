@@ -1,10 +1,9 @@
+// ignore_for_file: must_be_immutable
+
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
-import 'package:warhammer_spearhead_companion_app/data/factionrepository.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
 import 'package:warhammer_spearhead_companion_app/data/localplayerprovider.dart';
-import 'package:warhammer_spearhead_companion_app/domain/faction.dart';
 import 'package:warhammer_spearhead_companion_app/domain/ingamefaction.dart';
 import 'package:warhammer_spearhead_companion_app/domain/player.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
@@ -12,8 +11,6 @@ import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dar
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/ingamebottomnav.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/titlebar.dart';
 
-import '../../utils/localization.dart';
-import '../../routing/routes.dart';
 
 class IngameFactionPage extends StatelessWidget {
   GameStateRepository gameStateRepository;

@@ -3,9 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:warhammer_spearhead_companion_app/data/factionrepository.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
-import 'package:warhammer_spearhead_companion_app/data/localplayerprovider.dart';
 import 'package:warhammer_spearhead_companion_app/domain/faction.dart';
-import 'package:warhammer_spearhead_companion_app/domain/player.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 import 'package:flutter/services.dart'; // Für Clipboard
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/entityselector.dart';

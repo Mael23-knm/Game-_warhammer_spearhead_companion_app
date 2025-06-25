@@ -3,9 +3,9 @@ import 'package:go_router/go_router.dart';
 import 'dart:async';
 
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
-import 'package:warhammer_spearhead_companion_app/domain/gamephase.dart';
 import 'package:warhammer_spearhead_companion_app/utils/localization.dart';
 
+// ignore: must_be_immutable
 class PhasePage extends StatefulWidget {
   PhasePage(this.gameStateRepository, {super.key});
   GameStateRepository gameStateRepository;

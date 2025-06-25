@@ -1,3 +1,5 @@
+// ignore_for_file: must_be_immutable
+
 import 'dart:async';
 import 'dart:math';
 
@@ -6,7 +8,6 @@ import 'package:go_router/go_router.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
 
 import '../../utils/localization.dart';
-import '../../routing/routes.dart';
 import '../core/ui/titlebar.dart';
 import '../core/theme/colors.dart';
 import '../../domain/gamestate.dart';

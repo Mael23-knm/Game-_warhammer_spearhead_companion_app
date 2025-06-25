@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'dart:math' as math;
 
 /// Widget qui ajoute une animation de tremblement (jiggle) à son enfant
 class JiggleWidget extends StatefulWidget {

@@ -1,3 +1,5 @@
+// ignore_for_file: must_be_immutable
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
@@ -7,7 +9,6 @@ import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart'
 import 'package:warhammer_spearhead_companion_app/domain/gamestate.dart';
 
 import '../../utils/localization.dart';
-import '../../routing/routes.dart';
 import '../core/ui/titlebar.dart';
 import '../../data/localplayerprovider.dart';
 import '../../domain/player.dart';

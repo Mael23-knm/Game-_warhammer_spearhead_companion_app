@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 
 class CustomCard extends StatelessWidget {
   final List<Widget> widgetList;

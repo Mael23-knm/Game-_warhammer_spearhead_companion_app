@@ -61,17 +61,17 @@ class _WikiPageState extends State<WikiPage> {
     // Filter mit Safe‑Null‑Zugriff und korrekten Getter-Aufrufen
     _filteredFactions = factionItems.where((f) {
       final title = f.getTitle();
-      return (title?.toLowerCase() ?? '').contains(query);
+      return (title.toLowerCase()).contains(query);
     }).toList();
 
     _filteredUnits = unitItems.where((u) {
       final title = u.getTitle();
-      return (title?.toLowerCase() ?? '').contains(query);
+      return (title.toLowerCase()).contains(query);
     }).toList();
 
     _filteredItems = itemItems.where((w) {
       final title = w.getTitle();
-      return (title?.toLowerCase() ?? '').contains(query);
+      return (title.toLowerCase()).contains(query);
     }).toList();
 
     return Scaffold(

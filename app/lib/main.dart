@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:go_router/go_router.dart';
@@ -6,9 +5,7 @@ import 'package:provider/provider.dart';
 import 'package:warhammer_spearhead_companion_app/data/factionrepository.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestatetestdata.dart';
-import 'package:warhammer_spearhead_companion_app/data/wikitestdata.dart';
 import 'package:warhammer_spearhead_companion_app/l10n/generated/app_localizations.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'routing/router.dart';
 import 'ui/core/theme/theme.dart';
@@ -20,18 +17,10 @@ void main() async {
 
   FactionRepository factionRepository;
 
-  // official way to check for debug mode
-  // if(kDebugMode){
-  bool debug = false;
 
-  // TODO make more elegant
-  if (debug) {
-    // load from dart file with gibberish data
-    factionRepository = FactionRepository(initialFactions: wikiTestData);
-  } else {
-    // load data from json file
-    factionRepository = await FactionRepository.fromJson();
-  }
+
+  factionRepository = await FactionRepository.fromJson();
+
 
   runApp(
     MultiProvider(

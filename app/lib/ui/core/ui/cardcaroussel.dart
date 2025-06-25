@@ -60,13 +60,6 @@ class _CardCarousselState extends State<CardCaroussel>
           return item.getPage(context, zIndex: widget.zIndex);
         }).toList();
 
-    final border =
-        widget.zIndex % 2 == 0
-            ? Border.all(color: Colors.transparent, width: 0)
-            : Border.all(
-              color: widget.titleStyle?.color ?? Colors.black54,
-              width: 3,
-            );
 
     return Padding(
       padding: EdgeInsets.zero,

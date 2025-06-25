@@ -1,14 +1,11 @@
 import 'package:warhammer_spearhead_companion_app/domain/faction.dart';
 import 'package:warhammer_spearhead_companion_app/domain/ingamefaction.dart';
-import 'package:warhammer_spearhead_companion_app/domain/ingameunit.dart';
 
 class Player {
   final String _userName;
   IngameFaction? _chosenFaction;
 
   Player(this._userName, this._chosenFaction);
-
-
 
   setChosenFaction(Faction faction) {
     _chosenFaction = IngameFaction.fromFaction(faction);

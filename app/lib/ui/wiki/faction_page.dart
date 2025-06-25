@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
-import '../../utils/localization.dart';
 
 import '../../ui/core/ui/titlebar.dart';
 import '../../domain/faction.dart';
