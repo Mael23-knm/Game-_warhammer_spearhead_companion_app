@@ -70,4 +70,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get next_phase => 'Next phase';
+
+  @override
+  String get back_opponent_info => 'My faction';
 }

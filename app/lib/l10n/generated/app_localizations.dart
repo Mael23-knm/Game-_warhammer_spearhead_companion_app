@@ -220,6 +220,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Next phase'**
   String get next_phase;
+
+  /// No description provided for @back_opponent_info.
+  ///
+  /// In en, this message translates to:
+  /// **'My faction'**
+  String get back_opponent_info;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

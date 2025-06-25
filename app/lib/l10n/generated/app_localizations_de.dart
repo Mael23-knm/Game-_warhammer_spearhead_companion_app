@@ -33,7 +33,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get faction_selection_title => 'Fraktionswahl';
 
   @override
-  String get who_begins_title => 'WWer startet?';
+  String get who_begins_title => 'Wer startet?';
 
   @override
   String get start_game => 'Starte Spiel';
@@ -70,4 +70,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get next_phase => 'Nächste Phase';
+
+  @override
+  String get back_opponent_info => 'Meine Fraktion';
 }

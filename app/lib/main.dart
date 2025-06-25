@@ -37,12 +37,10 @@ void main() async {
     MultiProvider(
       providers: [
         Provider<FactionRepository>.value(value: factionRepository),
-        Provider<GameStateRepository>(
+        ChangeNotifierProvider<GameStateRepository>(
           create: (_) => GameStateRepository(initialGameState: gameStateTest),
         ),
-        ChangeNotifierProvider<LocalPlayerProvider>(
-          create: (_) => LocalPlayerProvider(),
-        ),
+        Provider<LocalPlayerProvider>(create: (_) => LocalPlayerProvider()),
       ],
       child: MainApp(),
     ),

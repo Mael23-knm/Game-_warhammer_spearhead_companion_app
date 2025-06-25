@@ -7,36 +7,36 @@ import 'package:warhammer_spearhead_companion_app/ui/core/theme/colors.dart';
 import 'package:warhammer_spearhead_companion_app/utils/localization.dart';
 
 class IngameButtomNav extends StatelessWidget {
-  const IngameButtomNav({super.key});
-
+  IngameButtomNav(this.opponentView, {super.key});
+  final bool opponentView;
 
   @override
   Widget build(BuildContext context) {
-    GameStateRepository gsRepo =  Provider.of<GameStateRepository>(context);
+    GameStateRepository gsRepo = Provider.of<GameStateRepository>(context);
+
+    backToLocalUserInfo() {
+      GoRouter.of(context).pop();
+    }
 
     onOpponentInfo() {
       GoRouter.of(context).pushNamed(
-      "ingameOpponentFactionScreen",
-      pathParameters: {
-        'gameId': gsRepo.getGameState().getGameId(),
-      },
-    );
+        "ingameOpponentFactionScreen",
+        pathParameters: {'gameId': gsRepo.getGameState().getGameId()},
+      );
     }
+
     onLeaveGame() {
       // TODO add user input to leave
-      GoRouter.of(context).goNamed(
-      "wiki",
-      pathParameters: {},);
+      GoRouter.of(context).goNamed("wiki", pathParameters: {});
     }
+
     onNextPhase() {
       gsRepo.getGameState().getCurrentPhase()?.advancePhase();
 
       GoRouter.of(context).pushNamed(
-      "phaseScreen",
-      pathParameters: {
-        'gameId': gsRepo.getGameState().getGameId(),
-      },
-    );
+        "phaseScreen",
+        pathParameters: {'gameId': gsRepo.getGameState().getGameId()},
+      );
     }
 
     return Container(
@@ -45,11 +45,18 @@ class IngameButtomNav extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
         children: [
           Expanded(
-            child: _navButton(
-              context.loc.opponent_info,
-              onOpponentInfo,
-              AppColors.darkerAppBgColor,
-            ),
+            child:
+                opponentView
+                    ? _navButton(
+                      context.loc.back_opponent_info,
+                      backToLocalUserInfo,
+                      AppColors.darkerAppBgColor,
+                    )
+                    : _navButton(
+                      context.loc.opponent_info,
+                      onOpponentInfo,
+                      AppColors.darkerAppBgColor,
+                    ),
           ),
           Expanded(
             child: _navButton(context.loc.leave_game, onLeaveGame, Colors.red),

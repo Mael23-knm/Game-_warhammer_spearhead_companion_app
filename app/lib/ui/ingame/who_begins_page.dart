@@ -44,7 +44,7 @@ class _WhoBeginsPageState extends State<WhoBeginsPage> {
           _winner =
               _random.nextBool()
                   ? gameState.getHost()
-                  : gameState.getClient() ?? Player("", null);
+                  : gameState.getClient();
           gameState.currentPlayerUsername =
               _winner?.getUsername(); // Gewinner speichern
         });

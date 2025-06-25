@@ -15,7 +15,7 @@
 
   "faction_selection_title": "Fraktionswahl",
 
-  "who_begins_title": "WWer startet?",
+  "who_begins_title": "Wer startet?",
 
   "start_game": "Starte Spiel",
   "phasePageTitle": "Spielphasen",
@@ -28,6 +28,7 @@
   "endOfTurn": "Zugende",
   "leave_game": "Spiel verlassen",
   "opponent_info": "Gegnerinfo",
-  "next_phase": "Nächste Phase"
+  "next_phase": "Nächste Phase",
+  "back_opponent_info": "Meine Fraktion"
 
 }

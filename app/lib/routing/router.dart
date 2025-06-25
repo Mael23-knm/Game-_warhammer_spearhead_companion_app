@@ -77,7 +77,7 @@ GoRouter createRouter(BuildContext context) {
             path: Routes.ingameFaction,
             builder: (context, state) {
               //debugPrint("EXTRA = ${state.extra}");
-              return IngameFactionPage(getGSRepo(context));
+              return IngameFactionPage(getGSRepo(context), false);
             },
           ),
           GoRoute(
@@ -85,7 +85,7 @@ GoRouter createRouter(BuildContext context) {
             path: Routes.ingameFactionOpponent,
             builder: (context, state) {
               //debugPrint("EXTRA = ${state.extra}");
-              return IngameFactionPage(getGSRepo(context), opponentview: true);
+              return IngameFactionPage(getGSRepo(context), true);
             },
           ),
         ],
