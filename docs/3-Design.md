@@ -291,7 +291,7 @@ Der gesamte Designprozess vom Papierprototyp über Figma bis zur Flutter-Impleme
 
 Der Designprozess war insgesamt sehr erfolgreich. Die iterative Vorgehensweise hat nicht nur zur Verbesserung der Usability beigetragen, sondern auch zur Klarheit im Team beigetragen, was Struktur, Designprinzipien und technische Umsetzung betrifft. Durch die direkte Rückkopplung aus Tests und Nutzerfeedback konnte ein durchdachtes, konsistentes und funktionales App-Design realisiert werden.
 
-### 3. **Quellen & Hilfsmittel**
+### **Quellen & Hilfsmittel**
 
 - **KI-Tools für Logo-Design**  
   - `recraft.ai`  
