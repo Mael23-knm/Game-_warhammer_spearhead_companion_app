@@ -48,23 +48,25 @@ class _CardCarousselState extends State<CardCaroussel>
   Widget build(BuildContext context) {
     if (widget.itemlist.isEmpty) return const SizedBox.shrink();
 
-    List<Widget> generatedPages = widget.itemlist.map((item) {
-      if (item is IngameUnit && widget.getPageArgs.isNotEmpty) {
-        return item.getPage(
-          context,
-          zIndex: widget.zIndex,
-          opponentView: widget.getPageArgs['opponentview'],
-        );
-      }
-      return item.getPage(context, zIndex: widget.zIndex);
-    }).toList();
+    List<Widget> generatedPages =
+        widget.itemlist.map((item) {
+          if (item is IngameUnit && widget.getPageArgs.isNotEmpty) {
+            return item.getPage(
+              context,
+              zIndex: widget.zIndex,
+              opponentView: widget.getPageArgs['opponentview'],
+            );
+          }
+          return item.getPage(context, zIndex: widget.zIndex);
+        }).toList();
 
-    final border = widget.zIndex % 2 == 0
-        ? Border.all(color: Colors.transparent, width: 0)
-        : Border.all(
-            color: widget.titleStyle?.color ?? Colors.black54,
-            width: 3,
-          );
+    final border =
+        widget.zIndex % 2 == 0
+            ? Border.all(color: Colors.transparent, width: 0)
+            : Border.all(
+              color: widget.titleStyle?.color ?? Colors.black54,
+              width: 3,
+            );
 
     return Padding(
       padding: EdgeInsets.zero,
@@ -77,7 +79,7 @@ class _CardCarousselState extends State<CardCaroussel>
             decoration: BoxDecoration(
               color: widget.titleStyle?.backgroundColor ?? Colors.transparent,
               borderRadius: BorderRadius.circular(12),
-              border: border,
+              //border: border,
             ),
             child: Text(
               widget.title,

@@ -25,13 +25,16 @@ class _ExpandableTextState extends State<ExpandableText> {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () => setState(() => expanded = !expanded),
-      child: Text(
-        widget.text,
-        style: widget.style,
-        maxLines: expanded ? null : widget.maxLines,
-        overflow: expanded ? TextOverflow.visible : TextOverflow.ellipsis,
-        softWrap: true,
-        textAlign: widget.textAlign,
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(0, 5, 0, 5),
+        child: Text(
+          widget.text,
+          style: widget.style,
+          maxLines: expanded ? null : widget.maxLines,
+          overflow: expanded ? TextOverflow.visible : TextOverflow.ellipsis,
+          softWrap: true,
+          textAlign: widget.textAlign,
+        ),
       ),
     );
   }

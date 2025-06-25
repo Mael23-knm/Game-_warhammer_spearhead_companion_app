@@ -199,7 +199,7 @@ abstract class EntityBase {
 
     return Container(
       alignment: Alignment.center,
-      //padding: const EdgeInsets.fromLTRB(, top, right, bottom),
+      padding: const EdgeInsets.fromLTRB(0, 5, 0, 5),
       decoration: decoration,
 
       //margin: const EdgeInsets.fromLTRB(5, 0, 5, 5),
