@@ -33,11 +33,9 @@ class _CreatePageState extends State<CreatePage> {
     _gameIdController.text = gameState.getGameId();
 
     final localPlayerProvider = Provider.of<LocalPlayerProvider>(context);
-    Player hostPlayer = Player(
-      "HostPlayer",
-      null,
-    );
+    Player hostPlayer = Player("HostPlayer", null);
     localPlayerProvider.setLocalPlayer(hostPlayer);
+    gameState.setHost(hostPlayer);
 
     return Scaffold(
       appBar: Titlebar(context.loc.create_title),
@@ -102,7 +100,9 @@ class _CreatePageState extends State<CreatePage> {
                   const Divider(height: 1),
                   ListTile(
                     leading: Icon(Icons.person, color: Colors.blue),
-                    title: Text("Host: ${localPlayerProvider.localPlayer?.getUsername()}"),
+                    title: Text(
+                      "Host: ${localPlayerProvider.getLocalPlayer()?.getUsername()}",
+                    ),
                     trailing: Icon(Icons.shield),
                   ),
                   ListTile(

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:warhammer_spearhead_companion_app/data/gamestaterepository.dart';
 import 'package:warhammer_spearhead_companion_app/data/localplayerprovider.dart';
@@ -12,6 +11,7 @@ import 'package:warhammer_spearhead_companion_app/domain/weapon.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/cardcaroussel.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/customcard.dart';
 import 'package:warhammer_spearhead_companion_app/ui/core/ui/expandable_text.dart';
+import 'package:warhammer_spearhead_companion_app/ui/core/ui/valuechangerbuttonset.dart';
 
 class IngameUnit extends EntityBase {
   final String _imagePath;
@@ -146,7 +146,7 @@ class IngameUnit extends EntityBase {
       widgetList.add(getTitleContainer(context, firstElement: true));
     }
 
-    widgetList.add(getUnitInfoWidget(context));
+    widgetList.add(getUnitInfoWidget(context, opponentView = opponentView));
     widgetList.add(
       CardCaroussel(
         getWeapons(),
@@ -177,20 +177,22 @@ class IngameUnit extends EntityBase {
   }
 
   Card getStatCard(BuildContext context, {bool opponentView = false}) {
-    Player? localPlayer = Provider.of<LocalPlayerProvider>(context).localPlayer;
+    Player? localPlayer =
+        Provider.of<LocalPlayerProvider>(context).getLocalPlayer();
     GameStateRepository gsRepo = Provider.of<GameStateRepository>(context);
+    Player? currentlyViewedPlayer =
+        opponentView
+            ? gsRepo.findOpponent(localPlayer?.getUsername())
+            : gsRepo.findPlayerByUsername(localPlayer?.getUsername());
 
-    return Card(
-      elevation: 0,
-      color: Colors.transparent,
-
-      child: Padding(
-        padding: const EdgeInsets.all(5),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+    Consumer stats = Consumer<GameStateRepository>(
+      builder: (context, gsRepo, _) {
+        final player = currentlyViewedPlayer;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.center,
           children: [
             Row(
-              mainAxisAlignment: MainAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(
                   Icons.favorite,
@@ -198,36 +200,23 @@ class IngameUnit extends EntityBase {
                 ),
                 // const SizedBox(width: 4),
                 Text(
-                  "Health: $_health",
+                  "Health: ${getHealth()}",
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 // const SizedBox(width: 8),
-                if (!opponentView) ...[
-                  IconButton(
-                    icon: Icon(
-                      Icons.remove,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                    iconSize: 12,
-                    padding: EdgeInsets.zero,
-                    onPressed:
-                        () => gsRepo.decreaseHealth(localPlayer!, getKey()),
-                  ),
-                  IconButton(
-                    icon: Icon(
-                      Icons.add,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                    iconSize: 12,
-                    padding: EdgeInsets.zero,
-                    onPressed:
-                        () => gsRepo.increaseHealth(localPlayer!, getKey()),
-                  ),
-                ],
               ],
             ),
-
+            if (!opponentView) ...[
+              ValueChangerButtonSet(
+                onPressedDecrease:
+                    () => gsRepo.decreaseHealth(player!, getKey()),
+                onPressedIncrease:
+                    () => gsRepo.increaseHealth(player!, getKey()),
+                statIcon: Icons.favorite_border_outlined,
+              ),
+            ],
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(
                   Icons.directions_run,
@@ -235,34 +224,21 @@ class IngameUnit extends EntityBase {
                 ),
                 // const SizedBox(width: 4),
                 Text(
-                  "Move: ${_move.toStringAsFixed(1)}\"",
+                  "Move: ${getMove().toStringAsFixed(1)}\"",
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 // const SizedBox(width: 8),
-                if (!opponentView) ...[
-                  IconButton(
-                    icon: Icon(
-                      Icons.remove,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                    iconSize: 12,
-                    padding: EdgeInsets.zero,
-                    onPressed:
-                        () => gsRepo.decreaseMovement(localPlayer!, getKey()),
-                  ),
-                  IconButton(
-                    icon: Icon(
-                      Icons.add,
-                      color: Theme.of(context).colorScheme.onPrimary,
-                    ),
-                    iconSize: 12,
-                    padding: EdgeInsets.zero,
-                    onPressed:
-                        () => gsRepo.increaseMovement(localPlayer!, getKey()),
-                  ),
-                ],
               ],
             ),
+            if (!opponentView) ...[
+              ValueChangerButtonSet(
+                onPressedDecrease:
+                    () => gsRepo.decreaseMovement(player!, getKey()),
+                onPressedIncrease:
+                    () => gsRepo.increaseMovement(player!, getKey()),
+                statIcon: Icons.directions_run_outlined,
+              ),
+            ],
             RichText(
               text: TextSpan(
                 style: Theme.of(context).textTheme.bodySmall,
@@ -274,7 +250,7 @@ class IngameUnit extends EntityBase {
                     ),
                   ),
                   TextSpan(text: " "),
-                  TextSpan(text: "Save: $_save+"),
+                  TextSpan(text: "Save: ${getSave()}+"),
                 ],
               ),
             ),
@@ -289,17 +265,24 @@ class IngameUnit extends EntityBase {
                     ),
                   ),
                   TextSpan(text: " "),
-                  TextSpan(text: "Control: $_control"),
+                  TextSpan(text: "Control: ${getControl()}"),
                 ],
               ),
             ),
           ],
-        ),
-      ),
+        );
+      },
+    );
+
+    return Card(
+      elevation: 0,
+      color: Colors.transparent,
+
+      child: Padding(padding: const EdgeInsets.all(5), child: stats),
     );
   }
 
-  Widget getUnitInfoWidget(BuildContext context) {
+  Widget getUnitInfoWidget(BuildContext context, bool opponentView) {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -313,7 +296,7 @@ class IngameUnit extends EntityBase {
                 style: Theme.of(context).textTheme.bodySmall,
                 textAlign: TextAlign.center,
               ),
-              getStatCard(context),
+              getStatCard(context, opponentView: opponentView),
             ],
           ),
         ),
@@ -322,14 +305,17 @@ class IngameUnit extends EntityBase {
           child: Column(
             //crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(10),
-                child: Image.asset(
-                  getImagePath(),
-                  fit: BoxFit.scaleDown,
-                  errorBuilder:
-                      (context, error, stackTrace) =>
-                          const Icon(Icons.broken_image),
+              Container(
+                padding: const EdgeInsets.fromLTRB(10, 10, 0, 10),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(10),
+                  child: Image.asset(
+                    getImagePath(),
+                    fit: BoxFit.scaleDown,
+                    errorBuilder:
+                        (context, error, stackTrace) =>
+                            const Icon(Icons.broken_image),
+                  ),
                 ),
               ),
 

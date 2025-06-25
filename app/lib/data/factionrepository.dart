@@ -1,5 +1,6 @@
 import 'package:warhammer_spearhead_companion_app/domain/faction.dart';
 import 'package:warhammer_spearhead_companion_app/utils/json_loader.dart';
+import "dart:math";
 
 class FactionRepository {
   final List<Faction> _factions;
@@ -18,6 +19,12 @@ class FactionRepository {
 
   Faction getFactionByKey(String key) {
     return _factions.firstWhere((f) => f.getKey() == key);
+  }
+
+  Faction getRandomFaction() {
+    final random = Random();
+    int next(int min, int max) => min + random.nextInt(max - min);
+    return _factions[next(0, _factions.length)];
   }
 
   void addFaction(Faction faction) {

@@ -29,6 +29,7 @@
 
   "leave_game": "Leave Game",
   "opponent_info": "Opponent info",
-  "next_phase": "Next phase"
+  "next_phase": "Next phase",
+  "back_opponent_info": "My faction"
 
 }

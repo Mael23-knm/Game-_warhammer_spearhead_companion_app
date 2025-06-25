@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:expandable_page_view/expandable_page_view.dart';
 import 'package:flutter/material.dart';
 import 'package:warhammer_spearhead_companion_app/domain/entity_base.dart';
@@ -15,11 +13,12 @@ class CardCaroussel extends StatefulWidget {
     this.zIndex = 0,
     this.getPageArgs = const {},
   });
+
   final List<EntityBase> itemlist;
   final String title;
   final TextStyle? titleStyle;
   final int zIndex;
-  final Map <dynamic,dynamic> getPageArgs;
+  final Map<dynamic, dynamic> getPageArgs;
 
   @override
   State<CardCaroussel> createState() => _CardCarousselState();
@@ -28,81 +27,72 @@ class CardCaroussel extends StatefulWidget {
 class _CardCarousselState extends State<CardCaroussel>
     with TickerProviderStateMixin {
   late TabController _tabController;
+  late PageController _pageController;
   int _currentPageIndex = 0;
 
   @override
   void initState() {
     super.initState();
-
     _tabController = TabController(length: widget.itemlist.length, vsync: this);
+    _pageController = PageController(initialPage: _currentPageIndex);
   }
 
   @override
   void dispose() {
     _tabController.dispose();
+    _pageController.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
     if (widget.itemlist.isEmpty) return const SizedBox.shrink();
-    List<Widget> generatedPages = [];
-    if (widget.getPageArgs.isNotEmpty && widget.itemlist is List<IngameUnit>) {
 
-      generatedPages = widget.itemlist
-            .map((item) {
-              IngameUnit ingameUnitItem = item as IngameUnit;
-              return ingameUnitItem.getPage(context, zIndex: widget.zIndex, opponentView: widget.getPageArgs['opponentView']);
-              })
-            .toList();
-    }
-    else{
-      generatedPages = widget.itemlist
-            .map((item) => item.getPage(context, zIndex: widget.zIndex))
-            .toList();
-    }
-        widget.itemlist
-            .map((item) => item.getPage(context, zIndex: widget.zIndex))
-            .toList();
+    List<Widget> generatedPages =
+        widget.itemlist.map((item) {
+          if (item is IngameUnit && widget.getPageArgs.isNotEmpty) {
+            return item.getPage(
+              context,
+              zIndex: widget.zIndex,
+              opponentView: widget.getPageArgs['opponentview'],
+            );
+          }
+          return item.getPage(context, zIndex: widget.zIndex);
+        }).toList();
 
-    BoxBorder border =
+    final border =
         widget.zIndex % 2 == 0
             ? Border.all(color: Colors.transparent, width: 0)
             : Border.all(
               color: widget.titleStyle?.color ?? Colors.black54,
               width: 3,
             );
+
     return Padding(
-      padding: EdgeInsets.all(0),
+      padding: EdgeInsets.zero,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         mainAxisSize: MainAxisSize.min,
         children: [
-          SizedBox(
-            width: double.infinity,
-            child: Container(
-              padding: EdgeInsets.all(5),
-              decoration: BoxDecoration(
-                color: widget.titleStyle?.backgroundColor ?? Colors.transparent,
-                borderRadius: BorderRadius.circular(12),
-                border: border,
-              ),
-              child: Text(
-                widget.title,
-                style: widget.titleStyle,
-                textAlign: TextAlign.center,
-              ),
+          Container(
+            padding: const EdgeInsets.all(5),
+            decoration: BoxDecoration(
+              color: widget.titleStyle?.backgroundColor ?? Colors.transparent,
+              borderRadius: BorderRadius.circular(12),
+              //border: border,
+            ),
+            child: Text(
+              widget.title,
+              style: widget.titleStyle,
+              textAlign: TextAlign.center,
             ),
           ),
-
           ExpandablePageView.builder(
+            controller: _pageController,
             onPageChanged: _handlePageChanged,
             itemCount: generatedPages.length,
-            itemBuilder: (context, index) {
-              return generatedPages[index];
-            },
+            itemBuilder: (context, index) => generatedPages[index],
           ),
-
           PageIndicator(
             tabController: _tabController,
             currentPageIndex: _currentPageIndex,
@@ -113,15 +103,18 @@ class _CardCarousselState extends State<CardCaroussel>
     );
   }
 
-  void _handlePageChanged(int currentPageIndex) {
+  void _handlePageChanged(int index) {
     setState(() {
-      _currentPageIndex = currentPageIndex;
-      _tabController.index = currentPageIndex;
+      _currentPageIndex = index;
+      _tabController.index = index;
     });
   }
 
   void _updateCurrentPageIndex(int index) {
-    _tabController.index = index;
-    setState(() => _currentPageIndex = index);
+    _pageController.animateToPage(
+      index,
+      duration: const Duration(milliseconds: 300),
+      curve: Curves.easeInOut,
+    );
   }
 }

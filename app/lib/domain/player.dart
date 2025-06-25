@@ -8,6 +8,8 @@ class Player {
 
   Player(this._userName, this._chosenFaction);
 
+
+
   setChosenFaction(Faction faction) {
     _chosenFaction = IngameFaction.fromFaction(faction);
   }
@@ -15,7 +17,7 @@ class Player {
   IngameFaction? getChosenFaction() {
     return _chosenFaction;
   }
-  
+
   String getUsername() => _userName;
 
   factory Player.fromJson(Map<String, dynamic> json) {

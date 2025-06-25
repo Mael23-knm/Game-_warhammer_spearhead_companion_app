@@ -51,14 +51,13 @@ class _JoinPageState extends State<JoinPage> {
   @override
   Widget build(BuildContext context) {
     final localPlayerProvider = Provider.of<LocalPlayerProvider>(context);
-    Player clientPlayer = Player(
-      "ClientPlayer",
-      null,
-    );
+    Player clientPlayer = Player("ClientPlayer", null);
     localPlayerProvider.setLocalPlayer(clientPlayer);
 
     GameState gameState =
         Provider.of<GameStateRepository>(context).getGameState();
+    gameState.setClient(clientPlayer);
+    
     return Scaffold(
       appBar: Titlebar(context.loc.join_title),
       body: Padding(

@@ -3,19 +3,30 @@ import 'gamephase.dart';
 
 class GameState {
   final String gameId;
-  final Player host;
+  Player host;
   Player? client;
   GamePhase? currentPhase;
   int? roundNr;
   String? currentPlayerUsername;
   List<Player> players = [];
 
-  GameState(this.gameId, this.host, this.client, this.currentPhase, this.roundNr, this.currentPlayerUsername);
+  GameState(
+    this.gameId,
+    this.host,
+    this.client,
+    this.currentPhase,
+    this.roundNr,
+    this.currentPlayerUsername,
+  );
 
   GameState.fromInit(this.gameId, this.host);
 
-  setClient(Player client){
+  setClient(Player client) {
     this.client = client;
+  }
+
+  setHost(Player host) {
+    this.host = host;
   }
 
   initGame(Player beginningPlayer) {
@@ -53,8 +64,7 @@ class GameState {
       'client': getClient()?.toJson(),
       'currentphase': getCurrentPhase()?.toJson(),
       'roundnr': getRoundNr(),
-      'currentplayerusername': getCurrentPlayerUserName()
+      'currentplayerusername': getCurrentPlayerUserName(),
     };
   }
-
 }

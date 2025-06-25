@@ -9,11 +9,11 @@ class CustomCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Color borderColor =
+    /*Color borderColor =
         (zIndex % 2 == 0)
             ? Colors.transparent
             : AppColors.highlightBorderColor1;
-    double borderWidth = (zIndex % 2 == 0) ? 0 : 3;
+    double borderWidth = (zIndex % 2 == 0) ? 0 : 3;*/
     double elevation = (zIndex % 2 == 0) ? 5 : 3;
     double padding = (zIndex % 2 == 0) ? 0 : 5;
 
