@@ -26,6 +26,27 @@ Feedback vom anderen Praktika Team:
 ### Finales Figma Prototype
 ![Warhammer Figma Design](assets/WarhammerFigmaDesign.pdf)
 
+## Adaption des Papier-Prototyps zum finalen Figma-Prototyp
+
+Der finale Figma-Prototyp basiert in weiten Teilen auf dem zuvor erstellten Papier-Prototyp. Viele Layouts und UI-Elemente wurden direkt übernommen und anschließend im Designsystem (Farben, Typografie, Icons) verfeinert.
+
+**Übernommene Elemente:**  
+- Die Join-Game-Seite und fast alle weiteren Screens wurden nahezu unverändert umgesetzt.  
+- Die untere Navigationsleiste wurde ergänzt, ist aber die einzige strukturelle Änderung auf diesen Seiten.  
+- Buttons und Eingabefelder zur Eingabe der Game-ID wurden direkt übernommen.    
+- Die Phase-Screen-Seite wurde inhaltlich übernommen und farblich angepasst.  
+- Die Item-Detailansicht wurde vollständig aus dem Papierprototyp übernommen.  
+- Das definierte Farbschema aus dem Papierprototyp wurde durchgehend umgesetzt.
+
+**Überarbeitete Elemente:**  
+- In der GameLobby wurde ein zusätzliches Menü ergänzt.  
+- Bei der Anzeige der Game-ID in der GameLobby wurde ein Button zum Kopieren der ID hinzugefügt.  
+- Die WhoBegins-Seite wurde vollständig neu gestaltet, um sich visuell besser in das Gesamtdesign einzufügen.
+
+**Fazit:**  
+Die meisten Änderungen betrafen die visuelle Verfeinerung sowie kleinere Erweiterungen zur Verbesserung der Benutzerfreundlichkeit.
+
+
 ### Finales Flutter Design
 ![Wiki](assets/images/Wiki.png)
 ![Wiki2](assets/images/Wiki2.png)
@@ -49,13 +70,13 @@ Tertiärfarbe: #00669C Interaction ![#00669C](https://placehold.co/15x15/00669C/
 
 ### Vorgeschlagenes Farbschema 2
 
-Primäre Farben:
+**Primäre Farben:**
 
 Background #1E2A45 ![#1E2A45](https://placehold.co/15x15/1E2A45/1E2A45.png)
 
 Akzentfarben für Icons usw. #D4AF37 ![#D4AF37](https://placehold.co/15x15/D4AF37/D4AF37.png)
 
-Sekundäre Farben:
+**Sekundäre Farben:**
 
 Text #CCCCCC ![#CCCCCC](https://placehold.co/15x15/CCCCCC/CCCCCC.png)
 
@@ -107,159 +128,174 @@ Dies ist das vorgeschlagene Logo 2, erstellt von ChatGPT (DALLE)
 
 ![Logo-Vorschlag 2 von ChatGPT (DALLE)](assets/images/logo2.png)
 
-## App-Aufgaben zur Bewertung
-
-1. „Finde heraus, wie die Fraktion „Stormcast Eternals“ funktioniert.“
-2. „Stell dir vor, dein Gegner spielt „Skaven“. Nutze die App, um dich darüber zu informieren, was du wissen solltest.“
-3. „Bereite dich auf dein nächstes Spiel mit deiner Lieblingsfraktion vor.“
-4. „Spiele ein komplettes Spiel im Modus der verbundenen App.“
-
 ### Data Flow Diagram
 ![Data Flow Diagram by Max](assets/images/Data_flow_diagram.png)
 
 ### User Flow Diagram
 ![User Flow Diagram by Nick](assets/images/User_flow_diagram.png)
 
-### Test cases and testing process.
-**Testfall 1: Choose Faction** 
+**Anmerkung:**  
+Im Diagramm ist kein zentrales Hauptmenü eingezeichnet, da die Anwendung kein klassisches Hauptmenü besitzt. 
+Der Einstiegspunkt ist die Wiki-Seite, die als Startseite dient. Die Navigation zwischen den Hauptbereichen erfolgt über eine dauerhaft sichtbare Navigationsleiste am unteren Bildschirmrand.(Siehe oben "Finales Flutter Design")
 
-Ziel:  Sicherstellen, dass der Benutzer eine Fraktion aus der verfügbaren Liste korrekt auswählen und speichern kann.
+## Testfälle und Testprozess
 
-Testschritte:
+### Testfall 1: **Fraktion auswählen**
 
--Klicke auf das Dropdown-Menü oder Auswahlfeld für Fraktionen
--Wähle eine Fraktion aus der Liste, z. B. „Adeptus Mechanicus“
--Bestätige die Auswahl
-
-
-**Erwartete Ergebnis:** 
-
-Nur einheitenrelevante Daten dieser Fraktion sind verfügbar (Z.B Einheitsliste)
-Die Armee wird regelkonform validiert basierend auf der gewählten Fraktion
-
-**Testfall 2: Phase Screen **
-
--Ziel: Sicherstellen, dass der Phase-Screen die Spielphasen in korrekter Reihenfolge darstellt und Benutzer sauber von einer Phase zur nächsten wechseln kann
-
- wir nehmen an dass der Spiel schon gestartet hat, dass die Armee schon erstellt sind und dass Spieler im aktiver spielmodus sind
+**Ziel:**  
+Sicherstellen, dass Nutzer:innen eine Fraktion korrekt auswählen und speichern können.
 
 **Testschritte:**
 
--Starte ein neues Spiel
--Öffne den Phase Screen
--Überprüfe die angezeigten Phasen (Reihenfolge siehe unten)
--Klicke auf „Nächste Phase“
--Wiederhole, bis alle Phasen durchlaufen sind
--Versuche, von der letzten Phase wieder zur ersten zu wechseln
+- Dropdown-Menü zur Fraktionsauswahl öffnen  
+- „Adeptus Mechanicus“ (oder andere) auswählen  
+- Auswahl bestätigen
+
+**Erwartetes Ergebnis:**
+
+- Nur einheitenrelevante Daten dieser Fraktion sind sichtbar  
+- Armee-Validierung erfolgt korrekt auf Basis der Auswahl
+
+---
+
+### Testfall 2: **Phase Screen**
+
+**Ziel:**  
+Sicherstellen, dass der Phase-Screen alle Spielphasen korrekt und in Reihenfolge darstellt.
+
+**Testvoraussetzung:**  
+Spiel wurde gestartet, Armeen erstellt, Spieler:innen befinden sich im aktiven Spielmodus.
+
+**Testschritte:**
+
+1. Neues Spiel starten  
+2. Phase-Screen öffnen  
+3. Phasen prüfen  
+4. „Nächste Phase“-Button betätigen  
+5. Durch alle Phasen navigieren  
+6. Rücksprung zur ersten Phase testen
 
 **Erwartete Phasenreihenfolge:**
 
-1-Start of Turn 
-2-Hero Phase
-3-Movement Phase
-4-Shooting Phase
-5-Charge Phase
-6-Combat Phase
-7-End of Turn
+1. Start of Turn  
+2. Hero Phase  
+3. Movement Phase  
+4. Shooting Phase  
+5. Charge Phase  
+6. Combat Phase  
+7. End of Turn
 
-Erwartete Ergebnis:
--Alle Phasen werden korrekt angezeigt
-- Der Spieler kann per Button Phase wechseln
-- UI zeigt deutlich, in welcher Phase sich der Spieler befindet
+**Erwartetes Ergebnis:**
 
-## Demo
+- Alle Phasen werden angezeigt  
+- Phase-Wechsel per Button möglich  
+- UI zeigt die aktive Phase deutlich an
+
+## App-Aufgaben zur Bewertung
+
+### Evaluierte Nutzungsszenarien
+
+1. **„Finde heraus, wie die Fraktion Stormcast Eternals funktioniert.“**  
+   → Nutzer:innen konnten gezielt über die Wiki-Ansicht Fraktionsdetails recherchieren.
+
+2. **„Stell dir vor, dein Gegner spielt Skaven.“**  
+   → Die App bot schnellen Zugriff auf gegnerische Stärken und Schwächen über das Wiki.
+
+3. **„Bereite dich auf dein nächstes Spiel mit deiner Lieblingsfraktion vor.“**  
+   → Armee-Erstellung, Einheiten-Infos und strategische Phasenansicht wurden erfolgreich genutzt.
+
+4. **„Spiele ein komplettes Spiel im Modus der verbundenen App.“**  
+   → Spieler:innen konnten mit ihrer Armee durch die Spielphasen geführt werden.
+
+## Erkenntnisse aus UI-Tests
+
+### 1. **Suchfunktion & Wiki-Zugriff**
+
+- Der ursprüngliche **Search-Button** wurde leicht übersehen  
+  → **Verbesserung**: Suchleiste prominent platzieren
+- Die **Longpress-Funktion** zur Fraktionsinfo war unklar  
+  → **Alternative**: Kontextmenü per Klick oder Info-Icon neben dem Fraktionsnamen
+
+---
+
+### 2. **Präsentation & Navigation**
+
+- Einheitenansicht wurde als unübersichtlich empfunden  
+  → **Verbesserung**: Überarbeitung des Layouts  
+
+---
+
+### 3. **Farben, Schrift & Logo**
+
+- Zwei alternative **Farbpaletten** getestet:  
+  1. Kräftiger Kontrast (#36009C vs. #00669C)  
+  2. Dunkler Hintergrund mit Goldakzenten (#1E2A45 + #D4AF37)
+- Schriften:  
+  - **Inter** (Lesbarkeit)  
+  - **Cinzel** (thematisch passend)
+- Logos:  
+  - Vorschlag 1 via **recraft.ai**  
+  - Vorschlag 2 via **ChatGPT (DALL·E)**  
+
+## Reflexion: Methoden & Vorgehen
+
+### 1. **Einsatz der Prototypen**
+
+- **Papierprototyp** (Low-Fidelity)  
+  ✔ Schnell, günstig, gutes Feedback (z. B. Longpress-Problematik)  
+  ✖ Kaum Interaktionen möglich
+
+- **Figma** (High-Fidelity)  
+  ✔ Visuelles UI-Feedback, Navigation testbar  
+  ✖ Keine echte Logik (z. B. Armeeprüfung bleibt simuliert)
+
+- **Flutter** (Umsetzung)  
+  ✔ Funktionsfähig, testbare Interaktionen  
+  ✖ Höherer Änderungsaufwand, technisches Know-how notwendig
+
+### 2. **Sinnhaftigkeit der Prototypen**
+
+- Ja, die Prototypen waren extrem hilfreich:  
+  → Frühzeitiges Identifizieren von UX-Problemen  
+  → Iterative Verbesserung möglich  
+  → Visuelle und funktionale Entscheidungen wurden fundiert getroffen
 
 
+## Reflexion des Designprozesses
 
-# Zusammenfassung der wichtigsten Erkenntnisse und Anpassungen (Reflexion auf den UI-Test):
-Beim UI-Test und durch Rückmeldungen aus der Nutzung des Paper-Prototyps ergaben sich mehrere Verbesserungspotenziale in Bezug auf Benutzerführung, visuelle Gestaltung und Funktionsverständnis:
+Der gesamte Designprozess vom Papierprototyp über Figma bis zur Flutter-Implementierung ermöglichte eine strukturierte und iterative Entwicklung der Benutzeroberfläche. Dabei wurden verschiedene Erkenntnisse gewonnen und gezielte Anpassungen vorgenommen.
 
-## 1. Suchfunktion und Wiki-Zugriff:
+### Iterative Entwicklung mit klaren Schritten
 
-Der aktuelle Search Button im Wiki wurde von Testpersonen leicht übersehen.
+- **Papierprototyp**:  
+  Diente als erste Visualisierung der Grundidee. Die einfache Darstellung ermöglichte es, frühzeitig strukturelle Probleme und Missverständnisse im UI zu identifizieren. Rückmeldungen anderer Teams halfen dabei, Designentscheidungen zu überdenken.
 
-Verbesserungsvorschlag: Eine prominentere Suchleiste statt eines Buttons.
+- **Figma-Prototyp**:  
+  In Figma wurde das Design deutlich verfeinert. Hier erfolgte die Umsetzung des Farbschemas, der finalen Typografie und der Seitenstruktur. Besonders positiv war, dass viele Elemente aus dem Papierprototyp direkt übernommen werden konnten etwa die Join-Game- und Phase-Seiten und nur vereinzelt visuelle oder funktionale Anpassungen notwendig waren (z. B. neue WhoBegins-Seite, ergänzte Navigationsleiste).
 
-Die Longpress-Funktion zur Fraktionsinfo war unklar. Stattdessen wurde vorgeschlagen, ein Kontextmenü oder ein Bottom-Sheet über einen einfachen Klick zu öffnen – z. B. mit Verlinkung zum Wiki oder einer kurzen Fraktionsinfo.
+- **Flutter-Implementierung**:  
+  Die technische Umsetzung in Flutter ermöglichte schließlich echte Interaktivität. Die Nutzerführung, das Layout und die Farben wurden wie im Figma-Prototyp übernommen. Einige Elemente etwa QR-Code-Funktionalitäten oder das Menü in der GameLobby konnten jetzt praktisch erlebbar gemacht und getestet werden.
 
-Ergänzend: Ein Info-Icon neben dem Fraktionsnamen wäre intuitiver als eine versteckte Longpress-Funktion.
+### Stärken des Prozesses
 
-## 2. Präsentation & Navigation:
+- Die **frühe Nutzerperspektive** durch Feedbackrunden war entscheidend für das Herausarbeiten intuitiver UI-Elemente.
+- Der **schrittweise Aufbau der Prototypen** hat sich bewährt: vom einfachen Skizzen-Feedback bis zur nutzbaren App.
+- Die **Wahl eines konsistenten Farbschemas** sowie der gezielte Einsatz von Typografie und Iconografie haben dem UI ein professionelles und thematisch passendes Erscheinungsbild verliehen.
 
-Die Detailansicht der Einheiten wurde als unübersichtlich empfunden. Hier wird eine Überarbeitung des Layouts angestrebt.
+### Herausforderungen & Zeitfresser
 
-Ein Hauptmenü oder Tutorial fehlt derzeit und wurde mehrfach als notwendig genannt, besonders für Erstnutzer:innen.
+- Manche Ideen wirkten auf Papier funktional, erwiesen sich aber in der realen Anwendung als unpraktisch
+- Der Aufwand für Änderungen nahm mit jedem Schritt zu. Änderungen, die im Papier noch in Sekunden machbar waren, mussten in Flutter technisch geplant und umgesetzt werden.
 
-## 3. Farben, Schrift & Logo:
+### Fazit
 
-Zwei alternative Farbpaletten wurden vorgeschlagen – eine mit kräftigen Kontrasten (#36009C vs. #00669C), die andere mit dunklem Hintergrund und goldfarbenen Akzenten (#1E2A45 + #D4AF37).
+Der Designprozess war insgesamt sehr erfolgreich. Die iterative Vorgehensweise hat nicht nur zur Verbesserung der Usability beigetragen, sondern auch zur Klarheit im Team beigetragen, was Struktur, Designprinzipien und technische Umsetzung betrifft. Durch die direkte Rückkopplung aus Tests und Nutzerfeedback konnte ein durchdachtes, konsistentes und funktionales App-Design realisiert werden.
 
-Als Schriften wurden Inter (für Lesbarkeit) und Cinzel (für thematische Wirkung) gewählt.
+### **Quellen & Hilfsmittel**
 
-Zwei Logo-Vorschläge stammen aus recraft.ai und ChatGPT (DALL·E), die noch weiter evaluiert werden.
-
-## 4. Evaluierte Aufgaben (App-Tasks):
-Die folgenden Nutzungsszenarien wurden erfolgreich getestet:
-
-Fraktionsinformationen abrufen („Stormcast Eternals“)
-
-Strategische Infos zu Gegnerfraktionen finden („Skaven“)
-
-Spielvorbereitung mit Lieblingsfraktion
-
-Komplettes Spiel im vernetzten Modus durchführen
-
-
-1. Gedanken zu den Methoden : 
-
-Die Prototyping-Methoden (Papierprototyp, Figma, Flutter) waren sinnvoll und effektiv, um frühzeitig Feedback zu sammeln und die Benutzerfreundlichkeit zu testen:
-
-- Papierprototyp (Low-Fidelity):
-
-✔ Schnell & kostengünstig – Erlaubte frühe Tests ohne Code.
-
-✔ Direktes Feedback (z. B. unklare Longpress-Funktion, Suchbutton-Problem).
-
-✖ Limitiert für Interaktionen – Manche Funktionen (z. B. dynamische Menüs) waren schwer darstellbar.
-
-- Figma (High-Fidelity Prototyp):
-
-✔ Realistischere UI-Interaktionen (z. B. Phasenwechsel, Fraktionsauswahl).
-
-✔ Visuelles Feedback (Farben, Schriftarten, Layout).
-
-✖ Keine echte Logik – Funktionen wie Armee-Validierung blieben abstrakt.
-
-- Flutter (Finales Design):
-
-✔ Funktionsfähiger Prototyp – Näher am Endprodukt.
-
-✔ Testfälle überprüfbar (z. B. Phasenablauf, Fraktionsfilter).
-
-✖ Mehr Aufwand für Änderungen im Vergleich zu Figma/Papier.
-
-2. Sinnhaftigkeit der Prototypen :
-
-Ja, sie waren sehr hilfreich!
-
-Frühe Usability-Probleme wurden erkannt (z. B. Suchfunktion, Longpress-Unklarheit).
-
-Iterative Verbesserung durch Feedback (z. B. Kontextmenü statt Longpress, bessere Einheiten-Darstellung).
-
-Visuelle Entscheidungen (Farben, Schriftarten, Logo) konnten fundiert getroffen werden.
-
-3. Verwendete Quellen/Hilfsmittel : 
-
-AI-Tools für Logo-Design:2
-
-recraft.ai → Logo-Vorschlag 1
-
-ChatGPT (DALL·E) → Logo-Vorschlag 2
-
-Müssen in lit.bib referenziert werden (z. B. als "Generierte Logos mittels KI-Tool").
-
-- Farb- & Schriftwahl:
-
-Google Fonts (Inter, Cinzel) → Korrekte Links in der Dokumentation angeben.
-
-Farbpaletten-Tools (z. B. Adobe Color) → Falls verwendet, referenzieren.
+- **KI-Tools für Logo-Design**  
+  - `recraft.ai`  
+  - `ChatGPT (DALL·E)`
+- **Farb- & Schriftwahl**  
+  - `Google Fonts`: [Inter](https://fonts.google.com/specimen/Inter), [Cinzel](https://fonts.google.com/specimen/Cinzel)  
+  - Farbpaletten-Tools: z. B. Adobe Color  
