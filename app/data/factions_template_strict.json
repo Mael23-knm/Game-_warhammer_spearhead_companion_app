@@ -705,6 +705,622 @@
           "keywords": ["RegimentAbility"]
         }
       ]
+    },
+    {
+      "key": "Cities of Sigmar",
+      "title": "Cities of Sigmar",
+      "description": "Although, at its core, the tactical doctrine of Sigmar’s mortal armies relies upon massed repower and defence in depth, there are times when Freeguild commanders must be more exible. On occasions where the deployment of a full army corps is not viable, smaller formations such as the Castelite Company will be dispatched to seize vital ground and defend it against threats.",
+      "keywords": ["Order"],
+      "imagePath": "assets/Icons/CoS_Icon.jpg",
+      "units": [
+        {
+          "key": "CoS_unit_1",
+          "imagePath": "assets/CoS/Cavalier-Marshal.jpg",
+          "title": "Freeguild Cavalier-Marshal",
+          "description": "Every Cavalier-Marshal is trained to be bold and aggressive, taking the ght to the foe when they are at their weakest. Nigh unstoppable on the charge, they gallop hard into the enemy ahead of their soldiers, collapsing battlelines in a single decisive attack even as they spur their fellow Sigmarites into battle with rousing calls to action.",
+          "keywords": ["Hero", "Cavalry"],
+          "count": 1,
+          "health": 7,
+          "move": 10.0,
+          "save": 3,
+          "control": 2,
+          "weapons": [
+            {
+              "key": "Cavalier-Marshal_weapon_1",
+              "title": "Dragoon Pistol",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Ranged",
+              "range": 10,
+              "attacks": "2",
+              "hit": 3,
+              "wound": 4,
+              "rend": 1,
+              "damage": "1",
+              "ability": "Shoot in combat"
+            },
+            {
+              "key": "Cavalier-Marshal_weapon_2",
+              "title": "Master-forged Longsword",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "5",
+              "hit": 3,
+              "wound": 4,
+              "rend": 1,
+              "damage": "2",
+              "ability": ""
+            },
+            {
+              "key": "Cavalier-Marshal_weapon_3",
+              "title": "Warhorse's Steel-shod hooves",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "2",
+              "hit": 5,
+              "wound": 3,
+              "rend": 0,
+              "damage": "1",
+              "ability": "Companion"
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Cavalier-Marshal_Ability_1",
+              "occurrence": "Your Hero Phase",
+              "title": "Decisive Commander",
+              "description": "In the face of the oncoming enemy, Freeguild Marshals employ rousing oratory to inspire their soldiers to stand strong in the name of Sigmar.",
+              "effect": "On a 2+, pick 1: On Your Feet!: If the target unit is not in combat, you can return D3 slain models to it. Yield No Quarter!: Add 3 to the target unit’s control score until the start of your next turn.",
+              "declare": "Pick a friendly Freeguild Steelhelms unit wholly within 12' of this unit to be the target and roll a dice.",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "possibleGeneralEnhancements": [
+            {
+              "key": "Cavalier-Marshal_Enhancement_1",
+              "occurrence": "Once per game, Start of any turn",
+              "title": "Flask of Lethisan Darkwater",
+              "description": "Sourced from the lakewaters of the city of Lethis, when this potion is carefully sipped, its black liquid soothes the body and soul.",
+              "effect": "Heal (D6) your general.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Cavalier-Marshal_Enhancement_2",
+              "occurrence": "Passive",
+              "title": "Heirloom Blade",
+              "description": "Wielded in countless battles, the edge of this blade is as keen as the day it was forged",
+              "effect": "Add 1 to the Rend characteristic of your general’s Master-forged Longsword.",
+              "declare": "Passive",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Cavalier-Marshal_Enhancement_3",
+              "occurrence": "End of any turn",
+              "title": "Brazier of holy flame",
+              "description": "The torch borne by this champion symbolises the light of civilisation being carried forth into the darkness of the wilds, a sacred act that emboldens those who march alongside them",
+              "effect": "You can return up to D3 models to that unit",
+              "declare": "Pick a friendly Freeguild Steelhelms unit within your general's combat range.",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Cavalier-Marshal_Enhancement_4",
+              "occurrence": "passive",
+              "title": "Glimmering",
+              "description": "The glinting facets of this tiny fragment of Mallus offer fleeting glimpses of the future",
+              "effect": "Each phase, you can re-roll 1 hit roll, or 1 wound roll, or 1 save-roll for your general",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            }
+          ],
+          "isGeneral": true
+        },
+        {
+          "key": "CoS_unit_2",
+          "imagePath": "assets/CoS/Steelhelms.jpg",
+          "title": "Freeguild Steelhelms",
+          "description": "While the hard-slogging Freeguild Steelhelms are oen individually outmatched by the myriad threats they face in their mission to retake the realms, they have three things on their side: discipline, gutsy determination and their faith in Sigmar.",
+          "keywords": ["infantry, Reinforcements"],
+          "count": 10,
+          "health": 1,
+          "move": 5.0,
+          "save": 4,
+          "control": 1,
+          "weapons": [
+            {
+              "key": "Steelhelm_weapon_1",
+              "title": "Freeguild weapon",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "2",
+              "hit": 4,
+              "wound": 4,
+              "rend": 0,
+              "damage": "1",
+              "ability": ""
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Steelhelm_ability",
+              "occurrence": "Your movement Phase",
+              "title": "Consecrate the land",
+              "description": "Bellowing Sigmarite hymns, the Battle Priest who accompanies the Steelhelms purges the taint of Chaos from the land and consecrates it in the name of the God-King.",
+              "effect": "On a 3+, that objective is considered by you to be consecrated. Friendly units have Ward (6+) while they are contesting a consecrated objective. If your opponent gains control of a consecrated objective, it is no longer consecrated.",
+              "declare": "If this unit is contesting an objective you control that is not contested by any enemy models, roll a dice.",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "isGeneral": false
+        },
+        {
+          "key": "CoS_unit_3",
+          "imagePath": "assets/CoS/Cavaliers.jpg",
+          "title": "Freeguild Cavaliers",
+          "description": "The battleeld shakes as the heavy cavalry of the Sigmarite cities make their charge. No idle jousters are the Freeguild Cavaliers but men and women hardened by bitter experience and keen to take out their wrath on the enemies of the God-King.",
+          "keywords": ["Cavalry"],
+          "count": 5,
+          "health": 3,
+          "move": 10.0,
+          "save": 3,
+          "control": 1,
+          "weapons": [
+            {
+              "key": "Cavalier_weapon_1",
+              "title": "Cavalier weapon",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "3",
+              "hit": 4,
+              "wound": 4,
+              "rend": 1,
+              "damage": "1",
+              "ability": "Charge (+1 Damage)"
+            },
+            {
+              "key": "Cavalier_weapon_2",
+              "title": "Warhorse's Steel-shod Hooves",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "2",
+              "hit": 5,
+              "wound": 3,
+              "rend": 0,
+              "damage": "1",
+              "ability": "Companion"
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Cavalier_ability",
+              "occurrence": "Any Charge Phase",
+              "title": "Devastating Charge",
+              "description": "undering across the battleeld, the Cavaliers build up momentum before smashing deep into the enemy’s ranks, laying about themselves with blade, axe, hammer and flail.",
+              "effect": "On a 2+, inflict D3 mortal damage on the target.",
+              "declare": "If this unit charged this phase, pick an enemy unit in combat with it to be the target and roll a dice.",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "isGeneral": false
+        },
+        {
+          "key": "CoS_unit_4",
+          "imagePath": "assets/CoS/Ironweld.jpg",
+          "title": "Ironweld Great Cannon",
+          "description": "The massive artillery pieces known as Ironweld Great Cannons act as the bastions of the Castelite formations. Protected by thick oaken gun- shields axed to the weapon’s fore, the crew tirelessly load and reload their weapon to ensure the barrage upon the enemy is relentless.",
+          "keywords": ["War Machine"],
+          "count": 1,
+          "health": 8,
+          "move": 3.0,
+          "save": 4,
+          "control": 2,
+          "weapons": [
+            {
+              "key": "Ironweld_weapon_1",
+              "title": "Great Cannon: Cannonball",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Ranged",
+              "range": 24,
+              "attacks": "2",
+              "hit": 4,
+              "wound": 2,
+              "rend": 2,
+              "damage": "D3+2",
+              "ability": ""
+            },
+            {
+              "key": "Ironweld_weapon_2",
+              "title": "Great Cannon: Grapeshot",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Ranged",
+              "range": 12,
+              "attacks": "5",
+              "hit": 3,
+              "wound": 3,
+              "rend": 1,
+              "damage": "2",
+              "ability": ""
+            },
+            {
+              "key": "Ironweld_weapon_3",
+              "title": "Crews tools and Sidearms",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "2",
+              "hit": 4,
+              "wound": 4,
+              "rend": 0,
+              "damage": "1",
+              "ability": ""
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Ironweld_ability",
+              "occurrence": "Passive",
+              "title": "Shot and Shell",
+              "description": "The engineers of the Ironweld Arsenal have developed different ammunition for the Great Cannon to fire.",
+              "effect": "Each time this unit uses a Shoot ability, choose either the Cannonball or Grapeshot weapon characteristics for all the attacks it makes with its Great Cannon. The Cannonball can only be chosen if this unit has not used a Move ability that turn.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "isGeneral": false
+        }
+      ],
+      "battletraits": [
+        {
+          "key": "CoS_battletrait",
+          "occurrence": "Once per Battle round, Start of Battle Round",
+          "title": "The Officar's Order",
+          "description": "Reading the flow of battle, a ranking Freeguilder dispatches an order that could well turn the tide in the Sigmarites’ favour.",
+          "effect": "Effect: When you use the command on that card, it is not discarded but returns to your hand. Your opponent can check the information on it before it returns to your hand. The card goes back to being a normal battle tactic card, with the exception that you cannot use the command on it in the same phase it went back into your hand. If you did not use the command on the card you separated, you can still score the battle tactic on it at the end of your turn as normal if you met its conditions. If you do so, discard it as normal. If you neither used the command nor scored the battle tactic on the card, it automatically returns to your hand at the end of your turn. Designer’s Note:  is ability essentially lets you use a command ‘ for free’, but you have to choose the command at the start of the battle round, so it requires some planning ahead!",
+          "declare": "Pick a battle tactic card in your hand and place it face-down separately next to your other battle tactic cards.  e information on it is still hidden from your opponent but make it clear which card is separate. The card stays separate until you use the command on it or score the battle tactic on it as described below.",
+          "usedBy": "",
+          "keywords": ["Battletrait"]
+        }
+      ],
+      "regimentabilities": [
+        {
+          "key": "CoS_regimentability_1",
+          "occurrence": "Once Per Battle, Your Charge phase",
+          "title": "For Sigmar, Charge!",
+          "description": "With their blade raised high, the Marshal signals the charge of the Cavaliers.",
+          "effect": "Friendly Cavalry units that charge this phase have Strike-first this turn.",
+          "declare": "Use this ability before and Charge abilities are used this phase",
+          "usedBy": "",
+          "keywords": ["RegimentAbility"]
+        },
+        {
+          "key": "CoS_regimentability_2",
+          "occurrence": "Once per Battle, enemy Shooting phase",
+          "title": "Ironweld Discipline",
+          "description": "With nerves of steel, the crew of the Great Cannon prepare to fire even as enemies close in on all sides",
+          "effect": "It can use the 'Shoot' ability as if it were your shooting phase",
+          "declare": "Pick your Ironweld Great Cannon to use this ability",
+          "usedBy": "",
+          "keywords": ["RegimentAbility"]
+        }
+      ]
+    },
+    {
+      "key": "Flesh eater courts",
+      "title": "Flesh eater courts",
+      "description": "Hark! For when the noble liege of the lands wishes to survey their domain or embark upon a mighty quest, they will bring with them a royal entourage. After all, it would never do for a true monarch to be seen without their loyal bodyguard, courtly knights mounted upon winged steeds and the saintly paladins at their beck and call. Should they encounter villains or curs on their procession, why, such evil-doers must be struck down – and a grand feast held to mark the victory...",
+      "keywords": ["Death"],
+      "imagePath": "assets/Icons/FEC_Icon.jpg",
+      "units": [
+        {
+          "key": "FEC_unit_1",
+          "imagePath": "assets/FEC/Archregent.jpg",
+          "title": "Abhorrant Archregent",
+          "description": "The vampiric abhorrants known as Archregents are amongst the most powerful of all their degenerate brood. Through crazed bloodlust and the sheer force of their deluded will, they have bound vast cannibal empires to them, and they command the loyalty of innumerable gibbering ghouls.",
+          "keywords": ["Hero", "Infantry", "Ward(6+)"],
+          "count": 1,
+          "health": 6,
+          "move": 6.0,
+          "save": 5,
+          "control": 2,
+          "weapons": [
+            {
+              "key": "Archregent_weapon_1",
+              "title": "Gory Talons and Fangs",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "5",
+              "hit": 3,
+              "wound": 3,
+              "rend": 1,
+              "damage": "2",
+              "ability": ""
+            }           
+          ],
+          "abilities": [
+            {
+              "key": "Archregent_Ability_1",
+              "occurrence": "Your Hero Phase",
+              "title": "Deranged Transformation",
+              "description": "Wielding the power of their curse, the abhorrant causes the limbs of a nearby pack to bulge and lengthen, allowing the creatures to charge forwards at a furious pace.",
+              "effect": "On a 6+, until the start of your next turn, add 2 to the target’s Move characteristic and add 1 to wound rolls for its attacks.",
+              "declare": "Pick a visible friendly unit wholly within 18 of this unit to be the target, then make a casting roll of 2D6.",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "possibleGeneralEnhancements": [
+            {
+              "key": "Archregent_Enhancement_1",
+              "occurrence": "Passive",
+              "title": "Ulguan Cloak",
+              "description": "This Archregent is shrouded by an aura of darkness – holiness, as they would see it – which makes them dicult to target.",
+              "effect": "Your general is not visible to enemy models that are more than 12 away from them.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Archregent_Enhancement_2",
+              "occurrence": "Once per Battle, Your Hero Phase",
+              "title": "Blood-River Chalice",
+              "description": "The Archregent guzzles from a bloodstained chalice, roaring as their deathless form swells with restored vitality.",
+              "effect": "Heal (2D3) your general.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Archregent_Enhancement_3",
+              "occurrence": "Your Hero Phase",
+              "title": "Rousing Oration",
+              "description": "The Archregent looses a soul-chilling howl, which is perceived as an inspiring call to gallantry by their deranged followers.",
+              "effect": "Roll a dice for each friendly unit wholly within 12 of your general. Do not roll a dice for your general. For each 5+, give 1 noble deeds point to your general.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            },
+            {
+              "key": "Archregent_Enhancement_4",
+              "occurrence": "Your Hero Phase",
+              "title": "Crimson Victuals",
+              "description": "Hissing an incantation, the Archregent saps the life essence of nearby foes.",
+              "effect": "On a 6+, inict D3 mortal damage on the target. Then, if your Cryptguard unit is within 6 of the target, you can return 1 slain model to your Cryptguard unit for each damage point allocated by this ability.",
+              "declare": "Pick a visible enemy unit within 18 of your general to be the target, then make a casting roll of 2D6.",
+              "usedBy": "",
+              "keywords": ["Enhancement"]
+            }
+          ],
+          "isGeneral": true
+        },
+        {
+          "key": "FEC_unit_2",
+          "imagePath": "assets/FEC/Cryptguard.jpg",
+          "title": "Cryptguard",
+          "description": "Cryptguard are drawn from the cannibal ‘serfs’ of an abhorrant’s kingdom. Each has impressed their liege through some great feat of endurance – perhaps catching a blade intended for the vampire, deliberately or otherwise. As a reward, they are inducted into their monarch’s bodyguard, given better scraps from the feasting table and a pick of weapons from the royal armoury – relics that have long been steeped in a miasma of madness.",
+          "keywords": ["infantry, Reinforcements, Ward(5+)"],
+          "count": 10,
+          "health": 1,
+          "move": 6.0,
+          "save": 6,
+          "control": 1,
+          "weapons": [
+            {
+              "key": "Cryptguard_weapon_1",
+              "title": "Cursed WeaponFreeguild weapon",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "3",
+              "hit": 4,
+              "wound": 4,
+              "rend": 1,
+              "damage": "1",
+              "ability": ""
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Cryptguard_ability",
+              "occurrence": "Passive",
+              "title": "Royal Bodyguard",
+              "description": "In battle, it falls to the tenacious Cryptguard to form a half-living shield for their vampiric overlords.",
+              "effect": "Add 1 to ward rolls for friendly Heroes that are wholly within this unit’s combat range.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "isGeneral": false
+        },
+        {
+          "key": "FEC_unit_3",
+          "imagePath": "assets/FEC/Morbheg.jpg",
+          "title": "Morbheg Knights",
+          "description": "The Morbheg Knights believe themselves to be proud and chivalric warriors mounted upon noble feathered steeds of the sky. is could not be further from the truth, for their mounts are in fact vile Nightshriekers, the latter-day spawn of Morbheg – ancient godbeast sire to all chiropteran beasts.",
+          "keywords": ["Cavalry", "Fly", "Ward(6+)"],
+          "count": 3,
+          "health": 4,
+          "move": 12.0,
+          "save": 4,
+          "control": 1,
+          "weapons": [
+            {
+              "key": "Morbheg_weapon_1",
+              "title": "Grisly Lance",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "2",
+              "hit": 3,
+              "wound": 4,
+              "rend": 1,
+              "damage": "1",
+              "ability": "Charge (+1 Damage)"
+            },
+            {
+              "key": "Morbheg_weapon_2",
+              "title": "Nightshrieker's Claws and Teeth",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "3",
+              "hit": 4,
+              "wound": 3,
+              "rend": 1,
+              "damage": "2",
+              "ability": "Companion"
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Morbheg_ability",
+              "occurrence": "Passive",
+              "title": "Predator's Pounce",
+              "description": "Though they lack the power of true fight, Nightshriekers can leap clean over obstacles and the heads of the foe, allowing Morbheg Knights to strike and disengage at will.",
+              "effect": "This unit can use Charge abilities even if it used a Retreat ability in the same turn. In addition, no mortal damage is inflicted on this unit when it uses Retreat abilities.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "isGeneral": false
+        },
+        {
+          "key": "FEC_unit_4",
+          "imagePath": "assets/FEC/Varghulf.jpg",
+          "title": "Varghulf Courtier",
+          "description": "In the eyes of the ghouls, Varghulfs are saintly warriors, aglow with divine power. Undeniably, they are amongst the most monstrous examples of the abhorrant bloodline, misbegotten horrors whose lust for blood and meat has overwhelmed whatever trace of self-control that remained.",
+          "keywords": ["Hero", "Infantry", "Ward(6+"],
+          "count": 1,
+          "health": 8,
+          "move": 10.0,
+          "save": 5,
+          "control": 2,
+          "weapons": [
+            {
+              "key": "Varghulf_weapon_1",
+              "title": "Immense Claws",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "7",
+              "hit": 4,
+              "wound": 3,
+              "rend": 1,
+              "damage": "2",
+              "ability": ""
+            },
+            {
+              "key": "Varghulf_weapon_2",
+              "title": "Dagger-like Fangs",
+              "description": " ",
+              "keywords": [" "],
+              "type": "Melee",
+              "range": 0,
+              "attacks": "1",
+              "hit": 3,
+              "wound": 2,
+              "rend": 2,
+              "damage": "3",
+              "ability": ""
+            }
+          ],
+          "abilities": [
+            {
+              "key": "Varghulf_ability",
+              "occurrence": "End of any turn",
+              "title": "Victory Feast",
+              "description": "A Varghulf rampages through the enemy’s ranks at will, its wounds sealing with unholy rapidity as it guzzles the flesh of the savaged foe.",
+              "effect": "If any models were slain by this unit this turn, Heal (D6) this unit, and this unit can immediately use the ‘Retreat’ ability without any mortal damage being inicted on it.",
+              "declare": "",
+              "usedBy": "",
+              "keywords": ["Ability"]
+            }
+          ],
+          "isGeneral": false
+        }
+      ],
+      "battletraits": [
+        {
+          "key": "FEC_battletrait_1",
+          "occurrence": "Passive",
+          "title": "Noble Deeds",
+          "description": "Each member of a ghoulish court is constantly seeking to prove their valour by performing worthy exploits on the battleeld.",
+          "effect": "Each time a friendly Hero uses a Fight ability, after its attacks have been resolved, give that Hero a number of noble deeds points equal to the number of damage points allocated by that ability. Each Hero can have a maximum of 6 noble deeds points at any time.",
+          "declare": "",
+          "usedBy": "",
+          "keywords": ["Battletrait"]
+        },
+        {
+          "key": "FEC_battletrait_2",
+          "occurrence": "Passive",
+          "title": "Feeding Frenzy",
+          "description": "To witness an abhorrant at war spurs a mad hunger in the ghouls",
+          "effect": "Add 1 to the Attacks characteristic of melee weapons used by friendly units while they are wholly within 12 of any friendly Heroes that have 6 noble deeds points.",
+          "declare": "",
+          "usedBy": "",
+          "keywords": ["Battletrait"]
+        },
+        {
+          "key": "FEC_battletrait_3",
+          "occurrence": "Your Movement Phase",
+          "title": "Summon Loyal Subjects",
+          "description": "Ghouls flock to their vampiric masters.",
+          "effect": "Spend any number of that Hero’s noble deeds points as follows: Pick a friendly Cryptguard unit within 9 of this unit and spend 1 noble deeds point to return 1 model to that unit. Pick a friendly Morbheg Knights unit within 9 of this unit and spend 2 noble deeds points to return 1 model to that unit.",
+          "declare": "Pick a friendly Hero with any noble deeds points to use this ability.",
+          "usedBy": "",
+          "keywords": ["Battletrait"]
+        }
+      ],
+      "regimentabilities": [
+        {
+          "key": "FEC_regimentability_1",
+          "occurrence": "Passive",
+          "title": "Crusading Army",
+          "description": "The warriors of this court see themselves a crusading paladins venturing out into the realms with a holy cause.",
+          "effect": "Add 1 to run rolls and charge rolls for friendly units.",
+          "declare": "",
+          "usedBy": "",
+          "keywords": ["RegimentAbility"]
+        },
+        {
+          "key": "FEC_regimentability_2",
+          "occurrence": "Passive",
+          "title": "Defenders of the Realm",
+          "description": "These deluded ghouls see themselves as noble defenders, selling their lives dearly to drive back the invader from beyond.",
+          "effect": "Add 1 to save rolls for friendly units that are contesting an objective you control.",
+          "declare": "",
+          "usedBy": "",
+          "keywords": ["RegimentAbility"]
+        }
+      ]
     }
   ]
 }
