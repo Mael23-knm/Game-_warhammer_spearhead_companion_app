@@ -30,26 +30,110 @@ Document your app with a rough [class diagram in mermaid]()
 
 ``` mermaid
 classDiagram
-    note "From Duck till Zebra"
-    Animal <|-- Duck
-    note for Duck "can fly\ncan swim\ncan dive\ncan help in debugging"
-    Animal <|-- Fish
-    Animal <|-- Zebra
-    Animal : +int age
-    Animal : +String gender
-    Animal: +isMammal()
-    Animal: +mate()
-    class Duck{
-        +String beakColor
-        +swim()
-        +quack()
-    }
-    class Fish{
-        -int sizeInFeet
-        -canEat()
-    }
-    class Zebra{
-        +bool is_wild
-        +run()
-    }
-```
+
+%% ==== DOMAIN/MODEL CORE ====  
+class Faction {
+  +List~Unit~ getUnits()
+  +List~BattleTrait~ getBattletraits()
+  +List~RegimentAbility~ getRegimentAbilities()
+  +String getImagePath()
+  +Map~String, dynamic~ toJson()
+}
+
+class Unit {
+  +String name
+  +String role
+  +int count
+  +List~Item~ items
+}
+
+class UnitAbility {
+  +factory fromJson(Map~String, dynamic~)
+  +Map~String, dynamic~ toJson()
+}
+
+class BattleTrait
+class RegimentAbility
+class Enhancement
+
+class IngameFaction {
+  +Faction baseFaction
+  +List~IngameUnit~ units
+}
+
+class IngameUnit {
+  +Unit baseUnit
+  +String title
+}
+
+class Player {
+  +String userName
+  +IngameFaction? chosenFaction
+}
+
+class GamePhase {
+  +Phase getCurrentPhase()
+  +advancePhase()
+}
+
+class GameState {
+  +Player host
+  +Player? client
+  +GamePhase? currentPhase
+  +int? roundNr
+  +List~Player~ players
+}
+
+%% ==== PROVIDER / DATA ====  
+class FactionRepository {
+  +List~Faction~ loadFactions()
+}
+
+class GameStateRepository {
+  +GameState currentState
+  +void updateState()
+}
+
+class LocalPlayerProvider {
+  +Player localPlayer
+}
+
+%% ==== UI LAYER ====  
+class MainApp {
+  +Widget build(BuildContext context)
+}
+
+class GameLobbyPage
+class CreatePage
+class JoinPage
+class PhasePage
+class AppRouter
+
+%% ==== RELATIONSHIPS ====  
+Faction "1" --> "*" Unit
+Unit "1" --> "*" UnitAbility
+Faction --> BattleTrait
+Faction --> RegimentAbility
+Faction --> Enhancement
+
+GameState --> Player : host/client
+GameState --> GamePhase
+GameState --> Player : players
+
+IngameFaction --> Faction
+IngameFaction --> IngameUnit
+IngameUnit --> Unit
+
+LocalPlayerProvider --> Player
+GameStateRepository --> GameState
+FactionRepository --> Faction
+
+MainApp --> FactionRepository
+MainApp --> GameStateRepository
+MainApp --> LocalPlayerProvider
+
+GameLobbyPage --> GameStateRepository
+CreatePage --> GameStateRepository
+JoinPage --> GameStateRepository
+PhasePage --> GameStateRepository
+
