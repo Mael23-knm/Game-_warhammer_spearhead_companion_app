@@ -1216,7 +1216,7 @@
           "imagePath": "assets/FEC/Varghulf.jpg",
           "title": "Varghulf Courtier",
           "description": "In the eyes of the ghouls, Varghulfs are saintly warriors, aglow with divine power. Undeniably, they are amongst the most monstrous examples of the abhorrant bloodline, misbegotten horrors whose lust for blood and meat has overwhelmed whatever trace of self-control that remained.",
-          "keywords": ["Hero", "Infantry", "Ward(6+"],
+          "keywords": ["Hero", "Infantry", "Ward(6+)"],
           "count": 1,
           "health": 8,
           "move": 10.0,
