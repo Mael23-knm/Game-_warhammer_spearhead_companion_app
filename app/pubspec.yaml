@@ -42,8 +42,8 @@ flutter:
     - assets/Icons/
     - assets/KO/
     - assets/Khorne/
-    - assets/FEC
-    - assets/CoS
+    - assets/FEC/
+    - assets/CoS/
     - data/
 
 # flutter pub run flutter_launcher_icons
