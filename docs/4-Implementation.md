@@ -31,109 +31,62 @@ Document your app with a rough [class diagram in mermaid]()
 ``` mermaid
 classDiagram
 
-%% ==== DOMAIN/MODEL CORE ====  
-class Faction {
-  +List~Unit~ getUnits()
-  +List~BattleTrait~ getBattletraits()
-  +List~RegimentAbility~ getRegimentAbilities()
-  +String getImagePath()
-  +Map~String, dynamic~ toJson()
-}
+    %% Klassen-Definitionen
 
-class Unit {
-  +String name
-  +String role
-  +int count
-  +List~Item~ items
-}
+    class FactionRepository {
+        - List~Faction~ _factions
+        + FactionRepository(List~Faction~ initialFactions)
+        + fromJson(String jsonPath) FactionRepository$
+        + List~Faction~ getAllFactions()
+        + Faction getFactionByKey(String key)
+        + void addFaction(Faction faction)
+    }
 
-class UnitAbility {
-  +factory fromJson(Map~String, dynamic~)
-  +Map~String, dynamic~ toJson()
-}
+    class GameStateRepository {
+        - GameState _gameState
+        + GameStateRepository(GameState initialGameState)
+        + GameState getGameState()
+        + Player~?~ getCurrentPlayer()
+        + Player~?~ findPlayerByUsername(String~?~ username)
+        + void decreaseHealth(Player player, String unitKey)
+    }
 
-class BattleTrait
-class RegimentAbility
-class Enhancement
+    class Faction {
+        + String key
+        + String name
+        + Faction(String key, String name)
+        + String getKey()
+        + String getName()
+    }
 
-class IngameFaction {
-  +Faction baseFaction
-  +List~IngameUnit~ units
-}
+    class GameState {
+        + String currentPlayerUsername
+        + Player getHost()
+        + Player getClient()
+    }
 
-class IngameUnit {
-  +Unit baseUnit
-  +String title
-}
+    class Player {
+        + String username
+        + String getUsername()
+        + Faction~?~ getChosenFaction()
+    }
 
-class Player {
-  +String userName
-  +IngameFaction? chosenFaction
-}
+    class InGameUnit {
+        + String unitKey
+        + String getUnitKey()
+    }
 
-class GamePhase {
-  +Phase getCurrentPhase()
-  +advancePhase()
-}
+    %% Beziehungen
 
-class GameState {
-  +Player host
-  +Player? client
-  +GamePhase? currentPhase
-  +int? roundNr
-  +List~Player~ players
-}
+    FactionRepository o-- "1..*" Faction : enthält
+    GameStateRepository *-- GameState : besitzt
+    GameState o-- Player : enthält
+    Player o-- Faction : kann wählen
+    %% Hinweis: InGameUnit wird genutzt, aber keine direkte Beziehung zu einer Klasse
 
-%% ==== PROVIDER / DATA ====  
-class FactionRepository {
-  +List~Faction~ loadFactions()
-}
-
-class GameStateRepository {
-  +GameState currentState
-  +void updateState()
-}
-
-class LocalPlayerProvider {
-  +Player localPlayer
-}
-
-%% ==== UI LAYER ====  
-class MainApp {
-  +Widget build(BuildContext context)
-}
-
-class GameLobbyPage
-class CreatePage
-class JoinPage
-class PhasePage
-class AppRouter
-
-%% ==== RELATIONSHIPS ====  
-Faction "1" --> "*" Unit
-Unit "1" --> "*" UnitAbility
-Faction --> BattleTrait
-Faction --> RegimentAbility
-Faction --> Enhancement
-
-GameState --> Player : host/client
-GameState --> GamePhase
-GameState --> Player : players
-
-IngameFaction --> Faction
-IngameFaction --> IngameUnit
-IngameUnit --> Unit
-
-LocalPlayerProvider --> Player
-GameStateRepository --> GameState
-FactionRepository --> Faction
-
-MainApp --> FactionRepository
-MainApp --> GameStateRepository
-MainApp --> LocalPlayerProvider
-
-GameLobbyPage --> GameStateRepository
-CreatePage --> GameStateRepository
-JoinPage --> GameStateRepository
-PhasePage --> GameStateRepository
-
+    %% Zusätzliche Hinweise
+    note for FactionRepository "Aggregation: enthält Liste von Faction"
+    note for GameStateRepository "Komposition: besitzt GameState, Aggregation: nutzt Player"
+    note for GameState "Aggregation: enthält Player"
+    note for Player "Aggregation: wählt Faction"
+    note for InGameUnit "Von Player/Faction verwendet"
