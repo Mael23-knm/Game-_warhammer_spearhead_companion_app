@@ -6,10 +6,10 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 ### Wiki-Seite
 
-<div style="display: flex; align-items: flex-start;>
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/accessibility_eval_docu/wiki_main.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_main.jpg';" alt="Wiki Main Screenshot" width="30%">
-  
+
   <img src="assets/images/accessibility_eval_docu/wiki_faction.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction.jpg';" alt="Wiki Faction Screenshot" width="30%" margin-right="10%">
 
   <div style="width:30%;">
@@ -65,7 +65,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 ### Join- & Hostpage
 
-<div style="display: flex; align-items: flex-start;>
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/accessibility_eval_docu/host_id.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/host_id.jpg';" alt="Host Screenshot ID field" width="30%">
   <img src="assets/images/accessibility_eval_docu/host_copy.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/host_copy.jpg';" alt="Host Screenshot Copy Btn" width="30%" margin-right="10%">
@@ -83,7 +83,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 ### Ingame-Pages
 
-<div style="display: flex; align-items: flex-start;>
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/accessibility_eval_docu/ingame_lobby.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_lobby.jpg';" alt="Ingame Lobby Main Screenshot" width="30%">
   <img src="assets/images/accessibility_eval_docu/ingame_lobby_players.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_lobby_players.jpg';" alt="Ingame Lobby Players Screenshot" width="30%" margin-right="10%">
@@ -113,7 +113,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 </div>
 
-<div style="display: flex; align-items: flex-start;>
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/accessibility_eval_docu/ingame_faction.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_faction.jpg';" alt="Ingame Faction Page Unit Screenshot" width="30%">
   <img src="assets/images/accessibility_eval_docu/ingame_faction_detail.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_faction_detail.jpg';" alt="Ingame Faction Page Unit Detail Screenshot" width="30%" margin-right="10%">
