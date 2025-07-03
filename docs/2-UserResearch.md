@@ -19,6 +19,7 @@ Einfache navigation, die User in 2 bis 3 clicks zum ziel führt.
 ## Alternativen
 
 ### The official Warhammer Age of Sigmar App
+
 - Sehr unübersichtliche app
 - Beinahe komplett unbrauchbar wenn sie nicht bezahlt wurde.
 - zu viele pop up screens, schnelles überladen an informationen
@@ -26,6 +27,7 @@ Einfache navigation, die User in 2 bis 3 clicks zum ziel führt.
 Problem wurde nicht gelöst, da diese app so unübersichtlich ist, und beinahe dazu zwingt, geld auszugeben.
 
 ### Bushido Companion
+
 - Fraktionen sind ordentlich unterteilt
 - Wiki bietet schnelle lösungen an, man findet immer für schwere regeln die antwort.
 - Bietet einen "Army builder" an, lässt user ihre lieblings-Fraktionen und einheiten vermerken
@@ -33,17 +35,20 @@ Problem wurde nicht gelöst, da diese app so unübersichtlich ist, und beinahe d
 Eine sehr simple, aber übersichtliche App
 
 ### Battlescribe
+
 - Alle regeln, auch umsonst
 - App ist aber äußerst unübersichtlich, verwirrt schnell
 
 Battlescribe hat alles was man braucht, jedoch ist die App voll mit clutter und unüberischt, dies führt schnell zu verwirrung.
 
 ## Abgrenzung
+
 Im vergleich zu anderen Apps, bietet unser Speahead companion eine klare, schnelle, user-freundliche angehensweise
 
 Dies bringt dem user weniger Clutter und ermöglicht ihm schnelleres spielen, anstatt nur regeln zu suchen.
 
 # Was ist Warhammer Spearhead?
+
 Warhammer ist ein komplexes Tabletop-Strategiespiel von Games Workshop, bei dem Spieler Miniaturarmeen in taktischen Schlachten gegeneinander antreten lassen.
 
 Spearhead ist ein neues, einsteigerfreundliches Spielformat innerhalb von Warhammer, das sich auf kleinere Armeen, kürzere Spielzeiten und einfachere Regeln konzentriert.
@@ -51,6 +56,7 @@ Spearhead ist ein neues, einsteigerfreundliches Spielformat innerhalb von Warham
 Es dient als Einstiegsplattform für neue Spieler, als Trainingsformat für erfahrene Spieler oder als casual Format für kürzere Spiele.
 
 Typischerweise umfasst ein Spearhead-Spiel:
+
 - Feste einheiten
 - Feste missionssets und Geländepläne
 - Vereinfachte Spielstruktur
@@ -58,11 +64,11 @@ Typischerweise umfasst ein Spearhead-Spiel:
 ## Was bezweckt eine Companion App?
 
 # Companion-Apps für Tabletop-Spiele wie Warhammer sollen:
+
 - Spieler beim Verwalten ihrer Armeen unterstützen (z. B. Einheiten wählen, Regeln nachschlagen)
 - Als digitale Regelreferenz dienen (Waffenprofile, Sonderregeln, etc.)
 - Spielabläufe vereinfachen und beschleunigen, besonders bei Turnieren oder Casual Games
 - Teilweise Missionsverwaltung, Siegpunktverfolgung oder Fortschritt in Kampagnen integrieren
-
 
 ## Ziel unserer App
 
@@ -80,27 +86,26 @@ Die Spieler sind ganz klare Stakeholders, da es sich bei ihnen um die Hauptnutze
 
 ## Zielgruppe
 
-Die Spieler des Spiels Warhammer Spearhead und solche die es noch werden wollen sind unsere Hauptzielgruppe, da sie Informationen über 
+Die Spieler des Spiels Warhammer Spearhead und solche die es noch werden wollen sind unsere Hauptzielgruppe, da sie Informationen über
 das Spiel möglichst einfach beziehen möchten.
 
 Unsere Hauptzielgruppe sind Freizeitspieler und Hobby-Strategen, die regelmäßig oder gelegentlich Warhammer Spearhead spielen und dabei einfache digitale Unterstützung suchen besonders bei der Fraktionswahl und im Spielverlauf.
 
 ## User Kriterien
 
-  • Zeit eine Franktion zu wählen (10 min, 20 min)
+• Zeit eine Franktion zu wählen (10 min, 20 min)
 
-  • hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
+• hat alle relevanten Details wie Warscrolls, Battle Traits usw (ja, nein)
 
-  • Erfahrung im Spiel (0-10)
+• Erfahrung im Spiel (0-10)
 
-  • Motivation
+• Motivation
 
-  • Alter (<30, <50, <70)
+• Alter (<30, <50, <70)
 
-  • Wünsche für leichtigkeit im spiel?
+• Wünsche für leichtigkeit im spiel?
 
-  • Interesse an einer App
-
+• Interesse an einer App
 
 ## Hypothese
 
@@ -108,9 +113,9 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 
 ## Szenario
 
-| Actor         | Motivator     | Intention     | Action        | Resolution    |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Max Mustermann  | Will Warhammer spielen  | Muss einfach und effektiv eine Fraktion wählen  | Max sucht bspw online nach einer Fraktion und deren Details  | Max wählt eine Fraktion  |
+| Actor          | Motivator              | Intention                                      | Action                                                      | Resolution              |
+| -------------- | ---------------------- | ---------------------------------------------- | ----------------------------------------------------------- | ----------------------- |
+| Max Mustermann | Will Warhammer spielen | Muss einfach und effektiv eine Fraktion wählen | Max sucht bspw online nach einer Fraktion und deren Details | Max wählt eine Fraktion |
 
 ## Intro Fragenkatalog
 
@@ -129,6 +134,7 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 ## Fragen
 
 ### Allgemeines
+
 "Wie heißt du?"
 
 "Wie alt bist du?"
@@ -139,9 +145,9 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 
 "Wie komplex findest du das Grundspiel?" (trivial, einfach, mittel, schwer, sehr schwer)
 
-
 ### Wie spielt man?
-"Wie kompetitiv bist du im Spiel?" (Skala 0 (nicht) - 10 (sehr)) --Folgefrage (falls kompetitiv)--> "Wie viele Notizen bzw. Leseaufwand machst du dir normalerweise vor einem Spiel?" --Folgefrage--> "Würde dieser Aufwand verringert werden, wenn es eine App geben sollte?" 
+
+"Wie kompetitiv bist du im Spiel?" (Skala 0 (nicht) - 10 (sehr)) --Folgefrage (falls kompetitiv)--> "Wie viele Notizen bzw. Leseaufwand machst du dir normalerweise vor einem Spiel?" --Folgefrage--> "Würde dieser Aufwand verringert werden, wenn es eine App geben sollte?"
 
 "Ist es dir wichtig, die Regeln deines Gegners zu kennen?" (Ja, unbedingt, Nur grob, Nein, nicht relevant) --Folgefrage (falls ja oder grob)--> "Wie schnell / detailliert möchtest du darauf zugreifen können?" (Sofort verfügbar, Innerhalb von 1–2 Klicks, Egal, wie lange es dauert)
 
@@ -152,8 +158,8 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 
 "Was nervt dich in Bezug auf das Lernen der Regeln und Vorbereitung am meisten?" (offene Frage, ggf. Einordnung in Kategorien später)
 
-
 ### App
+
 "Welche Art der Informationsbeschaffung nutzt du normalerweise für Informationen über Fraktionen usw.? (Online, App, Buch, etc.)" --Folgefrage--> "Welche genau?" (Offene Frage)
 
 "Hast du schon mal eine App dafür genutzt?" --Folgefrage (falls ja)--> "Was ist dir gut / schlecht in Erinnerung geblieben?"
@@ -178,7 +184,6 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 
 "Vielen Dank für deine Teilnahme und noch viel Spaß beim Spielen."
 
-
 ## Anforderungen
 
 "Die App soll dem Nutzer eine schnelle Übersicht über die Fraktionen ermöglichen"
@@ -193,135 +198,266 @@ Eine App würde es Warhammer Spielern erleichtern, einen Überblick über jede F
 
 "Die App sollte dem Nutzer ermöglichen, die Gesundheit seiner Einheiten zu überwachen (+ / - Button)"
 
-## Zusätzliche User-Research Methoden 
+## Zusätzliche User-Research Methoden
 
 Die Feldstudie würde sich eignen, da es viele Turniere und ähnliche Veranstaltungen gibt, bei denen das natürliche Verhalten der Spieler
 beobachtet werden kann. Dadurch können Informationen über das Verhalten während des Spiels als auch der Vorbereitung gesammelt werden.
 
-Die Fokusgruppe wäre ebenfalls eine nützliche Möglichkeit, um Einblicke in das Verhalten und Meinung des Users im Bezug auf die App zu bekommen. 
+Die Fokusgruppe wäre ebenfalls eine nützliche Möglichkeit, um Einblicke in das Verhalten und Meinung des Users im Bezug auf die App zu bekommen.
 
+## Nutzerinterviews
+
+### Einleitung
+
+Die folgenden Nutzerinterviews wurden mit zwei Warhammer-Spielern durchgeführt, um Einblicke in ihre Erfahrungen, Herausforderungen und Wünsche bezüglich einer Warhammer Companion App zu erhalten.
+
+### Interview 1: M
+
+#### Nutzerprofil
+
+- **Name:** M
+- **Alter:** 34 Jahre
+- **Beruf:** Büroarbeit (IT, Logistik)
+- **Spielerfahrung:**
+  - Spielt alle zwei Wochen
+  - Komplexität: Mittel bis hoch
+  - Wettbewerbsorientierung: 4/10
+
+#### Spielvorbereitung
+
+- **Zeitaufwand:** ~30 Minuten
+- **Hauptaktivitäten:**
+  - Regeln nachschlagen
+  - Figuren vorbereiten
+- **Schwierigkeiten:**
+  - Regelinteraktionen (z.B. "Chargen nach Fernkampf")
+  - Synergien verstehen
+
+#### Aktuelle Tools
+
+- **Genutzte Quellen:**
+  - Reddit/Foren
+  - Gedruckte Regelbücher
+  - Warscroll-Karten
+- **Probleme mit GW-App:**
+  - Unübersichtlich
+  - Info schwer auffindbar
+
+#### App-Anforderungen
+
+- **Top-Features:**
+  1. Schnelles Regel-Nachschlagen
+  2. Taktik-Tipps
+  3. Visuell ansprechendes Design
+- **Design-Präferenzen:**
+  - Einfache Bedienung
+  - Offline-Verfügbarkeit
+  - Innovative Features (z.B. Figuren-Scanning)
+
+#### No-Gos
+
+- Kostenpflichtige Features
+- Keine Datenschutzbedenken
+
+---
+
+### Interview 2: RW
+
+#### Nutzerprofil
+
+- **Name:** RW
+- **Alter:** 60 Jahre
+- **Beruf:** Disponent
+- **Spielerfahrung:**
+  - Spielt monatlich
+  - Komplexität: Einfach bis mittel
+  - Wettbewerbsorientierung: 3-4/10
+
+#### Aktuelle Tools
+
+- **Positive App-Erfahrungen:**
+  - Bushido (antiPPbare Fähigkeiten)
+  - Batman Miniature Game
+- **Probleme:**
+  - GW-App unübersichtlich
+  - Battle Steps zu verteilt
+
+#### App-Anforderungen
+
+- **Top-Features:**
+  1. Soforterklärung bei Fähigkeiten
+  2. Alphabetische Sortierung
+  3. Fähigkeiten-Tracking
+- **Design:**
+  - Funktionalität > Optik
+  - Klare Hierarchien
+
+---
+
+### Wichtige Erkenntnisse
+
+#### Nutzerprofile
+
+- Altersspanne: 34-60 Jahre
+- Geringe Wettbewerbsorientierung
+- Hauptprobleme:
+  - Regelverständnis
+  - Zeitaufwand (~30 Min.)
+
+#### App-Features
+
+**Muss-Have:**
+
+- Intelligente Regel-Suche
+- Einfache UI
+- Offline-Funktion
+
+**Innovativ:**
+
+- Figuren-Scanning
+- QR-Code Matchmaking
+
+**No-Gos:**
+
+- Kostenpflicht
+- Komplexe Datenerfassung
+
+### Nächste Schritte
+
+1. Regel-Datenbank aufbauen
+2. Einfache UI entwickeln
+3. Kostenloses Basisangebot sicherstellen
 
 ## Personas
 
 ### Persona 1: Jonas
 
-- Name: Jonas  
-- Alter: 36 Jahre  
-- Beruf: IT-Projektassistenz  
-- Spielhäufigkeit: Alle zwei Wochen + seltenere Events  
-- Wettbewerbsorientierung: 4/10  
-- Komplexitätsempfinden: Mittel bis komplex  
+- Name: Jonas
+- Alter: 36 Jahre
+- Beruf: IT-Projektassistenz
+- Spielhäufigkeit: Alle zwei Wochen + seltenere Events
+- Wettbewerbsorientierung: 4/10
+- Komplexitätsempfinden: Mittel bis komplex
 
-#### Motivation & Verhalten  
-- Legt Wert auf eine solide Vorbereitung vor dem Spiel (ca. 30 Minuten)  
-- Nutzt mehrere Quellen parallel (Regelbuch, Warscrolls, Reddit, Google)  
-- Stellt gezielte Regel-Fragen wie „Darf ich nach dem Fernkampf chargen?“  
+#### Motivation & Verhalten
 
-#### Aktuelle Tools & Probleme  
-- Keine Nutzung der offiziellen App – "zu unübersichtlich"  
-- Hauptprobleme:  
-  - Regelrecherche bei Synergien  
-  - Verständnis von Sonderregeln  
+- Legt Wert auf eine solide Vorbereitung vor dem Spiel (ca. 30 Minuten)
+- Nutzt mehrere Quellen parallel (Regelbuch, Warscrolls, Reddit, Google)
+- Stellt gezielte Regel-Fragen wie „Darf ich nach dem Fernkampf chargen?“
 
-#### App-Wünsche  
-- Schnelle Regelantworten  
-- Taktik-Tipps zu Spielzügen  
-- Visuell übersichtliches UI, ohne Tabellen-Feeling  
-- Offline-Inhalte und innovative Ideen wie Figurenscanner  
+#### Aktuelle Tools & Probleme
 
+- Keine Nutzung der offiziellen App – "zu unübersichtlich"
+- Hauptprobleme:
+  - Regelrecherche bei Synergien
+  - Verständnis von Sonderregeln
 
+#### App-Wünsche
+
+- Schnelle Regelantworten
+- Taktik-Tipps zu Spielzügen
+- Visuell übersichtliches UI, ohne Tabellen-Feeling
+- Offline-Inhalte und innovative Ideen wie Figurenscanner
 
 ### Persona 2: Bernd
 
-- Name: Bernd  
-- Alter: 58 Jahre  
-- Beruf: Lagerdisponent  
-- Spielhäufigkeit: Monatlich  
-- Wettbewerbsorientierung: 3–4/10  
-- Komplexitätsempfinden: Einfach bis mittel  
+- Name: Bernd
+- Alter: 58 Jahre
+- Beruf: Lagerdisponent
+- Spielhäufigkeit: Monatlich
+- Wettbewerbsorientierung: 3–4/10
+- Komplexitätsempfinden: Einfach bis mittel
 
-#### Motivation & Verhalten  
-- Setzt auf Struktur: Fraktionswahl → Kartenwahl → Packen  
-- Fokus auf funktionale Klarheit statt Design  
-- Spielvorbereitung ca. 30 Minuten  
+#### Motivation & Verhalten
 
-#### Aktuelle Tools & Probleme  
-- Nutzt viele Apps anderer Systeme (Bushido, Infinity)  
-- Genervt von:  
-  - Verteilten Infos in GW-Apps  
-  - Schlechter Navigation und Auffindbarkeit  
+- Setzt auf Struktur: Fraktionswahl → Kartenwahl → Packen
+- Fokus auf funktionale Klarheit statt Design
+- Spielvorbereitung ca. 30 Minuten
 
-#### App-Wünsche  
-- Fähigkeitserklärungen per Tap  
-- Einheiten alphabetisch sortiert  
-- Fähigkeiten-Tracking (z. B. "Once per Game")  
+#### Aktuelle Tools & Probleme
 
+- Nutzt viele Apps anderer Systeme (Bushido, Infinity)
+- Genervt von:
+  - Verteilten Infos in GW-Apps
+  - Schlechter Navigation und Auffindbarkeit
 
+#### App-Wünsche
+
+- Fähigkeitserklärungen per Tap
+- Einheiten alphabetisch sortiert
+- Fähigkeiten-Tracking (z. B. "Once per Game")
 
 ### Persona 3: Lukas
 
-- Name: Lukas  
-- Alter: 40 Jahre  
-- Beruf: Technischer Produktmanager  
-- Spielhäufigkeit: 1–2x/Monat  
-- Wettbewerbsorientierung: 5/10  
-- Komplexitätsempfinden: Hoch, aber machbar mit Tools  
+- Name: Lukas
+- Alter: 40 Jahre
+- Beruf: Technischer Produktmanager
+- Spielhäufigkeit: 1–2x/Monat
+- Wettbewerbsorientierung: 5/10
+- Komplexitätsempfinden: Hoch, aber machbar mit Tools
 
-#### Motivation & Verhalten  
-- Sucht nach klarer Übersicht bei Regeln und Einheiten  
-- Offen für digitale Helfer, wenn sie intuitiv und schnell sind  
+#### Motivation & Verhalten
 
-#### Aktuelle Tools & Probleme  
-- Greift oft auf Foren und Screenshots zurück  
-- Kombiniert Print und Digital  
-- Bisher keine App, die „alles kann“  
+- Sucht nach klarer Übersicht bei Regeln und Einheiten
+- Offen für digitale Helfer, wenn sie intuitiv und schnell sind
 
-#### App-Wünsche  
-- Intelligente Suche bei Regeln und Fähigkeiten  
-- Figuren-Scanning mit Kamera für Schnellinfos  
-- Matchübersicht und QR-Code-Vernetzung mit Gegnern  
+#### Aktuelle Tools & Probleme
 
+- Greift oft auf Foren und Screenshots zurück
+- Kombiniert Print und Digital
+- Bisher keine App, die „alles kann“
+
+#### App-Wünsche
+
+- Intelligente Suche bei Regeln und Fähigkeiten
+- Figuren-Scanning mit Kamera für Schnellinfos
+- Matchübersicht und QR-Code-Vernetzung mit Gegnern
 
 # Nachfolgende gedanken zu den Interviews
+
 - Interviews liefen sehr gut, User waren mit der Materie vertraut und haben interessante vorschläge und antworten gegeben
 - wünsche für leichtigkeit, benutzerfreundlichkeit und leichtigkeit
 - User waren sehr interessiert an einer kostenfreien App, Warhammer scheint sehr auf seinem "Premium" aufzubauen
 - eine gute weitere idee wäre gewesen, noch mehr auf die einzelnen ideen der user einzugehen, aber die Interviewees waren nicht allzu technisch affin.
 
 # Hilfsmittel während des Interviews
+
 - Die offizielle Age of Sigmar App: https://play.google.com/store/apps/details?id=com.gamesworkshop.aos4&hl=de
 - Die Bushido Companion App : https://play.google.com/store/apps/details?id=de.molkow.bushido&hl=gsw
 
-## Persona: 
+## Persona:
+
 Jan, 32 Jahre, Hobby-General mit wenig Zeit
 Motivation: Will am Wochenende mit Freunden Warhammer Spearhead spielen, aber vorher schnell eine passende Fraktion auswählen.
 
-### Problem: 
+### Problem:
+
 - Fraktionen sind komplex, Informationen sind verstreut, die offiziellen Apps nerven mit verschachtelten Menüs.
 
-### Frustmoment: 
+### Frustmoment:
+
 - Muss sich durch 5 Tabs klicken, um eine einzige Einheit zu verstehen.
 
 „Spearhead army Builder“ hilft dir, in wenigen Minuten die passende Fraktion für dein Spiel zu finden – klar, schnell, mobil.
 
-
 ## Enthalten im MVP:
+
 - Fraktionsübersicht mit klaren Icons
 - Fraktions-Wiki (Beinhaltet alle Sonderregeln und Optionen für anstrebende Generäle)
 - Typische Regeln pro Fraktion, einfach überschaubar
 - 2-Spieler Modus, Option dafür, Spieler miteinander zu verlinken. So sehen beide Spieler alle regeln!
 
-
 ## Delighter:
+
 - Swipe Cards: Ästhetische, intuitive Fraktionskarten – durchwischen statt scrollen.
 - Wiki-Page: bringt alle Optionen in nur einer suche zum Vorschein - Schnell ersichtlich statt stunden blättern.
 - 2 Player Mode: Bringt die regeln beider Spieler übersichtlich an alle Parteien - kein ständiges nachgefrage.
 
-
 ## INVEST:
-- I– Independent	Funktioniert als eigenständige Fraktions-Entscheidungs- & Info-App
-- N– Negotiable	Erweiterung auf Einheiten, Armeelisten etc. möglich – aber kein Muss fürs MVP
-- V– Valuable	Spart Zeit, senkt Frust, erhöht Spielfreude – sofort spürbar
-- E– Estimable	Klar: Vergleichstool + 5 Fraktionen + Quick-Access – in wenigen Tagen umsetzbar
-- S– Small	Konzentriert sich auf 1 Haupt-Use Case: Fraktionswahl + Spielhilfe
-- T– Testable	Nutzerfeedback möglich: Welche Fraktion wurde gewählt? Wurde der Spielstil getroffen? Wurde die Info im Spiel genutzt?
+
+- I– Independent Funktioniert als eigenständige Fraktions-Entscheidungs- & Info-App
+- N– Negotiable Erweiterung auf Einheiten, Armeelisten etc. möglich – aber kein Muss fürs MVP
+- V– Valuable Spart Zeit, senkt Frust, erhöht Spielfreude – sofort spürbar
+- E– Estimable Klar: Vergleichstool + 5 Fraktionen + Quick-Access – in wenigen Tagen umsetzbar
+- S– Small Konzentriert sich auf 1 Haupt-Use Case: Fraktionswahl + Spielhilfe
+- T– Testable Nutzerfeedback möglich: Welche Fraktion wurde gewählt? Wurde der Spielstil getroffen? Wurde die Info im Spiel genutzt?
