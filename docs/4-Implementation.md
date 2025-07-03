@@ -26,6 +26,9 @@
 
 
 ## Class Diagram
+![Klassendiagramm](assets/images/mermaid-diagram-2025-07-03-132604.svg)
+
+
 Document your app with a rough [class diagram in mermaid]()
 
 ``` mermaid
