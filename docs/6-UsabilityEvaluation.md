@@ -8,10 +8,10 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 <div style="display: flex; align-items: flex-start;">
 
-  <img src="assets/images/accessibility_eval_docu/wiki_main.jpg" alt="Wiki Main Screenshot" style="width: 30%;">
-  <img src="assets/images/accessibility_eval_docu/wiki_faction.jpg" alt="Wiki Faction Screenshot" style="width: 30%; margin-right: 10%;">
+  <img src="assets/images/accessibility_eval_docu/wiki_main.jpg" alt="Wiki Main Screenshot" width="30%">
+  <img src="assets/images/accessibility_eval_docu/wiki_faction.jpg" alt="Wiki Faction Screenshot" width="30%" margin-right="10%">
 
-  <div style="width: 30%;">
+  <div width=30%>
     <p>
       Hier ist der Screenshot der Wiki-Hauptseite. Im zweiten Screenshot ist schon detailliert der erste Accessibility-technische Mangel zu sehen. Dieser zeichnet sich durch einen Mangel an Kontrast aus und kann daher durch eine Erhöhung der Helligkeit im Hintergrund bzw. eine Verdunklung des Vordergrundes behoben werden. Eine weitere Möglichkeit besteht in der Wahl einer komplett anderen Farbpalette.
     </p>
@@ -20,9 +20,9 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 </div>
 <div style="display: flex; align-items: flex-start;">
 
-  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" alt="Wiki Item Screenshot" style="width: 30%; margin-right: 5%;">
+  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" alt="Wiki Item Screenshot" width="30%" margin-right="5%">
   
-  <div style="width: 30%;">
+  <div width="30%">
     <p>
       Hier ist links der Teil der Wikiseite zu sehen, welcher sich auf die Items bezieht. Hier wird mehrfach eine zu geringe Größe des "Touch-Target" bemängelt. Dies ließe sich durch die festlegung einer Mindesthöhe des Containers mit dem GestureDetector von 48dp erreichen.
     </p>
@@ -31,7 +31,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
     </p>
   </div>
 
-  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" alt="Wiki Item Screenshot" style="width: 30%; margin-left: 5%;">
+  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" alt="Wiki Item Screenshot" width="30%" margin-left="5%">
 
 </div>
 
