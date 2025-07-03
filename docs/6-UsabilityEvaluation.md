@@ -11,7 +11,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
   <img src="assets/images/accessibility_eval_docu/wiki_main.jpg" alt="Wiki Main Screenshot" width="30%">
   <img src="assets/images/accessibility_eval_docu/wiki_faction.jpg" alt="Wiki Faction Screenshot" width="30%" margin-right="10%">
 
-  <div width=30%>
+  <div style="width:30%;">
     <p>
       Hier ist der Screenshot der Wiki-Hauptseite. Im zweiten Screenshot ist schon detailliert der erste Accessibility-technische Mangel zu sehen. Dieser zeichnet sich durch einen Mangel an Kontrast aus und kann daher durch eine Erhöhung der Helligkeit im Hintergrund bzw. eine Verdunklung des Vordergrundes behoben werden. Eine weitere Möglichkeit besteht in der Wahl einer komplett anderen Farbpalette.
     </p>
@@ -22,7 +22,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
   <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" alt="Wiki Item Screenshot" width="30%" margin-right="5%">
   
-  <div width="30%">
+  <div style="width:30%;">
     <p>
       Hier ist links der Teil der Wikiseite zu sehen, welcher sich auf die Items bezieht. Hier wird mehrfach eine zu geringe Größe des "Touch-Target" bemängelt. Dies ließe sich durch die festlegung einer Mindesthöhe des Containers mit dem GestureDetector von 48dp erreichen.
     </p>
