@@ -1,11 +1,16 @@
-# Usability Evaluation - Kognitiver Durchgang (Cognitive Walkthrough)
+# Usability Evaluation - 
 
-## Einleitung
+## Dokumentation Accessibility
+
+
+## Kognitiver Durchgang (Cognitive Walkthrough)
+
+### Einleitung
 Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive eines erstmaligen Nutzers evaluiert. Aus der Sicht eines Warhammer-Spielers, aber neu mit dieser App, dokumentierte ich jeden Interaktionsschritt.
 
-## Aufgabenanalyse
+### Aufgabenanalyse
 
-### Aufgabe 1: Fraktionsinformationen finden
+#### Aufgabe 1: Fraktionsinformationen finden
 **Mein Ziel:** Informationen zu "Faction 1" (Kampfeigenschaften und Einheiten) finden
 
 **Optimaler Pfad:**
@@ -27,7 +32,7 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
 
 5. Zum Zurückgehen suche ich vergeblich nach einem Button. Der zurück-Pfeil oben links hat zu wenig Kontrast und fällt mir erst nach bewusstem Suchen auf."
 
-### Aufgabe 2: Spiel beitreten
+#### Aufgabe 2: Spiel beitreten
 **Mein Ziel:** Mit Game-ID "WH2028" einem Spiel beitreten
 
 **Optimaler Pfad:**
@@ -48,7 +53,7 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
 
 5. Der 'Join'-Button signalisiert mir keine Aktivierung und gibt mir keine Rückmeldung. Nach dem Tippen passiert zunächst nichts. Erst nach 3 Sekunden wechselt der Bildschirm in der Zwischenzeit denke ich, die App sei abgestürzt."
 
-### Aufgabe 3: Spiel erstellen
+#### Aufgabe 3: Spiel erstellen
 **Mein Ziel:** Neues Spiel hosten und starten
 
 **Optimaler Pfad:**
@@ -72,9 +77,9 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
 
 6. Ein plötlicher Screen wechsel beginnt. Der automatische Wechsel zum Phase Screen ist zu abrupt. Ich habe kaum Zeit, die angezeigte Phase zu erfassen, bevor schon die Wiki-Ansicht erscheint."
 
-## Spezifische Probleme
+### Spezifische Probleme
 
-### Visuelle Wahrnehmung
+#### Visuelle Wahrnehmung
 1. **Scroll-Indikatoren:**
    - Bei den Battle Traits fehlten klare visuelle Hinweise auf die Scrollbarkeit
 
@@ -83,7 +88,7 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
    - Die Game-ID unter dem QR-Code war in zu kleiner, Schrift
    - Wichtige interaktive Elemente (wie Kopierbutton) heben sich nicht genug ab
 
-### Feedback-Mängel
+#### Feedback-Mängel
 1. **Systemstatus:**
    - Keine Rückmeldung bei:
      - Game-ID-Eingabe (korrektes Format?)
