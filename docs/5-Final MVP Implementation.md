@@ -80,9 +80,9 @@ Ergänzungen in Sprachdateien
 
   <img src="assets/images/Final screens/AOS symbol.jpg" onerror="this.src='../assets/images/Final screens/AOS symbol.jpg';" alt="AOS symbol" width="30%" >
 
-  <img src="assets/images/logo1.jpg" onerror="this.src='../assets/images/logo1.jpg';" alt="Logo 1" width="30%" margin-right="10%">
+  <img src="assets/images/logo1.png" onerror="this.src='../assets/images/logo1.png';" alt="Logo 1" width="30%" margin-right="10%">
 
-  <img src="assets/images/logo2.jpg" onerror="this.src='../assets/images/logo2.jpg';" alt="Logo 2" width="30%" margin-right="10%">
+  <img src="assets/images/logo2.png" onerror="this.src='../assets/images/logo2.png';" alt="Logo 2" width="30%" margin-right="10%">
 
   <div style="width:30%;">
     <p>
@@ -155,5 +155,73 @@ Ergänzungen in Sprachdateien
     <p>
       Darunter sieht man die spezifischen Enhancements, die nur auf Generälen verwendet werden können.
       Von diesen Enhancements muss ein einzelnes gewählt werden, die anderen verfallen dann während dem spiel
+    </p>
+  </div>
+
+  </div>
+<div style="display: flex; align-items: flex-start;">
+
+  <img src="assets/images/Final screens/Final Join game.jpg" onerror="this.src='../assets/images/Final screens/Final Join game.jpg';" alt="Final Join game" width="30%" >
+
+  <img src="assets/images/Final screens/Final Create Game.jpg" onerror="this.src='../assets/images/Final screens/Final Create Game.jpg';" alt="Final Create Game" width="30%" >
+
+  <div style="width:30%;">
+    <p>
+      Wenn zugelassen, aktiviert sich die Kamera, liest QR-Codes ein und es lässt sich die Game-ID kopieren.
+      im Moment werden Game ID’s gelesen, aber eine richtige verbindung ist noch nicht implementiert.
+    </p>
+    <p>
+      Zusätzlich ist das wählen eines Usernames zurzeit nicht implementiert, der User ist zurzeit in der “Spiel Erstellen” page immer “HostPlayer”
+    </p>
+    <p>
+      auf der Spiel erstellen page wird die Game-ID eingegeben, der Host und der Client angezeigt und die möglichkeit gegeben, das spiel zu starten.
+    </p>
+    <p>
+      Hier ist gerade ebenfalls noch keine korrekte implementation der Verbindung erstellt, es ist also immer eine “Default” Host und client, die gegeneinander spielen.
+    </p>
+  </div>
+
+  </div>
+<div style="display: flex; align-items: flex-start;">
+
+  <img src="assets/images/Final screens/Final Join game lobby.jpg" onerror="this.src='../assets/images/Final screens/Final Join game lobby.jpg';" alt="Final Join game lobby" width="30%" >
+
+  <img src="assets/images/Final screens/Final who starts.jpg" onerror="this.src='../assets/images/Final screens/Final who starts.jpg';" alt="Final who starts" width="30%" >
+
+  <div style="width:30%;">
+    <p>
+      Sobald beide Spieler bereit sind und gestartet wird, wählen beide Spieler ihre Fraktion, haben aber ebenfalls die Möglichkeit, die Game Lobby zu verlassen.
+      Die GameID, der Host und der Client werden hier angezeigt, um sicher zu sein, dass die Spieler in der gleichen Lobby sind.
+    </p>
+    <p>
+      Nach der Armeewahl muss entschieden werden, wer den ersten Zug hat.
+      Mit einer Animation wird nun einer der Spieler gewählt, wonach das Spiel beginnt.
+    </p>
+  </div>
+
+  </div>
+<div style="display: flex; align-items: flex-start;">
+
+  <img src="assets/images/Final screens/Final Phases screen.jpg" onerror="this.src='../assets/images/Final screens/Final Phases screen.jpg';" alt="Final Phases screen" width="30%" >
+
+  <img src="assets/images/Final screens/Final Ingame Screen.jpg" onerror="this.src='../assets/images/Final screens/Final Ingame Screen.jpg';" alt="Final Ingame Screen" width="30%" >
+
+  <div style="width:30%;">
+    <p>
+      Nach dem Auswürfen des ersten Spielers wird nun eine Animation gezeigt, die jede neue “Spielphase” verkündet.
+      Diese Spielphasen sind relevant, um bestimmte fähigkeiten zu verwenden, mit Fern- oder Nahkampfwaffen zu kämpfen oder um Magie zu nutzen.
+    </p>
+    <p>
+      Diese Animation zeigt klar und deutlich an, welche Phase gerade dran ist.
+      Hier sieht man ebenfalls erneut eine Page, die sich der Wiki ähnelt, jedoch können hier Lebenspunkte abgezogen oder hinzugefügt werden, Geschwindigkeit reduziert und erhöht werden oder Einheiten-Fähigkeiten überprüft werden.
+    </p>
+    <p>
+      Ebenfalls gibt es die Möglichkeit, Informationen des Gegenspielers zu sehen, um immer zu wissen, wie verwundet seine Armee ist, oder wie viele Fähigkeiten verwendet wurden.
+      Das Spiel kann hier ebenfalls verlassen werden, sollte man aufgeben, keine Zeit mehr haben oder einfach einen Fehler gemacht haben.
+      Dazu kann man von hier auch in die nächste Phase übergehen, welche wieder eine kurze Animation zeigt.
+    </p>
+    <p>
+      Zurzeit fehlt noch die Implementierung, Fähigkeiten zu entfernen, sollten sie bereits verwendet worden sein.
+      Die darstellung von fähigkeiten in bestimmten phasen ist ebenfalls noch nicht implementiert, also sieht man gerade alle fähigkeiten zu jeder zeit.
     </p>
   </div>
