@@ -1,6 +1,29 @@
 # Abschluss MVP Implementation
 
-## Screenshots InApp
+## Reflexion:
+Was gut lief
+
+- Arbeitsteilung und Zusammenarbeit: Die Aufgaben konnten effizient aufgeteilt werden, was eine reibungslose Zusammenarbeit ermöglichte – auch ohne ständiges gemeinsames Arbeiten vor Ort.
+
+- Kommunikation im Team: Trotz einzelner Herausforderungen funktionierte der grundsätzliche Austausch im Team gut genug, um die Projektziele zu erreichen.
+
+- Technische Umsetzung: Die Codeverwaltung über GitLab lief stabil und zuverlässig. Auch die Umsetzung der Anwendung (z. B. mit Flutter) funktionierte gut.
+
+- Prozessmethoden: Methoden wie teilstandardisierte Interviews und das Durchsprechen eines Paper Prototypes mit Nutzer:innen erwiesen sich als hilfreich für das Projekt.
+
+Was schlecht lief
+
+- Unklare Spezifikationen: Mehrarbeit entstand vor allem durch unzureichend definierte oder kommunizierte Aufgaben. Dies führte teils zu fehlerhaften oder abweichenden Umsetzungen, etwa bei der Animation im Phasescreen.
+
+- Mangel an übergreifendem Wissen: Zu wenige Personen hatten Einblick in alle Aspekte des Projekts, was die Arbeitsteilung in manchen Situationen erschwerte.
+
+- Dokumentation und Aufgabenbeschreibung: Aufgaben wurden teilweise nicht präzise genug dokumentiert, was spätere Korrekturen nötig machte.
+
+Was sich wie Zeitverschwendung angefühlt hat
+
+- Nacharbeiten aufgrund unklarer Aufgaben: Die Anpassungen von bereits umgesetzten Features (z. B. Animationen) hätten durch klarere Spezifikationen im Vorfeld vermieden werden können.
+
+- Doppelarbeit durch vage Designvorgaben: Entwürfe oder Anforderungen, die nachträglich angepasst werden mussten, führten zu ineffizientem Ressourceneinsatz.
 
 ### Zukünftige features die implementiert werden müssen:
 Vollständige Implementierung von Mehrspieler-Funktionen
