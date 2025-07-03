@@ -21,8 +21,10 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 </div>
 <div style="display: flex; align-items: flex-start;">
 
-  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_item.jpg';" alt="Wiki Item Screenshot" width="30%" margin-right="5%">
+  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_item.jpg';" alt="Wiki Item Screenshot" width="30%" >
   
+  <img src="assets/images/accessibility_eval_docu/wiki_faction_desc.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_desc.jpg';" alt="Wiki Faction Description Screenshot" width="30%" margin-right="10%">
+
   <div style="width:30%;">
     <p>
       Hier ist links der Teil der Wikiseite zu sehen, welcher sich auf die Items bezieht. Hier wird mehrfach eine zu geringe Größe des "Touch-Target" bemängelt. Dies ließe sich durch die festlegung einer Mindesthöhe des Containers mit dem GestureDetector von 48dp erreichen.
@@ -32,10 +34,13 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
     </p>
   </div>
 
-  <img src="assets/images/accessibility_eval_docu/wiki_faction_desc.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_desc.jpg';" alt="Wiki Faction Description Screenshot" width="30%" margin-left="5%">
-
 </div>
 <div style="display: flex; align-items: flex-start;">
+
+   <img src="assets/images/accessibility_eval_docu/wiki_faction_occurence.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_occurence.jpg';" alt="Wiki Faction Occurrence" width="30%">
+
+   <img src="assets/images/accessibility_eval_docu/wiki_faction_unit.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_unit.jpg';" alt="Wiki Faction Unit Screenshot" width="30%" margin-right="10%">
+
    <div style="width:30%;">
     <p>
       Der linke der beiden Screenshots zeigt die Occurrence auf der Faction Wiki Page. Hier wird bemerkt, dass das Touch Target zu klein sei. Dies wird bei allen Occurrences angemerkt, auch wenn der Text kurz genug ist, dass das Touch Target nicht zur Anwendung kommt. Dies kann durch Erhöhen der Mindesttextgröße bzw. Einführen einer Mindesthöhe für den Container bzw. den GestureDetector erreicht werden.
@@ -44,10 +49,6 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
       Der rechte Screenshot zeigt den Unit-Abschnitt der Wikipage. Hier wird nur ein das Fehlen eines Item Labels für die Pfeile links und rechts des Page Indicators bemängelt. Dies ist bei allen Card Caroussels innerhalb der App der Fall und ließe sich durch ein hinzufügen des Item Labels innerhalb der PageIndicator-Klasse lösen.
     </p>
   </div>
-
-  <img src="assets/images/accessibility_eval_docu/wiki_faction_occurence.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_occurence.jpg';" alt="Wiki Faction Occurrence" width="30%" margin-left="10%">
-
-  <img src="assets/images/accessibility_eval_docu/wiki_faction_unit.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_unit.jpg';" alt="Wiki Faction Unit Screenshot" width="30%">
 
 </div>
 
@@ -101,15 +102,15 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 <div style="display: flex; align-items: flex-start;">
 
-  <img src="assets/images/accessibility_eval_docu/ingame_beginselection.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_beginselection.jpg';" alt="Ingame Who Begins Screenshot" width="30%" margin-right="5%">
+  <img src="assets/images/accessibility_eval_docu/ingame_beginselection.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_beginselection.jpg';" alt="Ingame Who Begins Screenshot" width="30%">
   
+   <img src="assets/images/accessibility_eval_docu/ingame_beginselection_detail.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_beginselection_detail.jpg';" alt="Ingame Who Begins Screenshot" width="30%" margin-right="10%">
+
   <div style="width:30%;">
     <p>
       Hier ist die "Who begins?" Page zu sehen. Der einzige Punkt, der hier seitens des Accessibility Scanners angemahnt wird ist die Erhöhung des Kontrastes zwischen dem Würfel und dem Hintergrund. Dies ließe sich durch eine Verdunklung des Hintergrundes oder einer farblichen Anpassung des Würfels beheben.
     </p>
   </div>
-
-  <img src="assets/images/accessibility_eval_docu/ingame_beginselection_detail.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_beginselection_detail.jpg';" alt="Ingame Who Begins Screenshot" width="30%" margin-left="5%">
 
 </div>
 
