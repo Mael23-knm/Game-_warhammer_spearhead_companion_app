@@ -9,6 +9,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 <div style="display: flex; align-items: flex-start;>
 
   <img src="assets/images/accessibility_eval_docu/wiki_main.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_main.jpg';" alt="Wiki Main Screenshot" width="30%">
+  
   <img src="assets/images/accessibility_eval_docu/wiki_faction.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction.jpg';" alt="Wiki Faction Screenshot" width="30%" margin-right="10%">
 
   <div style="width:30%;">
