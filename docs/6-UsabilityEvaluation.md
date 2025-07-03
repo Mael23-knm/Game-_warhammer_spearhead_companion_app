@@ -1,4 +1,4 @@
-# Usability Evaluation -
+# Usability Evaluation
 
 ## Dokumentation Accessibility
 
@@ -8,8 +8,8 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 <div style="display: flex; align-items: flex-start;">
 
-  <img src="assets/images/accessibility_eval_docu/wiki_main.jpg" alt="Wiki Main Screenshot" width="30%">
-  <img src="assets/images/accessibility_eval_docu/wiki_faction.jpg" alt="Wiki Faction Screenshot" width="30%" margin-right="10%">
+  <img src="assets/images/accessibility_eval_docu/wiki_main.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_main.jpg';" alt="Wiki Main Screenshot" width="30%">
+  <img src="assets/images/accessibility_eval_docu/wiki_faction.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction.jpg';" alt="Wiki Faction Screenshot" width="30%" margin-right="10%">
 
   <div style="width:30%;">
     <p>
@@ -20,7 +20,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 </div>
 <div style="display: flex; align-items: flex-start;">
 
-  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" alt="Wiki Item Screenshot" width="30%" margin-right="5%">
+  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_item.jpg';" alt="Wiki Item Screenshot" width="30%" margin-right="5%">
   
   <div style="width:30%;">
     <p>
@@ -31,7 +31,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
     </p>
   </div>
 
-  <img src="assets/images/accessibility_eval_docu/wiki_item.jpg" alt="Wiki Item Screenshot" width="30%" margin-left="5%">
+  <img src="assets/images/accessibility_eval_docu/wiki_faction_desc.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_desc.jpg';" alt="Wiki Faction Description Screenshot" width="30%" margin-left="5%">
 
 </div>
 
