@@ -6,7 +6,7 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 ### Wiki-Seite
 
-<div style="display: flex; align-items: flex-start;">
+<div style="display: flex; align-items: flex-start;>
 
   <img src="assets/images/accessibility_eval_docu/wiki_main.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_main.jpg';" alt="Wiki Main Screenshot" width="30%">
   <img src="assets/images/accessibility_eval_docu/wiki_faction.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction.jpg';" alt="Wiki Faction Screenshot" width="30%" margin-right="10%">
@@ -32,6 +32,96 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
   </div>
 
   <img src="assets/images/accessibility_eval_docu/wiki_faction_desc.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_desc.jpg';" alt="Wiki Faction Description Screenshot" width="30%" margin-left="5%">
+
+</div>
+<div style="display: flex; align-items: flex-start;">
+   <div style="width:30%;">
+    <p>
+      Der linke der beiden Screenshots zeigt die Occurrence auf der Faction Wiki Page. Hier wird bemerkt, dass das Touch Target zu klein sei. Dies wird bei allen Occurrences angemerkt, auch wenn der Text kurz genug ist, dass das Touch Target nicht zur Anwendung kommt. Dies kann durch Erhöhen der Mindesttextgröße bzw. Einführen einer Mindesthöhe für den Container bzw. den GestureDetector erreicht werden.
+    </p>
+    <p>
+      Der rechte Screenshot zeigt den Unit-Abschnitt der Wikipage. Hier wird nur ein das Fehlen eines Item Labels für die Pfeile links und rechts des Page Indicators bemängelt. Dies ist bei allen Card Caroussels innerhalb der App der Fall und ließe sich durch ein hinzufügen des Item Labels innerhalb der PageIndicator-Klasse lösen.
+    </p>
+  </div>
+
+  <img src="assets/images/accessibility_eval_docu/wiki_faction_occurence.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_occurence.jpg';" alt="Wiki Faction Occurrence" width="30%" margin-left="10%">
+
+  <img src="assets/images/accessibility_eval_docu/wiki_faction_unit.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_unit.jpg';" alt="Wiki Faction Unit Screenshot" width="30%">
+
+</div>
+
+<div style="display: flex; align-items: flex-start;">
+
+  <img src="assets/images/accessibility_eval_docu/wiki_faction_unit_color.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/wiki_faction_unit_color.jpg';" alt="Wiki Faction Unit Color" width="30%" margin-right="5%">
+
+   <div style="width:65%;">
+    <p>
+      Auf diesem Screenshot ist der untere Teil des Unit-Abschnitts der Faction Wiki Page zu sehen. Der Mangel hier ist ein Fehlen an Kontrast zwischen Vorder- und Hintergrund. Dieser lässt sich wie bei den Kontrastmängeln oben bereits erwähnt beheben.
+    </p>
+  </div>
+
+</div>
+
+### Join- & Hostpage
+
+<div style="display: flex; align-items: flex-start;>
+
+  <img src="assets/images/accessibility_eval_docu/host_id.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/host_id.jpg';" alt="Host Screenshot ID field" width="30%">
+  <img src="assets/images/accessibility_eval_docu/host_copy.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/host_copy.jpg';" alt="Host Screenshot Copy Btn" width="30%" margin-right="10%">
+
+  <div style="width:30%;">
+    <p>
+      Auf dem linken Screenshot ist das Menü des Host zu sehen, bei welchem das Fehlen eines Accessibility Labels bemängelt wird. Dies kann durch hinzufügen eines solchen beseitigt werden.
+    </p>
+    <p>
+      Auf dem rechten Screenshot hingegen ist der Copy-Button nebst der GameID zu sehen, welcher kein für Screenreader verständliches Label habe. Dies lässt sich wie bei den Card Caroussels oben beheben. Dieser Fehler in der Zugänglichkeit ist ebenso bei der JoinPage zu betrachten und auf die gleiche Weise zu beheben. Sonst sind keine Fehler auf der Join- & HostPage aufgetreten.
+    </p>
+  </div>
+
+</div>
+
+### Ingame-Pages
+
+<div style="display: flex; align-items: flex-start;>
+
+  <img src="assets/images/accessibility_eval_docu/ingame_lobby.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_lobby.jpg';" alt="Ingame Lobby Main Screenshot" width="30%">
+  <img src="assets/images/accessibility_eval_docu/ingame_lobby_players.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_lobby_players.jpg';" alt="Ingame Lobby Players Screenshot" width="30%" margin-right="10%">
+
+  <div style="width:30%;">
+    <p>
+      Auf dem linken Screenshot ist die Ingame Lobby komplett zu sehen. Die Lösung von zwei der hier bemängelten Punkte wurden schon weiter oben in anderen Screens besprochen (Label des Copy Button & Kontrast des FactionSelect GestureDetectors und dem Hintergrund)
+    </p>
+    <p>
+      Auf dem rechten Screenshot ist die Anzeige der GameID, als auch der teilnehmenden Spieler, zu sehen. Hier wird ein Mangel des Textes im accessibility label angezeigt, welcher sich, wie weiter oben ebenfalls bereits schon erwähnt, durch ein hinzufügen eines solchen beheben lässt. 
+    </p>
+  </div>
+
+</div>
+
+<div style="display: flex; align-items: flex-start;">
+
+  <img src="assets/images/accessibility_eval_docu/ingame_beginselection.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_beginselection.jpg';" alt="Ingame Who Begins Screenshot" width="30%" margin-right="5%">
+  
+  <div style="width:30%;">
+    <p>
+      Hier ist die "Who begins?" Page zu sehen. Der einzige Punkt, der hier seitens des Accessibility Scanners angemahnt wird ist die Erhöhung des Kontrastes zwischen dem Würfel und dem Hintergrund. Dies ließe sich durch eine Verdunklung des Hintergrundes oder einer farblichen Anpassung des Würfels beheben.
+    </p>
+  </div>
+
+  <img src="assets/images/accessibility_eval_docu/ingame_beginselection_detail.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_beginselection_detail.jpg';" alt="Ingame Who Begins Screenshot" width="30%" margin-left="5%">
+
+</div>
+
+<div style="display: flex; align-items: flex-start;>
+
+  <img src="assets/images/accessibility_eval_docu/ingame_faction.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_faction.jpg';" alt="Ingame Faction Page Unit Screenshot" width="30%">
+  <img src="assets/images/accessibility_eval_docu/ingame_faction_detail.jpg" onerror="this.src='../assets/images/accessibility_eval_docu/ingame_faction_detail.jpg';" alt="Ingame Faction Page Unit Detail Screenshot" width="30%" margin-right="10%">
+
+  <div style="width:30%;">
+    <p>
+      Auf diesen Screenshots ist der Teil der Ingame-Faction-Page zu sehen, welcher sich von der regulären Wiki-Faction-Page unterscheidet, nämlich der Bereich für Veränderungen bestimmter Werte. Hier wird das Fehlen eines Item-Labels für die Plus-/Minusbuttons angemerkt, als auch die nicht hinreichende Größe dieser Buttons als Touch Target. Die Lösungen hierfür sind das hinzufügen entsprechender Labels bzw. das Einstellen einer Mindestgröße für diese Buttons.
+    </p>
+  </div>
 
 </div>
 
