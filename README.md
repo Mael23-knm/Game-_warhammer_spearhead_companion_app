@@ -8,10 +8,10 @@
 
 Please complete the following list according to the instructions provided in the "Grading" section on Moodle before your final presentation.
 
-- Lab 1+2 (User Research): 15 % [10-30%]
-- Lab 3 (Design...): 30 % [15-35%]
-- Lab 4+5 (Implementation, App): 40 % [35-55%]
-- Lab 6 (UX Evaluation): 15 % [5-20%]
+- Lab 1+2 (User Research): 15 %
+- Lab 3 (Design...): 30 %
+- Lab 4+5 (Implementation, App): 40 %
+- Lab 6 (UX Evaluation): 15 %
 
 ## Read This
 
