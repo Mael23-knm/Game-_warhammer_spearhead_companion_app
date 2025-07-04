@@ -239,6 +239,16 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
 
 ## Tabellarische Übersicht und Bewertung der Usability Findings
 
+### Bewertungsskala der Usability Findings
+
+| Severity | Beschreibung | Auswirkungen auf den Nutzer | Priorität |
+| -------- | ------------ | --------------------------- | --------- |
+| **Critical** | Verhindert zentrale Aufgaben oder verursacht gravierende Fehler. | Nutzung wird abgebrochen oder Ziel nicht erreicht. | Sehr hoch |
+| **Major** | Erhebliche Behinderung, aber Aufgabe bleibt mit Mühe lösbar. | Hohe Frustration, Umwege notwendig. | Hoch |
+| **Minor** | Geringfügige Irritation oder Inkonsistenz ohne Funktionsverlust. | Kaum Beeinträchtigung, aber kleine Unzufriedenheit möglich. | Niedrig |
+
+### Auflistung und Bewertung der Findings
+
 | Beschreibung des Problems | Bewertung (minor, major, critical) | Verwendete Usability Method | Möglicher Fix |
 | ------------------------- | ---------------------------------- | --------------------------- | ------------- |
 | _Desc_                    | _Severity_                         | _method_                    | _fix_         |
