@@ -236,3 +236,9 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
 2. **Erwartungskonflikte:**
    - Zu schnelle Übergänge zwischen Screens
    - Dropdown-Menüs nicht als interaktiv erkennbar
+
+## Tabellarische Übersicht und Bewertung der Usability Findings
+
+| Beschreibung des Problems | Bewertung (minor, major, critical) | Verwendete Usability Method | Möglicher Fix |
+| ------------------------- | ---------------------------------- | --------------------------- | ------------- |
+| _Desc_                    | _Severity_                         | _method_                    | _fix_         |

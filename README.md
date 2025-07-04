@@ -2,19 +2,16 @@
 
 ![Build Status](https://code.fbi.h-da.de/hci-trapp/hci-lab-stud-base/badges/main/pipeline.svg)
 
-
 # Code Freeze Date: 25.06.2025
-
 
 # Work Matrix
 
 Please complete the following list according to the instructions provided in the "Grading" section on Moodle before your final presentation.
 
-- Lab 1+2 (User Research): ??? %
-- Lab 3 (Design...): ??? %
-- Lab 4+5 (Implementation, App): ??? %
-- Lab 6 (UX Evaluation): ??? %
-
+- Lab 1+2 (User Research): 15 % [10-30%]
+- Lab 3 (Design...): 30 % [15-35%]
+- Lab 4+5 (Implementation, App): 40 % [35-55%]
+- Lab 6 (UX Evaluation): 15 % [5-20%]
 
 ## Read This
 
@@ -45,39 +42,48 @@ dart run build_runner watch
 - check regularly for new lib versions `flutter pub outdated`
 
 ## Check and run the docs locally
+
 Install docker or [docker desktop](https://www.docker.com/products/docker-desktop/). Make sure, docker runs.
 
 ### Windows, Linux, Mac with Intel
-Open your cloned project with VS Code and start a terminal. 
+
+Open your cloned project with VS Code and start a terminal.
 
 Set Powershell as your default terminal in VS Code:
+
 - Click the dropdown icon at the top-right of the terminal panel.
 - Select default profile
 - choose PowerShell from the list
 
 Pull the container
+
 ```
   docker pull registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs
 ```
 
 Run the container
+
 ```
 docker run -p 0.0.0.0:8080:8080 -v  ${pwd}:/home -w /home -it registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs mkdocs serve
 ```
-If you use windows cmd shell use `%cd%` for the current path, in linux/bash use `$(pwd)`. 
+
+If you use windows cmd shell use `%cd%` for the current path, in linux/bash use `$(pwd)`.
 
 Open your browser with http://localhost:8080/ and check your docs.
 
 ### Mac M...
+
 Start a terminal and navigate to your cloned repository or open a terminal in VS Code with your project.
 Pull the container
+
 ```
   docker pull registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs-mac
 ```
 
-Run the container 
+Run the container
+
 ```
-docker run --name hci_mkdocs --rm -it -p 8000:8000 -v "$(pwd):/docs" registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs-mac 
+docker run --name hci_mkdocs --rm -it -p 8000:8000 -v "$(pwd):/docs" registry.code.fbi.h-da.de/hci-trapp-public/hci-docker/build-mkdocs-mac
 ```
 
 Open your browser with http://localhost:8000/ and check your docs.
