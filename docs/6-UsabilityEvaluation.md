@@ -255,3 +255,20 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
 | TouchTarget teils zu klein bei GestureDetectors auf Wiki Hauptseite bei manchen der Items, auf der Wiki Faction Page bei den Occurrences und der Ingame Faction Page bei den Plus- / Minusbuttons | minor                              | Accessibility Scanner       | Festlegen einer Mindesthöhe der Buttons bzw. der GestureDetectors von 48dp                    |
 | Fehlende Item Labels für manche der Icons                                                                                                                                                         | minor                              | Accessibility Scanner       | Hinzufügen eines Item Labels                                                                  |
 | Fehlende Accessibility Labels für Eingabetexte                                                                                                                                                    | minor                              | Accessibility Scanner       | Hinzufügen der Accessibility Labels                                                           |
+
+
+
+## Reflexion und kritische Analyse der verwendeten Usability Methods
+
+Die genutzten Usability Methods lieferten wertvolle Einblicke in die Barrieren und Schwächen der App, insbesondere im Hinblick auf Zugänglichkeit und intuitive Bedienung.
+
+Der Accessibility Scanner war hilfreich, um Mängel in Bezug auf Kontrast, Touch-Targets und Screenreader-Kompatibilität zu identifizieren. Allerdings waren die hier gefundenen Punkte eher gering in der Auswirkung auf den Nutzer. Da sich der Accessibility Scanner in seinen Findings fast exklusiv auf die von ihm angefertigten Screenshots stützt stellt sich die Frage nach der Vollständigkeit der Ergebnisse, welche sich bei exklusiver Anwendung dieser Methodik erzielen lässt.
+
+Der Cognitive Walkthrough ermöglichte es, die App aus Sicht eines neuen Nutzers zu bewerten. Diese Methode erwies sich als besonders effektiv, um Probleme in der Navigation und im Feedbackverhalten aufzudecken. Vor allem die Diskrepanz zwischen Nutzererwartungen und tatsächlichem Verhalten der App – etwa bei der Game-ID-Eingabe oder dem abrupten Screen-Wechsel – konnte durch diese qualitative Methode gut sichtbar gemacht werden. Gleichzeitig ist der Cognitive Walkthrough jedoch stark subjektiv geprägt und hängt von der Erfahrung und Wahrnehmung des Testers ab. Eine ergänzende Perspektive durch weitere Durchgänge mit anderen Personen hätte die Aussagekraft erhöht.
+
+Der ergänzend durchgeführte Thinking-Aloud-Test mit zwei Nutzern unterschiedlicher Erfahrungsstufen erwies sich als besonders aufschlussreich, um unmittelbare Gedanken, Irritationen und Erwartungen während der Nutzung zu erfassen. Dabei konnten sowohl typische Einstiegsprobleme von unerfahrenen Nutzern als auch vertiefte Nutzungserwartungen erfahrener Spieler identifiziert werden.
+
+Der Thinking-Aloud-Test zeigte, dass die App eine gute Grundlage bietet, aber insbesondere bei der visuellen Führung und der Kennzeichnung von Interaktionen noch weiterentwickelt werden sollte. Die Methode erwies sich als äußerst hilfreich, um echte Nutzungshürden und Denkprozesse nachvollziehen zu können, die in anderen Testformen oft verborgen bleiben, auch wenn mit dem Einbezug echter Nutzer ein nicht unerheblicher Aufwand verbunden ist.
+
+    
+Die Kombination aus objektiver Scanner-Analyse, kognitiver Walkthrough-Methode und Thinking-Aloud-Tests mit unterschiedlichen Erfahrungsgraden ermöglichte eine vielschichtige Bewertung der App. Insgesamt zeigt sich, dass die grundlegenden Konzepte funktional funktionieren, jedoch im Detail noch Optimierungspotenzial insbesondere bei Nutzerführung, visueller Rückmeldung und teils Barrierefreiheit besteht. Zu den Thinking-Aloud Test lässts sich noch ergänzen, dass manche der Äußerungen von Testpersonen widersprüchlich sein können bzw. waren. Dies lässt sich auf Unterschiede in Geschmacksfragen, als auch unterschiedliche technische Expertise zurückführen.
