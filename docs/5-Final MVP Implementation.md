@@ -76,14 +76,14 @@ Ergänzungen in Sprachdateien
 
 ### Implementations Dokumentation
 
-<div style="display: flex; flex-direction: column; align-items: center;">
+<div style="display: flex; align-items: flex-start;">
 
   <div style="display: flex; justify-content: center; gap: 20px;">
   <img src="assets/images/Final screens/Final Wiki page.jpg" onerror="this.src='../assets/images/Final screens/Final Wiki page.jpg';" alt="Wiki Screenshot" width="30%" >
 
 </div>
 
-  <div style="max-width: 30%; margin-top: 1rem; text-align: center;">
+  <div style="width:30%;">
     <p>
       Als wir angefangen haben, mit der Hilfe von Figma das Layout zu konzipieren, war es uns wichtig, schnell an die Informationen heranzukommen, die man gerade braucht. Deshalb haben wir ein einfach zu verstehendes Menü gewählt, das nur in 3 Seiten unterteilt ist.
     </p>
@@ -103,7 +103,7 @@ Ergänzungen in Sprachdateien
 
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/AOS symbol.jpg" onerror="this.src='../assets/images/Final screens/AOS symbol.jpg';" alt="AOS symbol" width="30%" >
 
@@ -113,7 +113,7 @@ Ergänzungen in Sprachdateien
 
   </div>
 
-  <div style="max-width: 30%; margin-top: 1rem; text-align: center;">
+  <div style="width:30%;">
     <p>
       Wir hatten zu beginn 2 Farbschemas, an die wir uns zum teile noch halten:
       Wir wollten, dass die Farben zu dem Farbschema von Warhammer 
@@ -162,7 +162,7 @@ Ergänzungen in Sprachdateien
 
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Faction page Battle traits.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Battle traits.jpg';" alt="Final Faction page Battle traits" width="30%" >
 
@@ -172,7 +172,7 @@ Ergänzungen in Sprachdateien
 
   </div>
 
-  <div style="max-width: 30%; margin-top: 1rem; text-align: center;">
+  <div style="width:30%;">
     <p>
       Wenn man in der Wiki page auf eine der Factions drücken sollte, kommt man auf die “Army-Page”, diese bietet alle Informationen dar, die wichtig sind, um seine Fraktion spielen zu können.
     </p>
@@ -192,7 +192,7 @@ Ergänzungen in Sprachdateien
 
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Join game.jpg" onerror="this.src='../assets/images/Final screens/Final Join game.jpg';" alt="Final Join game" width="30%" >
 
@@ -200,7 +200,7 @@ Ergänzungen in Sprachdateien
 
   </div>
 
-  <div style="max-width: 30%; margin-top: 1rem; text-align: center;">
+  <div style="width:30%;">
     <p>
       Wenn zugelassen, aktiviert sich die Kamera, liest QR-Codes ein und es lässt sich die Game-ID kopieren.
       im Moment werden Game ID’s gelesen, aber eine richtige verbindung ist noch nicht implementiert.
@@ -218,7 +218,7 @@ Ergänzungen in Sprachdateien
 
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Join game lobby.jpg" onerror="this.src='../assets/images/Final screens/Final Join game lobby.jpg';" alt="Final Join game lobby" width="30%" >
 
@@ -226,7 +226,7 @@ Ergänzungen in Sprachdateien
 
   </div>
 
-  <div style="max-width: 30%; margin-top: 1rem; text-align: center;">
+  <div style="width:30%;">
     <p>
       Sobald beide Spieler bereit sind und gestartet wird, wählen beide Spieler ihre Fraktion, haben aber ebenfalls die Möglichkeit, die Game Lobby zu verlassen.
       Die GameID, der Host und der Client werden hier angezeigt, um sicher zu sein, dass die Spieler in der gleichen Lobby sind.
@@ -239,14 +239,14 @@ Ergänzungen in Sprachdateien
 
 </div>
 
-<div style="display: flex; flex-direction: column; align-items: center;">
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Phases screen.jpg" onerror="this.src='../assets/images/Final screens/Final Phases screen.jpg';" alt="Final Phases screen" width="30%" >
   <img src="assets/images/Final screens/Final Ingame Screen.jpg" onerror="this.src='../assets/images/Final screens/Final Ingame Screen.jpg';" alt="Final Ingame Screen" width="30%" >
 
   </div>
 
-  <div style="max-width: 30%; margin-top: 1rem; text-align: center;">
+  <div style="width:30%;">
     <p>
       Nach dem Auswürfen des ersten Spielers wird nun eine Animation gezeigt, die jede neue “Spielphase” verkündet.
       Diese Spielphasen sind relevant, um bestimmte fähigkeiten zu verwenden, mit Fern- oder Nahkampfwaffen zu kämpfen oder um Magie zu nutzen.
