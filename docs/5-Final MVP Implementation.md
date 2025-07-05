@@ -81,9 +81,7 @@ Ergänzungen in Sprachdateien
 
   <img src="assets/images/Final screens/Final Wiki page.jpg" onerror="this.src='../assets/images/Final screens/Final Wiki page.jpg';" alt="Wiki Screenshot" width="30%" >
 
-</div>
-
-  <div style="width:30%;">
+  <div style="width:70%;">
     <p>
       Als wir angefangen haben, mit der Hilfe von Figma das Layout zu konzipieren, war es uns wichtig, schnell an die Informationen heranzukommen, die man gerade braucht. Deshalb haben wir ein einfach zu verstehendes Menü gewählt, das nur in 3 Seiten unterteilt ist.
     </p>
@@ -107,13 +105,11 @@ Ergänzungen in Sprachdateien
 
   <img src="assets/images/Final screens/AOS symbol.jpg" onerror="this.src='../assets/images/Final screens/AOS symbol.jpg';" alt="AOS symbol" width="30%" >
 
-  <img src="assets/images/logo1.png" onerror="this.src='../assets/images/logo1.png';" alt="Logo 1" width="30%" margin-right="10%">
+  <img src="assets/images/logo1.png" onerror="this.src='../assets/images/logo1.png';" alt="Logo 1" width="30%">
 
-  <img src="assets/images/logo2.png" onerror="this.src='../assets/images/logo2.png';" alt="Logo 2" width="30%" margin-right="10%">
+  <img src="assets/images/logo2.png" onerror="this.src='../assets/images/logo2.png';" alt="Logo 2" width="30%">
 
-  </div>
-
-  <div style="width:30%;">
+  <div style="width:100%;">
     <p>
       Wir hatten zu beginn 2 Farbschemas, an die wir uns zum teile noch halten:
       Wir wollten, dass die Farben zu dem Farbschema von Warhammer 
@@ -160,19 +156,14 @@ Ergänzungen in Sprachdateien
     </p>
   </div>
 
-</div>
-
-<div style="display: flex; align-items: flex-start;">
+  </div>
 
   <img src="assets/images/Final screens/Final Faction page Battle traits.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Battle traits.jpg';" alt="Final Faction page Battle traits" width="30%" >
 
   <img src="assets/images/Final screens/Final Faction page Unit.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Unit.jpg';" alt="Final Faction page Unit" width="30%" >
 
   <img src="assets/images/Final screens/Final Faction page Abilities.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Abilities.jpg';" alt="Final Faction page Abilities" width="30%" >
-
-  </div>
-
-  <div style="width:30%;">
+  <div style="width:100%;">
     <p>
       Wenn man in der Wiki page auf eine der Factions drücken sollte, kommt man auf die “Army-Page”, diese bietet alle Informationen dar, die wichtig sind, um seine Fraktion spielen zu können.
     </p>
@@ -192,14 +183,9 @@ Ergänzungen in Sprachdateien
 
 </div>
 
-<div style="display: flex; align-items: flex-start;">
-
   <img src="assets/images/Final screens/Final Join game.jpg" onerror="this.src='../assets/images/Final screens/Final Join game.jpg';" alt="Final Join game" width="30%" >
 
   <img src="assets/images/Final screens/Final Create Game.jpg" onerror="this.src='../assets/images/Final screens/Final Create Game.jpg';" alt="Final Create Game" width="30%" >
-
-  </div>
-
   <div style="width:30%;">
     <p>
       Wenn zugelassen, aktiviert sich die Kamera, liest QR-Codes ein und es lässt sich die Game-ID kopieren.
@@ -214,7 +200,7 @@ Ergänzungen in Sprachdateien
     <p>
       Hier ist gerade ebenfalls noch keine korrekte implementation der Verbindung erstellt, es ist also immer eine “Default” Host und client, die gegeneinander spielen.
     </p>
-  </div>
+    </div>
 
 </div>
 
@@ -223,8 +209,6 @@ Ergänzungen in Sprachdateien
   <img src="assets/images/Final screens/Final Join game lobby.jpg" onerror="this.src='../assets/images/Final screens/Final Join game lobby.jpg';" alt="Final Join game lobby" width="30%" >
 
   <img src="assets/images/Final screens/Final who starts.jpg" onerror="this.src='../assets/images/Final screens/Final who starts.jpg';" alt="Final who starts" width="30%" >
-
-  </div>
 
   <div style="width:30%;">
     <p>
@@ -243,8 +227,6 @@ Ergänzungen in Sprachdateien
 
   <img src="assets/images/Final screens/Final Phases screen.jpg" onerror="this.src='../assets/images/Final screens/Final Phases screen.jpg';" alt="Final Phases screen" width="30%" >
   <img src="assets/images/Final screens/Final Ingame Screen.jpg" onerror="this.src='../assets/images/Final screens/Final Ingame Screen.jpg';" alt="Final Ingame Screen" width="30%" >
-
-  </div>
 
   <div style="width:30%;">
     <p>
