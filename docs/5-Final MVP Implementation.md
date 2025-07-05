@@ -27,6 +27,7 @@ Was sich wie Zeitverschwendung angefühlt hat
 - Doppelarbeit durch vage Designvorgaben: Entwürfe oder Anforderungen, die nachträglich angepasst werden mussten, führten zu ineffizientem Ressourceneinsatz.
 
 ### Zukünftige features die implementiert werden müssen:
+
 Vollständige Implementierung von Mehrspieler-Funktionen
 
 - Richtige QR-Code-Verbindung
@@ -71,14 +72,13 @@ In den meisten Fällen hat ein Modell nur 1 HP, was die Anzeige mehrerer Einheit
 Modelle mit mehreren HP haben normalerweise eine geringe Anzahl, was die Option zur Mehrfacheinheitenanzeige nur als mögliche, optionale Ergänzung sinnvoll macht.
 
 Ergänzungen in Sprachdateien
-- In bestimmten Fällen fehlen noch Einträge in den Sprachdateien – diese müssen ergänzt und korrekt implementiert werden.
 
+- In bestimmten Fällen fehlen noch Einträge in den Sprachdateien – diese müssen ergänzt und korrekt implementiert werden.
 
 ### Implementations Dokumentation
 
 <div style="display: flex; align-items: flex-start;">
 
-  <div style="display: flex; justify-content: center; gap: 20px;">
   <img src="assets/images/Final screens/Final Wiki page.jpg" onerror="this.src='../assets/images/Final screens/Final Wiki page.jpg';" alt="Wiki Screenshot" width="30%" >
 
 </div>
