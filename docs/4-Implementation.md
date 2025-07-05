@@ -31,7 +31,7 @@
 
 Document your app with a rough [class diagram in mermaid]()
 
-``` mermaid
+mermaid
 classDiagram
 
 %% ======================
