@@ -1,5 +1,3 @@
-<div style="width:100%;">
-
 # Abschluss MVP Implementation
 
 ## Reflexion:
@@ -79,7 +77,6 @@ Ergänzungen in Sprachdateien
 
 ### Implementations Dokumentation
 
-</div>
 
 <div style="display: flex; align-items: flex-start;">
 
@@ -187,6 +184,7 @@ Ergänzungen in Sprachdateien
 
 </div>
 
+<div style="display: flex; align-items: flex-start;">
   <img src="assets/images/Final screens/Final Join game.jpg" onerror="this.src='../assets/images/Final screens/Final Join game.jpg';" alt="Final Join game" width="30%" >
 
   <img src="assets/images/Final screens/Final Create Game.jpg" onerror="this.src='../assets/images/Final screens/Final Create Game.jpg';" alt="Final Create Game" width="30%" >
