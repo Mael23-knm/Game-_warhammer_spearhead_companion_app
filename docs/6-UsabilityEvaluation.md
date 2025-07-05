@@ -241,14 +241,17 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
 
 ### Bewertungsskala der Usability Findings
 
-| Severity | Beschreibung | Auswirkungen auf den Nutzer | Priorität |
-| -------- | ------------ | --------------------------- | --------- |
-| **Critical** | Verhindert zentrale Aufgaben oder verursacht gravierende Fehler. | Nutzung wird abgebrochen oder Ziel nicht erreicht. | Sehr hoch |
-| **Major** | Erhebliche Behinderung, aber Aufgabe bleibt mit Mühe lösbar. | Hohe Frustration, Umwege notwendig. | Hoch |
-| **Minor** | Geringfügige Irritation oder Inkonsistenz ohne Funktionsverlust. | Kaum Beeinträchtigung, aber kleine Unzufriedenheit möglich. | Niedrig |
+| Severity     | Beschreibung                                                     | Auswirkungen auf den Nutzer                                 | Priorität |
+| ------------ | ---------------------------------------------------------------- | ----------------------------------------------------------- | --------- |
+| **Critical** | Verhindert zentrale Aufgaben oder verursacht gravierende Fehler. | Nutzung wird abgebrochen oder Ziel nicht erreicht.          | Sehr hoch |
+| **Major**    | Erhebliche Behinderung, aber Aufgabe bleibt mit Mühe lösbar.     | Hohe Frustration, Umwege notwendig.                         | Hoch      |
+| **Minor**    | Geringfügige Irritation oder Inkonsistenz ohne Funktionsverlust. | Kaum Beeinträchtigung, aber kleine Unzufriedenheit möglich. | Niedrig   |
 
 ### Auflistung und Bewertung der Findings
 
-| Beschreibung des Problems | Bewertung (minor, major, critical) | Verwendete Usability Method | Möglicher Fix |
-| ------------------------- | ---------------------------------- | --------------------------- | ------------- |
-| _Desc_                    | _Severity_                         | _method_                    | _fix_         |
+| Beschreibung des Problems                                                                                                                                                                         | Bewertung (minor, major, critical) | Verwendete Usability Method | Möglicher Fix                                                                                 |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | --------------------------- | --------------------------------------------------------------------------------------------- |
+| Kontrast in Wiki Hauptseite, Faction Wiki Seite und Who Begins Seite in Teilen zu gering                                                                                                          | minor                              | Accessibility Scanner       | Erhöhen des Kontrastes durch Änderung des Farbschemas, der Hintergrund- oder Vordergrundfarbe |
+| TouchTarget teils zu klein bei GestureDetectors auf Wiki Hauptseite bei manchen der Items, auf der Wiki Faction Page bei den Occurrences und der Ingame Faction Page bei den Plus- / Minusbuttons | minor                              | Accessibility Scanner       | Festlegen einer Mindesthöhe der Buttons bzw. der GestureDetectors von 48dp                    |
+| Fehlende Item Labels für manche der Icons                                                                                                                                                         | minor                              | Accessibility Scanner       | Hinzufügen eines Item Labels                                                                  |
+| Fehlende Accessibility Labels für Eingabetexte                                                                                                                                                    | minor                              | Accessibility Scanner       | Hinzufügen der Accessibility Labels                                                           |
