@@ -76,7 +76,6 @@ Ergänzungen in Sprachdateien
 
 ### Implementations Dokumentation
 
-</div>
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Wiki page.jpg" onerror="this.src='../assets/images/Final screens/Final Wiki page.jpg';" alt="Wiki Screenshot" width="30%" >
