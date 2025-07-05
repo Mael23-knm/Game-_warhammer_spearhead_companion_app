@@ -1,3 +1,5 @@
+<div style="width:100%;">
+
 # Abschluss MVP Implementation
 
 ## Reflexion:
@@ -76,6 +78,8 @@ Ergänzungen in Sprachdateien
 - In bestimmten Fällen fehlen noch Einträge in den Sprachdateien – diese müssen ergänzt und korrekt implementiert werden.
 
 ### Implementations Dokumentation
+
+</div>
 
 <div style="display: flex; align-items: flex-start;">
 
