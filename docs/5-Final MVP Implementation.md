@@ -155,9 +155,11 @@ Ergänzungen in Sprachdateien
     <p>
       Unser erstes Icon wurde mit der Hilfe von Recraft.ai erstellt, jedoch waren wir hiermit nicht ganz zufrieden, also haben wir mit ChatGPT ein weiteres, finales Icon erstellt.
     </p>
-  </div>
+    </div>
 
   </div>
+
+<div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Faction page Battle traits.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Battle traits.jpg';" alt="Final Faction page Battle traits" width="30%" >
 
