@@ -1,7 +1,8 @@
 # Abschluss MVP Implementation
 
 ## Reflexion:
-Was gut lief
+
+### Was gut lief:
 
 - Arbeitsteilung und Zusammenarbeit: Die Aufgaben konnten effizient aufgeteilt werden, was eine reibungslose Zusammenarbeit ermöglichte – auch ohne ständiges gemeinsames Arbeiten vor Ort.
 
@@ -11,7 +12,7 @@ Was gut lief
 
 - Prozessmethoden: Methoden wie teilstandardisierte Interviews und das Durchsprechen eines Paper Prototypes mit Nutzer:innen erwiesen sich als hilfreich für das Projekt.
 
-Was schlecht lief
+### Was schlecht lief:
 
 - Unklare Spezifikationen: Mehrarbeit entstand vor allem durch unzureichend definierte oder kommunizierte Aufgaben. Dies führte teils zu fehlerhaften oder abweichenden Umsetzungen, etwa bei der Animation im Phasescreen.
 
@@ -99,6 +100,7 @@ Ergänzungen in Sprachdateien
   </div>
 
 </div>
+
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/AOS symbol.jpg" onerror="this.src='../assets/images/Final screens/AOS symbol.jpg';" alt="AOS symbol" width="30%" >
@@ -154,7 +156,8 @@ Ergänzungen in Sprachdateien
     </p>
   </div>
 
-  </div>
+</div>
+
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Faction page Battle traits.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Battle traits.jpg';" alt="Final Faction page Battle traits" width="30%" >
@@ -181,7 +184,8 @@ Ergänzungen in Sprachdateien
     </p>
   </div>
 
-  </div>
+</div>
+
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Join game.jpg" onerror="this.src='../assets/images/Final screens/Final Join game.jpg';" alt="Final Join game" width="30%" >
@@ -204,7 +208,8 @@ Ergänzungen in Sprachdateien
     </p>
   </div>
 
-  </div>
+</div>
+
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Join game lobby.jpg" onerror="this.src='../assets/images/Final screens/Final Join game lobby.jpg';" alt="Final Join game lobby" width="30%" >
@@ -223,6 +228,9 @@ Ergänzungen in Sprachdateien
   </div>
 
   </div>
+
+</div>
+
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Phases screen.jpg" onerror="this.src='../assets/images/Final screens/Final Phases screen.jpg';" alt="Final Phases screen" width="30%" >
@@ -248,3 +256,5 @@ Ergänzungen in Sprachdateien
       Die darstellung von fähigkeiten in bestimmten phasen ist ebenfalls noch nicht implementiert, also sieht man gerade alle fähigkeiten zu jeder zeit.
     </p>
   </div>
+
+</div>
