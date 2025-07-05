@@ -76,11 +76,14 @@ Ergänzungen in Sprachdateien
 
 ### Implementations Dokumentation
 
-<div style="display: flex; align-items: flex-start;">
+<div style="display: flex; flex-direction: column; align-items: center;">
 
+  <div style="display: flex; justify-content: center; gap: 20px;">
   <img src="assets/images/Final screens/Final Wiki page.jpg" onerror="this.src='../assets/images/Final screens/Final Wiki page.jpg';" alt="Wiki Screenshot" width="30%" >
 
-  <div style="width:30%;">
+</div>
+
+  <div style="max-width: 90%; margin-top: 1rem; text-align: left;">
     <p>
       Als wir angefangen haben, mit der Hilfe von Figma das Layout zu konzipieren, war es uns wichtig, schnell an die Informationen heranzukommen, die man gerade braucht. Deshalb haben wir ein einfach zu verstehendes Menü gewählt, das nur in 3 Seiten unterteilt ist.
     </p>
@@ -231,7 +234,6 @@ Ergänzungen in Sprachdateien
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Phases screen.jpg" onerror="this.src='../assets/images/Final screens/Final Phases screen.jpg';" alt="Final Phases screen" width="30%" >
-
   <img src="assets/images/Final screens/Final Ingame Screen.jpg" onerror="this.src='../assets/images/Final screens/Final Ingame Screen.jpg';" alt="Final Ingame Screen" width="30%" >
 
   <div style="width:30%;">
