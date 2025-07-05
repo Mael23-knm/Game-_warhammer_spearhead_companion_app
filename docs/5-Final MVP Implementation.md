@@ -226,8 +226,6 @@ Ergänzungen in Sprachdateien
     </p>
   </div>
 
-  </div>
-
 </div>
 
 <div style="display: flex; align-items: flex-start;">
