@@ -25,7 +25,7 @@
 
 ![Warhammer Figma Design](assets/WarhammerFigmaDesign.pdf)
 
-<embed src="assets/WarhammerFigmaDesign.pdf" type="application/pdf" width="100%" height="600px" onerror="this.src='../assets/WarhammerFigmaDesign.pdf';"/>
+<a href="assets/WarhammerFigmaDesign.pdf">Warhammer Figma Design</a>
 
 ## Adaption des Papier-Prototyps zum finalen Figma-Prototyp
 
