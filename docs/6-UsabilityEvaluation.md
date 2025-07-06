@@ -295,14 +295,28 @@ Nicht nachdenken, intuitiv zum Ergebnis geführt werden
 
 ### Auflistung und Bewertung der Findings
 
-| Beschreibung des Problems                                                                                                                                                                         | Bewertung (minor, major, critical) | Verwendete Usability Method | Möglicher Fix                                                                                 |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | --------------------------- | --------------------------------------------------------------------------------------------- |
-| Kontrast in Wiki Hauptseite, Faction Wiki Seite und Who Begins Seite in Teilen zu gering                                                                                                          | minor                              | Accessibility Evaluation    | Erhöhen des Kontrastes durch Änderung des Farbschemas, der Hintergrund- oder Vordergrundfarbe |
-| TouchTarget teils zu klein bei GestureDetectors auf Wiki Hauptseite bei manchen der Items, auf der Wiki Faction Page bei den Occurrences und der Ingame Faction Page bei den Plus- / Minusbuttons | minor                              | Accessibility Evaluation    | Festlegen einer Mindesthöhe der Buttons bzw. der GestureDetectors von 48dp                    |
-| Fehlende Item Labels für manche der Icons                                                                                                                                                         | minor                              | Accessibility Evaluation    | Hinzufügen eines Item Labels                                                                  |
-| Fehlende Accessibility Labels für Eingabetexte                                                                                                                                                    | minor                              | Accessibility Evaluation    | Hinzufügen der Accessibility Labels                                                           |
-| Interviewee war mit farbauswahl unzufrieden                                                                                                                                                       | major                              | Thinking aloud test         | Ändern der farben für mehr übersicht                                                          |
-| Navigationskonzept war zuerst für Interviewee verwirrend bis es kurz angemerkt wurde                                                                                                              | major                              | Thinking aloud test         | Hinzufügen von geriffelten ecken, trapezen bei großer unit size. "Dont make me think" Konzept |
+| Beschreibung des Problems | Bewertung (minor, major, critical) | Verwendete Usability Method | Möglicher Fix |
+|--------------------------|------------------------------------|-----------------------------|---------------|
+| **Accessibility Issues** |
+| Kontrast in Wiki Hauptseite, Faction Wiki Seite und Who Begins Seite in Teilen zu gering | minor | Accessibility Evaluation | Erhöhen des Kontrastes durch Änderung des Farbschemas |
+| TouchTarget teils zu klein bei GestureDetectors auf Wiki Hauptseite bei manchen der Items | minor | Accessibility Evaluation | Mindesthöhe von 48dp für Buttons/GestureDetectors |
+| Fehlende Item Labels für manche der Icons | minor | Accessibility Evaluation | Hinzufügen von Item Labels |
+| Fehlende Accessibility Labels für Eingabetexte | minor | Accessibility Evaluation | Hinzufügen der Accessibility Labels |
+| **Thinking Aloud Test Issues** |
+| Interviewee war mit Farbauswahl unzufrieden | major | Thinking aloud test | Farbpalette anpassen für bessere Übersicht |
+| Navigationskonzept war zuerst verwirrend | major | Thinking aloud test | Geriffelte Ecken, Trapeze für Units hinzufügen |
+| Ausgegraute Buttons ingame nicht als klickbar erkannt | major | Thinking aloud test | Visuelle Hervorhebung inaktiver Buttons verbessern |
+| **Cognitive Walkthrough Issues** |
+| Fehlende visuelle Hinweise auf Scrollbarkeit der Battle Traits | major | Cognitive Walkthrough | Scroll-Indikatoren oder Karussell-Design hinzufügen |
+| Geringer Kontrast des Zurück-Pfeils | minor | Cognitive Walkthrough | Dunklere Farbe oder Hintergrundfeld hinzufügen |
+| Unklare Formatierung der Game-ID | minor | Cognitive Walkthrough | Platzhaltertext hinzufügen |
+| Fehlendes Feedback nach Tippen auf "Join"-Button | major | Cognitive Walkthrough | Ladeanimation oder Bestätigungsmeldung einfügen |
+| Automatischer Screen-Wechsel zu abrupt | major | Cognitive Walkthrough | Anzeigedauer verlängern oder "Weiter"-Button |
+| Dropdown-Menü nicht als interaktiv erkennbar | major | Cognitive Walkthrough | Pfeil vergrößern oder Hervorhebungs-Effekt |
+| Game-ID unter QR-Code zu klein | minor | Cognitive Walkthrough | Schrift vergrößern |
+| Unklare Trennung der Wiki-Kategorien | minor | Cognitive Walkthrough | Bessere visuelle Trennung oder Tooltips |
+| Fehlendes Label für horizontale Navigation | minor | Cognitive Walkthrough | Label "Scrollen" hinzufügen |
+| Keine Rückmeldung bei Game-ID-Eingabe | minor | Cognitive Walkthrough | Echtzeit-Validierung implementieren |
 
 ## Reflexion und kritische Analyse der verwendeten Usability Methods
 
