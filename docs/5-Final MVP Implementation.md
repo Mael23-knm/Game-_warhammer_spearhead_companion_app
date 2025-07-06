@@ -85,7 +85,9 @@ Ein Hinzufügen der Multiplayer Funktionalität und die Vervollständigung der J
 
 Daher ist der Stand der App, den wir innerhalb dieses Projektes erreichen konnten, für uns zufriedenstellend.
 
-### Implementations Dokumentation
+## Implementations Dokumentation
+
+### Layout Wiki
 
 <div style="display: flex; align-items: flex-start;">
 
@@ -110,6 +112,8 @@ Daher ist der Stand der App, den wir innerhalb dieses Projektes erreichen konnte
   </div>
 
 </div>
+
+### Logo und Farbwahl
 
 <div style="display: flex; align-items: flex-start;">
 
@@ -171,6 +175,8 @@ Daher ist der Stand der App, den wir innerhalb dieses Projektes erreichen konnte
 
   </div>
 
+### Army Page
+
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Faction page Battle traits.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Battle traits.jpg';" alt="Final Faction page Battle traits" width="30%" >
@@ -187,7 +193,7 @@ Daher ist der Stand der App, den wir innerhalb dieses Projektes erreichen konnte
       Wenn man in der Wiki page auf eine der Factions drücken sollte, kommt man auf die “Army-Page”, diese bietet alle Informationen dar, die wichtig sind, um seine Fraktion spielen zu können.
     </p>
     <p>
-      Zur Linken sieht man den Aufbau einer Faction, oben sieht man die “Battle Traits”, Armee übergreifende Regeln, mit denen jede Fraktion sich anders spielen lässt.
+      über diesem Text sieht man den Aufbau einer Faction, oben sieht man die “Battle Traits”, Armee übergreifende Regeln, mit denen jede Fraktion sich anders spielen lässt.
     </p>
     <p>
       Darunter sieht man die Einheiten, einzelne Helden oder Gruppen an Modellen, die durch bestimmte Waffen oder Fähigkeiten ihre Armee zum Sieg bringen sollen. 
@@ -201,6 +207,8 @@ Daher ist der Stand der App, den wir innerhalb dieses Projektes erreichen konnte
   </div>
 
 </div>
+
+### Spiel betreten/erstellen
 
 <div style="display: flex; align-items: flex-start;">
   <img src="assets/images/Final screens/Final Join game.jpg" onerror="this.src='../assets/images/Final screens/Final Join game.jpg';" alt="Final Join game" width="50%" >
@@ -228,6 +236,8 @@ Daher ist der Stand der App, den wir innerhalb dieses Projektes erreichen konnte
 
 </div>
 
+### Game Lobby und Start
+
 <div style="display: flex; align-items: flex-start;">
 
   <img src="assets/images/Final screens/Final Join game lobby.jpg" onerror="this.src='../assets/images/Final screens/Final Join game lobby.jpg';" alt="Final Join game lobby" width="50%" >
@@ -248,6 +258,8 @@ Daher ist der Stand der App, den wir innerhalb dieses Projektes erreichen konnte
   </div>
 
 </div>
+
+### Ingame und Phasen
 
 <div style="display: flex; align-items: flex-start;">
 
