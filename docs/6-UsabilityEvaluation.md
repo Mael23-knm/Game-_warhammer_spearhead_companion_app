@@ -1,6 +1,6 @@
 # Usability Evaluation
 
-## Dokumentation Accessibility
+## Accessibility Evaluation
 
 Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von allen betreffenden Screens Screenshots mittels Accessibility Scanner angefertigt (z.B. Phase Page nicht relevant weil nichts gefunden oder Ingame Opponent Page, da gleich wie Wiki). Diese werden hier aufgelistet mit allen Mängeln nebst theoretischer Lösung des Problems.
 
@@ -251,12 +251,10 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
 
 | Beschreibung des Problems                                                                                                                                                                         | Bewertung (minor, major, critical) | Verwendete Usability Method | Möglicher Fix                                                                                 |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | --------------------------- | --------------------------------------------------------------------------------------------- |
-| Kontrast in Wiki Hauptseite, Faction Wiki Seite und Who Begins Seite in Teilen zu gering                                                                                                          | minor                              | Accessibility Scanner       | Erhöhen des Kontrastes durch Änderung des Farbschemas, der Hintergrund- oder Vordergrundfarbe |
-| TouchTarget teils zu klein bei GestureDetectors auf Wiki Hauptseite bei manchen der Items, auf der Wiki Faction Page bei den Occurrences und der Ingame Faction Page bei den Plus- / Minusbuttons | minor                              | Accessibility Scanner       | Festlegen einer Mindesthöhe der Buttons bzw. der GestureDetectors von 48dp                    |
-| Fehlende Item Labels für manche der Icons                                                                                                                                                         | minor                              | Accessibility Scanner       | Hinzufügen eines Item Labels                                                                  |
-| Fehlende Accessibility Labels für Eingabetexte                                                                                                                                                    | minor                              | Accessibility Scanner       | Hinzufügen der Accessibility Labels                                                           |
-
-
+| Kontrast in Wiki Hauptseite, Faction Wiki Seite und Who Begins Seite in Teilen zu gering                                                                                                          | minor                              | Accessibility Evaluation    | Erhöhen des Kontrastes durch Änderung des Farbschemas, der Hintergrund- oder Vordergrundfarbe |
+| TouchTarget teils zu klein bei GestureDetectors auf Wiki Hauptseite bei manchen der Items, auf der Wiki Faction Page bei den Occurrences und der Ingame Faction Page bei den Plus- / Minusbuttons | minor                              | Accessibility Evaluation    | Festlegen einer Mindesthöhe der Buttons bzw. der GestureDetectors von 48dp                    |
+| Fehlende Item Labels für manche der Icons                                                                                                                                                         | minor                              | Accessibility Evaluation    | Hinzufügen eines Item Labels                                                                  |
+| Fehlende Accessibility Labels für Eingabetexte                                                                                                                                                    | minor                              | Accessibility Evaluation    | Hinzufügen der Accessibility Labels                                                           |
 
 ## Reflexion und kritische Analyse der verwendeten Usability Methods
 
@@ -270,5 +268,4 @@ Der ergänzend durchgeführte Thinking-Aloud-Test mit zwei Nutzern unterschiedli
 
 Der Thinking-Aloud-Test zeigte, dass die App eine gute Grundlage bietet, aber insbesondere bei der visuellen Führung und der Kennzeichnung von Interaktionen noch weiterentwickelt werden sollte. Die Methode erwies sich als äußerst hilfreich, um echte Nutzungshürden und Denkprozesse nachvollziehen zu können, die in anderen Testformen oft verborgen bleiben, auch wenn mit dem Einbezug echter Nutzer ein nicht unerheblicher Aufwand verbunden ist.
 
-    
 Die Kombination aus objektiver Scanner-Analyse, kognitiver Walkthrough-Methode und Thinking-Aloud-Tests mit unterschiedlichen Erfahrungsgraden ermöglichte eine vielschichtige Bewertung der App. Insgesamt zeigt sich, dass die grundlegenden Konzepte funktional funktionieren, jedoch im Detail noch Optimierungspotenzial insbesondere bei Nutzerführung, visueller Rückmeldung und teils Barrierefreiheit besteht. Zu den Thinking-Aloud Test lässts sich noch ergänzen, dass manche der Äußerungen von Testpersonen widersprüchlich sein können bzw. waren. Dies lässt sich auf Unterschiede in Geschmacksfragen, als auch unterschiedliche technische Expertise zurückführen.
