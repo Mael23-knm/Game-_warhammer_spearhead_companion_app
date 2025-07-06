@@ -120,6 +120,9 @@ Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nic
 
   <img src="assets/images/logo2.png" onerror="this.src='../assets/images/logo2.png';" alt="Logo 2" width="30%">
 
+</div>
+
+<div style="display: flex; align-items: flex-start;">
   <div style="width:100%;">
     <p>
       Wir hatten zu beginn 2 Farbschemas, an die wir uns zum teile noch halten:
@@ -176,6 +179,10 @@ Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nic
   <img src="assets/images/Final screens/Final Faction page Unit.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Unit.jpg';" alt="Final Faction page Unit" width="30%" >
 
   <img src="assets/images/Final screens/Final Faction page Abilities.jpg" onerror="this.src='../assets/images/Final screens/Final Faction page Abilities.jpg';" alt="Final Faction page Abilities" width="30%" >
+
+</div>
+
+<div style="display: flex; align-items: flex-start;">
   <div style="width:100%;">
     <p>
       Wenn man in der Wiki page auf eine der Factions drücken sollte, kommt man auf die “Army-Page”, diese bietet alle Informationen dar, die wichtig sind, um seine Fraktion spielen zu können.
