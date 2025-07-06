@@ -237,6 +237,52 @@ Als einzelner Tester habe ich die Warhammer Companion App aus der Perspektive ei
    - Zu schnelle Übergänge zwischen Screens
    - Dropdown-Menüs nicht als interaktiv erkennbar
 
+
+## Thinking aloud tests
+### Interview 1:
+User hatte keine Spielerfahrung.
+
+### Kritikpunkte während thinking aloud:
+  - Ausgegraute buttons ingame (enemy faction und next phase), wusste nicht dass man die drücken kann.
+
+  - Erst nach kurzem sagen herausgefunden, dass man swipen kann.
+
+### Mochte:
+  - Die Farben, fand den Kontrast gut, vielleicht noch drop shadows hinzufügen
+
+  - Einheitenbilder, waren sehr übersichtlich
+
+### Interview 2:
+Spiel-erfahrugsgrad: Hoch 
+Informatiker mit IT Kenntnisse
+
+### Kritikpunkte während thinking aloud:
+  - Navigatuonskonzept: 
+  - Geriffelte Ecken bei Fenstern, damit gewiss ist, dass geswiped werden kann, scrollwheels und co.
+  - Trapeze für units, um sie zu verkleinern
+  - Farben waren sehr schnell stark bemängelt, zu starke Farben
+
+ingame:
+  - Suchte Nach Punkte-Tracking.
+  - Wollte sofort in der animation zu shooting phase, fand das 2 mal drücken um nach vorne zu kommen nicht so gut.
+
+### "Don't make me think" 
+sagte er musste immer kurz nachdenken, gerne immer so kleine Hilfen damit man intuitiv weiß, was gemacht werden muss.
+Nicht nachdenken, intuitiv zum Ergebnis geführt werden 
+
+### Mochte:
+  - Initiative 
+  - Super Idee, Hilfe für nicht allzu analoge Spieler
+  - phase Animation, Sehr angenehmes Konzept, gut für anfänger
+  - ingame 
+  - Gute Hilfe für das wissen, wo man gerade ist, gut für Einfachheit.
+
+### Veränderungsvorschläge finales interview:
+  - mehr auf Fokus Punkte tracken, HP tracking für ihn nicht so wichtig. Punkte, Rechnen und co
+  - super Konzept, jetzt nur ein paar kleine Quality of life issues.
+  - app sollte neue Spieler mit regeln animieren, um nicht sich um den Spielfluss zu sorgen.
+
+
 ## Tabellarische Übersicht und Bewertung der Usability Findings
 
 ### Bewertungsskala der Usability Findings
