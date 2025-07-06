@@ -2,7 +2,7 @@
 
 ## Screenshots InApp
 
-### Join Seite
+<h3>Join Seite</h3>
 
 <div style="display: flex; align-items: flex-start;">
 
@@ -10,7 +10,7 @@
 
 <div>
 
-### Create Seite
+<h3> Create Seite</h3>
 
 <div style="display: flex; align-items: flex-start;">
 
@@ -18,7 +18,7 @@
 
 <div>
 
-### Game Lobby Seite
+<h3>Game Lobby Seite</h3>
 
 <div style="display: flex; align-items: flex-start;">
 
@@ -26,7 +26,7 @@
 
 <div>
 
-### Wiki Menü Seite
+<h3>Wiki Menü Seite</h3>
 
 <div style="display: flex; align-items: flex-start;">
 
@@ -40,7 +40,7 @@
   <img src="assets/images/Wiki4.png" onerror="this.src='../assets/images/Wiki4.png';" alt="Game Lobby Seite" width="50%" >
 <div>
 
-### Wiki Faction Seite
+<h3>Wiki Faction Seite</h3>
 
 <div style="display: flex; align-items: flex-start;">
   <img src="assets/images/Wiki_Factionpage0.png" onerror="this.src='../assets/images/Wiki_Factionpage0.png';" alt="Wiki Faction Seite 1" width="50%" >
