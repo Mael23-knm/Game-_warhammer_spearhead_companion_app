@@ -53,11 +53,11 @@
   <img src="assets/images/Wiki_Factionpage4.png" onerror="this.src='../assets/images/Wiki_Factionpage4.png';" alt="Wiki Faction Seite 5" width="30%" >
 <div>
 
-## Class Diagram
+<h2> Class Diagram</h2>
 
-### Class Diagramm vereinfacht
+<h3> Class Diagramm vereinfacht</h3>
 
-![Vereinfachtes Klassendiagramm](assets/images/class_diagram_simplified.png)
+<img src="assets/images/class_diagram_simplified.png" onerror="this.src='../assets/images/class_diagram_simplified.png';" alt="Vereinfachtes Klassendiagramm" width="100%" >
 
 ```mermaid
 classDiagram
@@ -342,9 +342,11 @@ GameStateRepository "1" --> "1" GameState
 FactionRepository "1" --> "*" Faction
 ```
 
-![Klassendiagramm](assets/images/mermaid-diagram-2025-07-03-132604.svg)
 
-Document your app with a rough [class diagram in mermaid]()
+<h3>Klassendiagramm</h3>
+
+<img src="assets/images/mermaid-diagram-2025-07-03-132604.svg" onerror="this.src='../assets/images/mermaid-diagram-2025-07-03-132604.svg';" alt="Klassendiagramm" width="100%" >
+
 
 ```mermaid
 classDiagram
