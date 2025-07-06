@@ -77,16 +77,15 @@ Ergänzungen in Sprachdateien
 
 - In bestimmten Fällen fehlen noch Einträge in den Sprachdateien – diese müssen ergänzt und korrekt implementiert werden.
 
-### MVP größe
+### MVP-Größe
 
-Die größere unseres Projektes ist definitiv in dem Rahmen, den wir uns zu beginn vorgestellt haben.
-Einfügen der verschiedenen Funktionalitäten, das lesen von QR-Codes, Das spiel erstellen und Fraktionen finden war uns von großer wichtigkeit.
-Eine sprengung des rahmens war es nicht, hätten wir noch multiplayer funktionalität implementiert und die JSON vollendet hätten würden wir uns dem bereich von "zu viel" nähern.
+Die Größe unseres Projektes ist definitiv in dem Rahmen, den wir uns zu Beginn vorgestellt haben.
+Einfügen der verschiedenen Funktionalitäten, das Lesen von QR-Codes, die Erstellung eines Spiels und Fraktionen finden war für uns von großer Wichtigkeit.
+Ein Hinzufügen der Multiplayer Funktionalität und die Vervollständigung der JSON-Datei hingegen hätte den Rahmen gesprengt und unverhältnismäßig zeitlichen Aufwand verursacht.
 
-Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nicht zu wenig.
+Daher ist der Stand der App, den wir innerhalb dieses Projektes erreichen konnten, für uns zufriedenstellend.
 
 ### Implementations Dokumentation
-
 
 <div style="display: flex; align-items: flex-start;">
 
@@ -94,19 +93,19 @@ Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nic
 
   <div style="width:70%;">
     <p>
-      Als wir angefangen haben, mit der Hilfe von Figma das Layout zu konzipieren, war es uns wichtig, schnell an die Informationen heranzukommen, die man gerade braucht. Deshalb haben wir ein einfach zu verstehendes Menü gewählt, das nur in 3 Seiten unterteilt ist.
+      Als wir angefangen haben, mit Hilfe von Figma das Layout zu konzipieren, war es uns wichtig, schnell an die Informationen heranzukommen, die man gerade braucht. Deshalb haben wir ein einfach zu verstehendes Menü gewählt, das nur in 3 Seiten unterteilt ist.
     </p>
     <p>
       Spiel betreten, Wiki und Spiel erstellen.
       Als wir die Wiki Page aufgebaut haben, war es uns wichtig, schnell sowohl Fraktionen und deren Einheiten zu sehen.
     </p>
     <p>
-      Hier sieht man auf der Wiki page sowohl die Factions, auf die man pressen kann, um alle Informationen zu bekommen, oder man drückt auf die einzelnen Einheiten, um nur ihre Informationen zu bekommen.
+      Hier sieht man auf der Wiki Page sowohl die Factions, auf die man drücken kann, um alle Informationen zu bekommen, oder man drückt auf die einzelnen Einheiten, um nur ihre Informationen zu bekommen.
     </p>
     <p>
       Unser Farbschema hat während der Entwicklung viele Veränderungen gesehen.
       Ebenfalls wurden sowohl die Unit- und Faction Icons geändert, um leichter zu erkennen, welche Einheit dargestellt wird.
-      Zuletzt wurde das App-Icon durch KI geprompted, dieses ging ebenfalls durch mehrere variationen.
+      Zuletzt wurde das App-Icon durch KI geprompted, dieses ging ebenfalls durch mehrere Variationen.
     </p>
   </div>
 
@@ -125,7 +124,7 @@ Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nic
 <div style="display: flex; align-items: flex-start;">
   <div style="width:100%;">
     <p>
-      Wir hatten zu beginn 2 Farbschemas, an die wir uns zum teile noch halten:
+      Wir hatten zu beginn 2 Farbschemas, an die wir uns zum Teil noch halten:
       Wir wollten, dass die Farben zu dem Farbschema von Warhammer 
       passen, damit bereits durch einen kurzen Blick erkannt werden kann 
       um was sich unsere App dreht.
@@ -193,33 +192,37 @@ Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nic
     <p>
       Darunter sieht man die Einheiten, einzelne Helden oder Gruppen an Modellen, die durch bestimmte Waffen oder Fähigkeiten ihre Armee zum Sieg bringen sollen. 
       Einheiten können mit mehreren Waffen oder Fähigkeiten ausgerüstet sein.
-      Jede Einheit hat ihre eigenen Fähigkeiten und Waffen, die durch einen Swipe durchsucht werden können.
+      Jede Einheit hat ihre eigenen Fähigkeiten und Waffen, die durch wischen durchgewechselt werden können.
     </p>
     <p>
       Darunter sieht man die spezifischen Enhancements, die nur auf Generälen verwendet werden können.
-      Von diesen Enhancements muss ein einzelnes gewählt werden, die anderen verfallen dann während dem spiel
+      Von diesen Enhancements muss eins ausgewählt werden, die Anderen können nicht genutzt werden.
     </p>
   </div>
 
 </div>
 
 <div style="display: flex; align-items: flex-start;">
-  <img src="assets/images/Final screens/Final Join game.jpg" onerror="this.src='../assets/images/Final screens/Final Join game.jpg';" alt="Final Join game" width="30%" >
+  <img src="assets/images/Final screens/Final Join game.jpg" onerror="this.src='../assets/images/Final screens/Final Join game.jpg';" alt="Final Join game" width="50%" >
 
-  <img src="assets/images/Final screens/Final Create Game.jpg" onerror="this.src='../assets/images/Final screens/Final Create Game.jpg';" alt="Final Create Game" width="30%" >
-  <div style="width:30%;">
+  <img src="assets/images/Final screens/Final Create Game.jpg" onerror="this.src='../assets/images/Final screens/Final Create Game.jpg';" alt="Final Create Game" width="50%" >
+
+</div>
+
+<div style="display: flex; align-items: flex-start;">
+  <div style="width:100%;">
     <p>
-      Wenn zugelassen, aktiviert sich die Kamera, liest QR-Codes ein und es lässt sich die Game-ID kopieren.
-      im Moment werden Game ID’s gelesen, aber eine richtige verbindung ist noch nicht implementiert.
+      Wenn zugelassen, aktiviert sich die Kamera, liest den QR-Code ein und fügt es bei der Game-ID ein.
+      Im Moment werden Game ID’s bzw. QR-Codes allgemein gelesen, aber eine richtige Verbindung ist nicht implementiert.
     </p>
     <p>
-      Zusätzlich ist das wählen eines Usernames zurzeit nicht implementiert, der User ist zurzeit in der “Spiel Erstellen” page immer “HostPlayer”
+      Zusätzlich ist das wählen eines Usernames zurzeit nicht implementiert, der User ist zurzeit in der “Spiel Erstellen” Page immer “HostPlayer”
     </p>
     <p>
-      auf der Spiel erstellen page wird die Game-ID eingegeben, der Host und der Client angezeigt und die möglichkeit gegeben, das spiel zu starten.
+      Auf der "Spiel Erstellen" Page wird die Game-ID eingegeben, der Host und der Client angezeigt und die Möglichkeit gegeben, das Spiel zu starten.
     </p>
     <p>
-      Hier ist gerade ebenfalls noch keine korrekte implementation der Verbindung erstellt, es ist also immer eine “Default” Host und client, die gegeneinander spielen.
+      Hier ist gerade ebenfalls noch keine korrekte Implementation der Verbindung erstellt, es ist also immer “Default” Host und Client, die gegeneinander spielen.
     </p>
     </div>
 
@@ -227,11 +230,13 @@ Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nic
 
 <div style="display: flex; align-items: flex-start;">
 
-  <img src="assets/images/Final screens/Final Join game lobby.jpg" onerror="this.src='../assets/images/Final screens/Final Join game lobby.jpg';" alt="Final Join game lobby" width="30%" >
+  <img src="assets/images/Final screens/Final Join game lobby.jpg" onerror="this.src='../assets/images/Final screens/Final Join game lobby.jpg';" alt="Final Join game lobby" width="50%" >
 
-  <img src="assets/images/Final screens/Final who starts.jpg" onerror="this.src='../assets/images/Final screens/Final who starts.jpg';" alt="Final who starts" width="30%" >
+  <img src="assets/images/Final screens/Final who starts.jpg" onerror="this.src='../assets/images/Final screens/Final who starts.jpg';" alt="Final who starts" width="50%" >
+</div>
 
-  <div style="width:30%;">
+<div style="display: flex; align-items: flex-start;">
+  <div style="width:100%;">
     <p>
       Sobald beide Spieler bereit sind und gestartet wird, wählen beide Spieler ihre Fraktion, haben aber ebenfalls die Möglichkeit, die Game Lobby zu verlassen.
       Die GameID, der Host und der Client werden hier angezeigt, um sicher zu sein, dass die Spieler in der gleichen Lobby sind.
@@ -246,26 +251,28 @@ Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nic
 
 <div style="display: flex; align-items: flex-start;">
 
-  <img src="assets/images/Final screens/Final Phases screen.jpg" onerror="this.src='../assets/images/Final screens/Final Phases screen.jpg';" alt="Final Phases screen" width="30%" >
-  <img src="assets/images/Final screens/Final Ingame Screen.jpg" onerror="this.src='../assets/images/Final screens/Final Ingame Screen.jpg';" alt="Final Ingame Screen" width="30%" >
+  <img src="assets/images/Final screens/Final Phases screen.jpg" onerror="this.src='../assets/images/Final screens/Final Phases screen.jpg';" alt="Final Phases screen" width="50%" >
+  <img src="assets/images/Final screens/Final Ingame Screen.jpg" onerror="this.src='../assets/images/Final screens/Final Ingame Screen.jpg';" alt="Final Ingame Screen" width="50%" >
+</div>
 
-  <div style="width:30%;">
+<div style="display: flex; align-items: flex-start;">
+  <div style="width:100%;">
     <p>
       Nach dem Auswürfen des ersten Spielers wird nun eine Animation gezeigt, die jede neue “Spielphase” verkündet.
-      Diese Spielphasen sind relevant, um bestimmte fähigkeiten zu verwenden, mit Fern- oder Nahkampfwaffen zu kämpfen oder um Magie zu nutzen.
+      Diese Spielphasen sind relevant, um bestimmte Fähigkeiten zu verwenden, mit Fern- oder Nahkampfwaffen zu kämpfen oder um Magie zu nutzen.
     </p>
     <p>
-      Diese Animation zeigt klar und deutlich an, welche Phase gerade dran ist.
-      Hier sieht man ebenfalls erneut eine Page, die sich der Wiki ähnelt, jedoch können hier Lebenspunkte abgezogen oder hinzugefügt werden, Geschwindigkeit reduziert und erhöht werden oder Einheiten-Fähigkeiten überprüft werden.
+      Diese Animation zeigt klar und deutlich an, in welcher Phase sich das Spiel befindet.
+      Hier sieht man ebenfalls erneut eine Page, die der Wiki ähnelt, jedoch können hier Lebenspunkte abgezogen oder hinzugefügt werden, Movement reduziert und erhöht werden oder Einheiten-Fähigkeiten überprüft werden.
     </p>
     <p>
       Ebenfalls gibt es die Möglichkeit, Informationen des Gegenspielers zu sehen, um immer zu wissen, wie verwundet seine Armee ist, oder wie viele Fähigkeiten verwendet wurden.
-      Das Spiel kann hier ebenfalls verlassen werden, sollte man aufgeben, keine Zeit mehr haben oder einfach einen Fehler gemacht haben.
+      Das Spiel kann hier ebenfalls verlassen werden, sollte man aufgeben, keine Zeit mehr haben oder einen Fehler bspw. bei der Fraktionswahl gemacht haben. Es kann auch für den sog. "Rage Quit" genutzt werden.
       Dazu kann man von hier auch in die nächste Phase übergehen, welche wieder eine kurze Animation zeigt.
     </p>
     <p>
       Zurzeit fehlt noch die Implementierung, Fähigkeiten zu entfernen, sollten sie bereits verwendet worden sein.
-      Die darstellung von fähigkeiten in bestimmten phasen ist ebenfalls noch nicht implementiert, also sieht man gerade alle fähigkeiten zu jeder zeit.
+      Die Darstellung von Fähigkeiten in bestimmten Phasen ist ebenfalls noch nicht implementiert, also sieht man gerade alle Fähigkeiten zu jeder Zeit.
     </p>
   </div>
 
