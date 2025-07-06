@@ -25,7 +25,7 @@
 
 ![Warhammer Figma Design](assets/WarhammerFigmaDesign.pdf)
 
-<a href="assets/WarhammerFigmaDesign.pdf">Warhammer Figma Design</a>
+<a href="../assets/WarhammerFigmaDesign.pdf">Warhammer Figma Design</a>
 
 ## Adaption des Papier-Prototyps zum finalen Figma-Prototyp
 
