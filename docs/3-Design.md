@@ -5,7 +5,7 @@
 ### Papier Prototyp 1
 ![Paper Prototype 1 by Johannes](assets/images/paperprototype1.jpg)
 
-**Feedback vom anderen Praktika Team:**
+**Feedback vom anderen Praktika-Team:**
 - Suchbutton im Wiki wird leicht übersehen → stattdessen Suchleiste?
 - Longpress-Funktion in Fraktionsauswahl für User unklar → stattdessen Longclick → Popup-Menü von unten mit Link zum Wiki oder Kontextmenü?
 - Vielleicht Info-Icon neben der Fraktionsüberschrift statt longpress
@@ -15,7 +15,7 @@
 
 **Feedback vom anderen Praktika Team:**
 - Präsentation der Einheiten (im Einzelnen das Layout, in dem sie präsentiert werden)
-- fehlendes Hauptmenü oder Tutorial
+- Fehlendes Hauptmenü oder Tutorial
 
 ### Finales Figma Prototype
 ![Warhammer Figma Design](assets/WarhammerFigmaDesign.pdf)
@@ -29,8 +29,8 @@ Der finale Figma-Prototyp basiert in weiten Teilen auf dem zuvor erstellten Papi
 - Die untere Navigationsleiste wurde ergänzt, ist aber die einzige strukturelle Änderung auf diesen Seiten  
 - Buttons und Eingabefelder zur Eingabe der Game-ID wurden direkt übernommen  
 - Die Phase-Screen-Seite wurde inhaltlich übernommen und farblich angepasst  
-- Die Item-Detailansicht wurde vollständig aus dem Papierprototyp übernommen  
-- Das definierte Farbschema aus dem Papierprototyp wurde durchgehend umgesetzt
+- Die Item-Detailansicht wurde vollständig aus dem Papier-Prototyp übernommen  
+- Das definierte Farbschema aus dem Papier-Prototyp wurde durchgehend umgesetzt
 
 **Überarbeitete Elemente:**  
 - In der GameLobby wurde ein zusätzliches Menü ergänzt  
