@@ -331,3 +331,77 @@ Der ergänzend durchgeführte Thinking-Aloud-Test mit zwei Nutzern unterschiedli
 Der Thinking-Aloud-Test zeigte, dass die App eine gute Grundlage bietet, aber insbesondere bei der visuellen Führung und der Kennzeichnung von Interaktionen noch weiterentwickelt werden sollte. Die Methode erwies sich als äußerst hilfreich, um echte Nutzungshürden und Denkprozesse nachvollziehen zu können, die in anderen Testformen oft verborgen bleiben, auch wenn mit dem Einbezug echter Nutzer ein nicht unerheblicher Aufwand verbunden ist.
 
 Die Kombination aus objektiver Scanner-Analyse, kognitiver Walkthrough-Methode und Thinking-Aloud-Tests mit unterschiedlichen Erfahrungsgraden ermöglichte eine vielschichtige Bewertung der App. Insgesamt zeigt sich, dass die grundlegenden Konzepte funktional funktionieren, jedoch im Detail noch Optimierungspotenzial insbesondere bei Nutzerführung, visueller Rückmeldung und teils Barrierefreiheit besteht. Zu den Thinking-Aloud Test lässts sich noch ergänzen, dass manche der Äußerungen von Testpersonen widersprüchlich sein können bzw. waren. Dies lässt sich auf Unterschiede in Geschmacksfragen, als auch unterschiedliche technische Expertise zurückführen.
+
+
+
+
+
+## Heuristic evaluation
+
+1. Sichtbarkeit des Systemstatus :
+
+     - Scan-Modus: Nach Eingabe in den Scan-Modus fehlt eine visuelle Rückmeldung („Scanning…“).
+     - Seitenwechsel Wiki: Beim Wechsel zwischen Haupt-„Wiki“ und Unterseiten fehlt ein Lade-Spinner.
+     - Lobby-Aufbau: Nach Klick auf Start Game gibt es keinen Ladeindikator.
+
+ 2. Abgleich mit der realen Welt :
+
+     - Mischung Deutsch und Englisch in Labels und Buttons.
+     - Technische Bezeichnungen statt alltagsnaher Begriffe.
+     - Inkonsistente Sprachverwendung in Tabs und Icons.
+
+ 3. Benutzerkontrolle und Freiheit : 
+     
+     - Scan-Modus: Kein klarer Abbrechen- oder ‚Zurück‘-Button.
+     - ID-Eingabe: Keine Rückgängig-Option bei falscher Eingabe.- Navigation Wiki: Fehlende Breadcrumbs.
+     - Spiel-Flow: Kein schneller Rückweg zur Fraktionsauswahl oder zu früheren Phasen.
+
+ 4. Konsistenz und Standards : 
+ 
+      - Inkonsistente Button-Stile (Join/Start vs. Spiel verlassen).
+      - Unterschiedliche Beschriftungen der Hauptfunktionen.
+      - Gemischte Icon-Stile ohne System.
+      - Variierende Scroll-Pager-Stile.
+      - Unterschiedliche Abschnittsüberschriften layouts.
+
+ 5. Fehlerverhütung : 
+ 
+      - Ungültige IDs/QR-Daten nicht validiert.
+      - Fehlende Hinweise zum zulässigen ID-Format.
+      - Start Game aktiv ohne Fraktionsauswahl.
+      - Mehrfaches Würfeln ohne Warnung.
+
+ 6. Erkennung statt Erinnerung : 
+ 
+      - GameID-Feld ohne Beispiel-Platzhalter oder Scan-Button.
+      - Unklarer Such-Platzhalter im Wiki.
+      - Überfüllte Listen erfordern Memorieren von Namen.
+      - Aktuelle Phase hebt sich nur minimal ab.
+
+ 7. Flexibilität und Effizienz : 
+ 
+      - Keine Auswahl kürzlich verwendeter GameIDs.
+      - Scannen und manuelle Eingabe getrennt, kein Fallback.
+      - Wiki ohne Schnellfilter und ‚Zum Anfang‘-Button.
+
+ 8. Ästhetik und minimalistisches Design : 
+  
+      - Überdimensionaler Scan-Bereich wirkt unausgewogen.
+      - Dominante Elemente konkurrieren visuell.
+      - Dicht gepackte Kästen erzeugen visuelles Rauschen.
+      - Geringer Kontrast bei Labels.
+      - Unterschiedliche Header-Stile in verschiedenen Bereichen.
+
+ 9. Hilfe bei Erkennung, Diagnose und Fehlerbehebung : 
+ 
+      - Scan-Modus: Keine Fehlermeldung bei ungültigem QR-Code.
+      - Keine Hinweise zur optimalen Code-Positionierung.
+      - Würfelergebnis ohne Erläuterung.
+      - Fehlende Warnung bei unvollständiger Phase.
+
+ 10. Hilfe und Dokumentation : 
+ 
+      - Keine Tooltipps oder Anleitung zum Scan-Modus.
+      - Wiki ohne weiterführende Anleitung oder Glossar.
+      - Spiel-Flow ohne Onboarding.
+      - Keine Links zu offiziellen Regeln oder FAQs.
