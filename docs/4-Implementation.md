@@ -30,21 +30,21 @@
 
 <div>
 
-  <img src="assets/images/Wiki.png" onerror="this.src='../assets/images/Wiki.png';" alt="Wiki Menü Seite, nichts ausgeklappt" width="50%" >
-  <img src="assets/images/Wiki2.png" onerror="this.src='../assets/images/Wiki2.png';" alt="Wiki Menü Seite, Fraktionen ausgeklappt" width="50%" >
+  <img src="assets/images/Wiki.png" onerror="this.src='../assets/images/Wiki.png';" alt="Wiki Menü Seite, nichts ausgeklappt" width="45%" >
+  <img src="assets/images/Wiki2.png" onerror="this.src='../assets/images/Wiki2.png';" alt="Wiki Menü Seite, Fraktionen ausgeklappt" width="45%" >
 <div>
 
 <div>
 
-  <img src="assets/images/Wiki3.png" onerror="this.src='../assets/images/Wiki3.png';" alt="Game Lobby Seite" width="50%" >
-  <img src="assets/images/Wiki4.png" onerror="this.src='../assets/images/Wiki4.png';" alt="Game Lobby Seite" width="50%" >
+  <img src="assets/images/Wiki3.png" onerror="this.src='../assets/images/Wiki3.png';" alt="Game Lobby Seite" width="45%" >
+  <img src="assets/images/Wiki4.png" onerror="this.src='../assets/images/Wiki4.png';" alt="Game Lobby Seite" width="45%" >
 <div>
 
 <h3>Wiki Faction Seite</h3>
 
 <div>
-  <img src="assets/images/Wiki_Factionpage0.png" onerror="this.src='../assets/images/Wiki_Factionpage0.png';" alt="Wiki Faction Seite 1" width="50%" >
-  <img src="assets/images/Wiki_Factionpage1.png" onerror="this.src='../assets/images/Wiki_Factionpage1.png';" alt="Wiki Faction Seite 2" width="50%" >
+  <img src="assets/images/Wiki_Factionpage0.png" onerror="this.src='../assets/images/Wiki_Factionpage0.png';" alt="Wiki Faction Seite 1" width="45%" >
+  <img src="assets/images/Wiki_Factionpage1.png" onerror="this.src='../assets/images/Wiki_Factionpage1.png';" alt="Wiki Faction Seite 2" width="45%" >
 <div>
 
 <div>
