@@ -317,6 +317,19 @@ Nicht nachdenken, intuitiv zum Ergebnis geführt werden
 | Unklare Trennung der Wiki-Kategorien | minor | Cognitive Walkthrough | Bessere visuelle Trennung oder Tooltips |
 | Fehlendes Label für horizontale Navigation | minor | Cognitive Walkthrough | Label "Scrollen" hinzufügen |
 | Keine Rückmeldung bei Game-ID-Eingabe | minor | Cognitive Walkthrough | Echtzeit-Validierung implementieren |
+| **Heuristic evaluation Issues** |
+| Kein Scan-Status („Scanning…“) im QR-Modus, kein Spinner beim Lobby-Aufbau | major   | Heuristic Evaluation | Visuelles Feedback einbauen (Pulsierender Rahmen, Spinner beim Seitenwechsel) |
+| Mix aus Deutsch/Englisch in Labels (GameID vs. Spiel-Code)                  | minor   | Heuristic Evaluation | Einheitliche, alltagsnahe Terminologie („Spiel-Code“, „Spiel beitreten“)      |
+| Kein Abbrechen im Scan-Modus, kein Zurück zu Fraktions- oder Phasenauswahl  | major   | Heuristic Evaluation | Deutliche „Abbrechen“- und „Zurück“-Buttons in allen Modi ergänzen            |
+| Inkonsistente Button-Stile und Footer-Icons; variierende Pager-Stile         | major   | Heuristic Evaluation | Einheitliches Style-Guide-System implementieren (Farben, Formen, Icon-Bibliothek) |
+| Keine Validierung von IDs/QR-Daten, falsche Fraktionswahl wird nicht vorgeworfen | critical | Heuristic Evaluation | Inline-Validierung (Regex/Formatcheck) und deaktivierten „Start Game“-Button bei Leerwahl nutzen |
+| Leeres GameID-Feld ohne Platzhalter; Suchfeld-Unklarheit im Wiki             | minor   | Heuristic Evaluation | Platzhaltertexte (z. B. „AB12-CD34“) und klarere Such-Scopes („Search Units/Items/Factions“) |
+| Keine Schnellzugriffe (zuletzt genutzte IDs, Filter, „Zum Anfang“-Button)   | minor   | Heuristic Evaluation | Dropdown für letzte IDs, Filter-/Sortieroptionen im Wiki, „Zum Anfang“-Button |
+| Überdimensionierter Scan-Bereich, visuelles Rauschen in Listen               | minor   | Heuristic Evaluation | Scan-Fenster verkleinern, Listen dichter strukturieren, Kontrast verbessern    |
+| Keine Fehlermeldungen bei Scan-Timeout oder Phasen-Actions                   | major   | Heuristic Evaluation | Fehler-Popups einblenden („QR-Code nicht erkannt“, „Aktion fehlt in Heldenphase“) |
+| Keine Tooltips, kein Glossar, kein Onboarding                                 | minor   | Heuristic Evaluation | Kontext-Tooltips, kurzes Onboarding-Screenflow, Link zu Regel-FAQ im Footer ergänzen |
+
+
 
 ## Reflexion und kritische Analyse der verwendeten Usability Methods
 
