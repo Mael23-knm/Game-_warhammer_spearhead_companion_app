@@ -19,6 +19,7 @@
 
 ### Finales Figma Prototype
 ![Warhammer Figma Design](assets/WarhammerFigmaDesign.pdf)
+<embed src="assets/WarhammerFigmaDesign.pdf" type="application/pdf" width="100%" height="600px" />
 
 ## Adaption des Papier-Prototyps zum finalen Figma-Prototyp
 
