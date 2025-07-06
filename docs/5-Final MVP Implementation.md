@@ -26,6 +26,8 @@ Was sich wie Zeitverschwendung angefühlt hat
 
 - Doppelarbeit durch vage Designvorgaben: Entwürfe oder Anforderungen, die nachträglich angepasst werden mussten, führten zu ineffizientem Ressourceneinsatz.
 
+## Finale Kritische außeinandersetzung:
+
 ### Zukünftige features die implementiert werden müssen:
 
 Vollständige Implementierung von Mehrspieler-Funktionen
@@ -74,6 +76,14 @@ Modelle mit mehreren HP haben normalerweise eine geringe Anzahl, was die Option 
 Ergänzungen in Sprachdateien
 
 - In bestimmten Fällen fehlen noch Einträge in den Sprachdateien – diese müssen ergänzt und korrekt implementiert werden.
+
+### MVP größe
+
+Die größere unseres Projektes ist definitiv in dem Rahmen, den wir uns zu beginn vorgestellt haben.
+Einfügen der verschiedenen Funktionalitäten, das lesen von QR-Codes, Das spiel erstellen und Fraktionen finden war uns von großer wichtigkeit.
+Eine sprengung des rahmens war es nicht, hätten wir noch multiplayer funktionalität implementiert und die JSON vollendet hätten würden wir uns dem bereich von "zu viel" nähern.
+
+Wir fühlen uns in dem Rahmen, den wir erreicht haben gut, nicht zu viel und nicht zu wenig.
 
 ### Implementations Dokumentation
 
