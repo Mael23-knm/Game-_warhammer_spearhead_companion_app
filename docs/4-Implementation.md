@@ -4,7 +4,7 @@
 
 <h3>Join Seite</h3>
 
-<div style="display: flex; align-items: flex-start;">
+<div>
 
   <img src="assets/images/Join.png" onerror="this.src='../assets/images/Join.png';" alt="Join Seite" width="50%" >
 
@@ -12,7 +12,7 @@
 
 <h3> Create Seite</h3>
 
-<div style="display: flex; align-items: flex-start;">
+<div>
 
   <img src="assets/images/Create.png" onerror="this.src='../assets/images/Create.png';" alt="Create Seite" width="50%" >
 
@@ -20,7 +20,7 @@
 
 <h3>Game Lobby Seite</h3>
 
-<div style="display: flex; align-items: flex-start;">
+<div>
 
   <img src="assets/images/Gamelobby.png" onerror="this.src='../assets/images/Gamelobby.png';" alt="Game Lobby Seite" width="50%" >
 
@@ -28,13 +28,13 @@
 
 <h3>Wiki Menü Seite</h3>
 
-<div style="display: flex; align-items: flex-start;">
+<div>
 
   <img src="assets/images/Wiki.png" onerror="this.src='../assets/images/Wiki.png';" alt="Wiki Menü Seite, nichts ausgeklappt" width="50%" >
   <img src="assets/images/Wiki2.png" onerror="this.src='../assets/images/Wiki2.png';" alt="Wiki Menü Seite, Fraktionen ausgeklappt" width="50%" >
 <div>
 
-<div style="display: flex; align-items: flex-start;">
+<div>
 
   <img src="assets/images/Wiki3.png" onerror="this.src='../assets/images/Wiki3.png';" alt="Game Lobby Seite" width="50%" >
   <img src="assets/images/Wiki4.png" onerror="this.src='../assets/images/Wiki4.png';" alt="Game Lobby Seite" width="50%" >
@@ -42,12 +42,12 @@
 
 <h3>Wiki Faction Seite</h3>
 
-<div style="display: flex; align-items: flex-start;">
+<div>
   <img src="assets/images/Wiki_Factionpage0.png" onerror="this.src='../assets/images/Wiki_Factionpage0.png';" alt="Wiki Faction Seite 1" width="50%" >
   <img src="assets/images/Wiki_Factionpage1.png" onerror="this.src='../assets/images/Wiki_Factionpage1.png';" alt="Wiki Faction Seite 2" width="50%" >
 <div>
 
-<div style="display: flex; align-items: flex-start;">
+<div>
   <img src="assets/images/Wiki_Factionpage2.png" onerror="this.src='../assets/images/Wiki_Factionpage2.png';" alt="Wiki Faction Seite 3" width="30%" >
   <img src="assets/images/Wiki_Factionpage3.png" onerror="this.src='../assets/images/Wiki_Factionpage3.png';" alt="Wiki Faction Seite 4" width="30%" >
   <img src="assets/images/Wiki_Factionpage4.png" onerror="this.src='../assets/images/Wiki_Factionpage4.png';" alt="Wiki Faction Seite 5" width="30%" >
@@ -342,11 +342,9 @@ GameStateRepository "1" --> "1" GameState
 FactionRepository "1" --> "*" Faction
 ```
 
-
 <h3>Klassendiagramm</h3>
 
 <img src="assets/images/mermaid-diagram-2025-07-03-132604.svg" onerror="this.src='../assets/images/mermaid-diagram-2025-07-03-132604.svg';" alt="Klassendiagramm" width="100%" >
-
 
 ```mermaid
 classDiagram
