@@ -192,10 +192,10 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 **10. Hilfe und Dokumentation :**
 
-    - Keine Tooltipps oder Anleitung zum Scan-Modus.
-    - Wiki ohne weiterführende Anleitung oder Glossar.
-    - Spiel-Flow ohne Onboarding.
-    - Keine Links zu offiziellen Regeln oder FAQs.
+   - Keine Tooltipps oder Anleitung zum Scan-Modus.
+   - Wiki ohne weiterführende Anleitung oder Glossar.
+   - Spiel-Flow ohne Onboarding.
+   - Keine Links zu offiziellen Regeln oder FAQs.
 
 ## Kognitiver Durchgang (Cognitive Walkthrough)
 
