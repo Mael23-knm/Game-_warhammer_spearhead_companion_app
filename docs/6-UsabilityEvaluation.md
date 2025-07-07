@@ -129,25 +129,25 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
 
 ## Heuristic Evaluation
 
-1. Sichtbarkeit des Systemstatus :
+**1. Sichtbarkeit des Systemstatus :**
 
    - Scan-Modus: Nach Eingabe in den Scan-Modus fehlt eine visuelle Rückmeldung („Scanning…“).
    - Seitenwechsel Wiki: Beim Wechsel zwischen Haupt-„Wiki“ und Unterseiten fehlt ein Lade-Spinner.
    - Lobby-Aufbau: Nach Klick auf Start Game gibt es keinen Ladeindikator.
 
-2. Abgleich mit der realen Welt :
+**2. Abgleich mit der realen Welt :**
 
    - Mischung Deutsch und Englisch in Labels und Buttons.
    - Technische Bezeichnungen statt alltagsnaher Begriffe.
    - Inkonsistente Sprachverwendung in Tabs und Icons.
 
-3. Benutzerkontrolle und Freiheit :
+**3. Benutzerkontrolle und Freiheit :**
 
    - Scan-Modus: Kein klarer Abbrechen- oder ‚Zurück‘-Button.
    - ID-Eingabe: Keine Rückgängig-Option bei falscher Eingabe.- Navigation Wiki: Fehlende Breadcrumbs.
    - Spiel-Flow: Kein schneller Rückweg zur Fraktionsauswahl oder zu früheren Phasen.
 
-4. Konsistenz und Standards :
+**4. Konsistenz und Standards :**
 
    - Inkonsistente Button-Stile (Join/Start vs. Spiel verlassen).
    - Unterschiedliche Beschriftungen der Hauptfunktionen.
@@ -155,27 +155,27 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
    - Variierende Scroll-Pager-Stile.
    - Unterschiedliche Abschnittsüberschriften layouts.
 
-5. Fehlerverhütung :
+**5. Fehlerverhütung :**
 
    - Ungültige IDs/QR-Daten nicht validiert.
    - Fehlende Hinweise zum zulässigen ID-Format.
    - Start Game aktiv ohne Fraktionsauswahl.
    - Mehrfaches Würfeln ohne Warnung.
 
-6. Erkennung statt Erinnerung :
+**6. Erkennung statt Erinnerung :**
 
    - GameID-Feld ohne Beispiel-Platzhalter oder Scan-Button.
    - Unklarer Such-Platzhalter im Wiki.
    - Überfüllte Listen erfordern Memorieren von Namen.
    - Aktuelle Phase hebt sich nur minimal ab.
 
-7. Flexibilität und Effizienz :
+**7. Flexibilität und Effizienz :**
 
    - Keine Auswahl kürzlich verwendeter GameIDs.
    - Scannen und manuelle Eingabe getrennt, kein Fallback.
    - Wiki ohne Schnellfilter und ‚Zum Anfang‘-Button.
 
-8. Ästhetik und minimalistisches Design :
+**8. Ästhetik und minimalistisches Design :**
 
    - Überdimensionaler Scan-Bereich wirkt unausgewogen.
    - Dominante Elemente konkurrieren visuell.
@@ -183,14 +183,14 @@ Hier wird das Vorgehen zur Accessibility dokumentiert. Das heißt es wurden von 
    - Geringer Kontrast bei Labels.
    - Unterschiedliche Header-Stile in verschiedenen Bereichen.
 
-9. Hilfe bei Erkennung, Diagnose und Fehlerbehebung :
+**9. Hilfe bei Erkennung, Diagnose und Fehlerbehebung :**
 
    - Scan-Modus: Keine Fehlermeldung bei ungültigem QR-Code.
    - Keine Hinweise zur optimalen Code-Positionierung.
    - Würfelergebnis ohne Erläuterung.
    - Fehlende Warnung bei unvollständiger Phase.
 
-10. Hilfe und Dokumentation :
+**10. Hilfe und Dokumentation :**
 
     - Keine Tooltipps oder Anleitung zum Scan-Modus.
     - Wiki ohne weiterführende Anleitung oder Glossar.
